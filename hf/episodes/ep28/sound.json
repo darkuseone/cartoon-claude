@@ -1,0 +1,12 @@
+{"voice": "../episodes/ep28_batareya/out/voice.wav", "key": "D",
+ "music": [{"type": "night", "from": 0.2, "to": "Lt02-0.05", "g": 0.07}, {"type": "pluck", "from": "Lt02-0.05", "to": "Ln03"}, {"type": "pluck", "from": "Lt03-0.05", "to": "Ln04"},
+   {"type": "tension", "from": "Ln04", "to": "Lt04-0.05", "g": 0.06}, {"type": "pluck", "from": "Lt04-0.05", "to": "Ln05"}, {"type": "pluck", "from": "Lt05-0.05", "to": "Ln06"}, {"type": "night", "from": "Ln06", "to": "closed+0.4", "g": 0.06}, {"type": "stop", "at": "closed+0.6"},
+   {"type": "endsting", "at": "sub-0.1"}, {"type": "night", "from": "sub+0.4", "to": "loop+0.6", "g": 0.06}],
+ "stings": ["Lt02-0.05", "Lt03-0.05", "Lt04-0.05", "Lt05-0.05"],
+ "sfx": [["cc0:crickets", 0.0, 0.1, {"to": "loop"}], ["cc0:sizzle", 0.0, 0.06, {"to": "loop"}], ["pop", "swipe", 0.25], ["pop", "swipe+0.3", 0.25], ["pop", "swipe+0.6", 0.25], ["slam", "two0", 0.4], ["slam", "killed", 0.35],
+   ["pop", "only", 0.3], ["pop", "question", 0.3], ["slam", "no", 0.45], ["pop", "wake", 0.3], ["pop", "zero", 0.3], ["cc0:yawn", "me-0.1", 0.35, {"dur": 1.2}], ["slam", "born", 0.3],
+   ["cc0:lick", "Ln04+0.2", 0.3], ["pop", "one", 0.3], ["pop", "two", 0.3], ["pop", "three3", 0.3], ["pop", "tower", 0.3],
+   ["pop", "plane", 0.3], ["pop", "bright", 0.3], ["pop", "saver", 0.3], ["pop", "settings", 0.3], ["slam", "eat", 0.3], ["slam", "mat", 0.7], ["slam", "forest", 0.35], ["cc0:switch", "pct+0.3", 0.4, {"dur": 0.5}], ["pop", "sub", 0.3], ["meow", "loop", 0.25],
+   ["cc0:whoosh", "Lt01+0.32", 0.3], ["cc0:whoosh", "Ln02-0.08", 0.3], ["cc0:whoosh", "Ln03-0.08", 0.3], ["cc0:whoosh", "me-0.23", 0.3], ["cc0:whoosh", "Ln04-0.08", 0.3], ["cc0:whoosh", "Ln05-0.08", 0.3],
+   ["cc0:whoosh", "Ln06-0.08", 0.3], ["cc0:whoosh", "forest-0.98", 0.3], ["cc0:whoosh", "Lt07-0.1", 0.3]],
+ "bleep": [["mat-0.03", "mat+0.6"]], "levels": {"music": 0.12, "fx": 0.56}}

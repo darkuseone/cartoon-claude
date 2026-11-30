@@ -35,10 +35,10 @@ function hudFrame(t) {
   const size = 76, y = 1440, cens = EP.cens || {}; ctx.save(); ctx.font = `900 ${size}px Inter`;
   const words = g.words.map(w => (cens[w.w] || w.w).replace(/[«»]/g, '').toUpperCase()), sp = ctx.measureText(' ').width * 1.1, wd = words.map(w => ctx.measureText(w).width), tw = wd.reduce((a, b) => a + b, 0) + sp * (words.length - 1);
   ctx.restore(); const sc = Math.min(1, 860 / tw); let x = -tw / 2;
-  push(520, y, sc * (0.92 + 0.08 * popK(t, g.s, 0.15)));
+  const k = sc * (0.92 + 0.08 * popK(t, g.s, 0.15)); push(520, y, 1);   // txt() рисует в экранных px (делит на S), поэтому масштаб — вручную: и шаг, и кегль (иначе слова слипались)
   words.forEach((w, i) => { const on = t >= g.words[i].s - 0.03, bare = g.words[i].w.replace(/[,!?.…:«»]/g, ''), mat = !!cens[g.words[i].w];
     const col = mat ? '#ff4a3a' : (EP.hot && EP.hot.test(bare)) ? '#ffd23a' : g.sp === 'tom' ? '#ffffff' : '#bfe6ff';
-    txt(w, x + wd[i] / 2, 0, size, { font: 'Inter', weight: 900, col: on ? col : 'rgba(255,255,255,0.5)', stroke: 15, sc: '#120d0b' }); x += wd[i] + sp; });
+    txt(w, (x + wd[i] / 2) * k, 0, size * k, { font: 'Inter', weight: 900, col: on ? col : 'rgba(255,255,255,0.5)', stroke: 15, sc: '#120d0b' }); x += wd[i] + sp; });
   pop();
 }
 function post(t, o) { if (typeof GRADE !== 'undefined') { o.save(); o.globalCompositeOperation = 'copy'; o.filter = `saturate(${GRADE.sat ?? 1.3}) contrast(${GRADE.con ?? 1.06}) brightness(${GRADE.bri ?? 1.02})`; o.drawImage(o.canvas, 0, 0); o.restore(); }   // сочность: серия объявляет const GRADE

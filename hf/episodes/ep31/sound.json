@@ -1,0 +1,13 @@
+{"voice": "../episodes/ep31_inkognito/out/voice.wav", "key": "D",
+ "music": [{"type": "night", "from": 0.2, "to": "Lt02-0.05", "g": 0.07}, {"type": "pluck", "from": "Lt02-0.05", "to": "Ln03"}, {"type": "night", "from": "Ln03", "to": "Lt04-0.05", "g": 0.06},
+   {"type": "pluck", "from": "Lt04-0.05", "to": "Ln05"}, {"type": "pluck", "from": "Lt05-0.05", "to": "fromme"}, {"type": "tension", "from": "fromme", "to": "Lt06", "g": 0.06}, {"type": "pluck", "from": "Lt07-0.05", "to": "Ln07"},
+   {"type": "night", "from": "Ln07", "to": "inside+0.6", "g": 0.06}, {"type": "stop", "at": "inside+0.8"}, {"type": "endsting", "at": "sub-0.1"}, {"type": "night", "from": "sub+0.4", "to": "loop+0.6", "g": 0.06}],
+ "stings": ["Lt02-0.05", "Lt04-0.05", "Lt05-0.05", "Lt07-0.05"],
+ "sfx": [["cc0:typewriter", 0.1, 0.12, {"dur": 4.0}], ["cc0:chime", "boss-0.05", 0.4, {"dur": 0.8}], ["slam", "how", 0.3], ["slam", "curtain", 0.35],
+   ["pop", "see", 0.3], ["pop", "sites", 0.3], ["pop", "bossW", 0.3], ["pop", "isp", 0.3], ["cc0:smash", "notlook+0.4", 0.4, {"dur": 0.8}],
+   ["pop", "y20", 0.3], ["pop", "y24", 0.3], ["slam", "billions", 0.4], ["pop", "guilt", 0.3], ["pop", "one", 0.3], ["pop", "after", 0.3], ["slam", "behind", 0.4], ["slam", "hates", 0.35],
+   ["pop", "gifts", 0.3], ["pop", "personal", 0.3], ["pop", "wifi", 0.3], ["cc0:typewriter", "Ln07+0.3", 0.15, {"dur": 2.5}], ["slam", "mat", 0.7], ["slam", "double", 0.35],
+   ["cc0:bell", "chief-0.3", 0.35, {"dur": 2.0}], ["pop", "sub", 0.3], ["meow", "loop", 0.25],
+   ["cc0:whoosh", "Lt01-0.08", 0.3], ["cc0:whoosh", "Ln02-0.08", 0.3], ["cc0:whoosh", "Ln03-0.08", 0.3], ["cc0:whoosh", "Lt03-0.08", 0.3], ["cc0:whoosh", "Ln04-0.08", 0.3], ["cc0:whoosh", "Ln05-0.08", 0.3],
+   ["cc0:whoosh", "fromme-0.28", 0.3], ["cc0:whoosh", "Ln06-0.08", 0.3], ["cc0:whoosh", "Lt06-0.08", 0.3], ["cc0:whoosh", "Ln07-0.08", 0.3], ["cc0:whoosh", "double-0.28", 0.3], ["cc0:whoosh", "Lt09-0.1", 0.3]],
+ "bleep": [["mat-0.03", "mat+0.6"]], "levels": {"music": 0.2, "fx": 0.5}}

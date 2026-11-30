@@ -104,6 +104,7 @@
 - `nikArms(o)`
 - `hand(pose, sd, o)`
 - `nikHead(o)`
+- `nikMouth(shape, op, talk, jw)`
 - `foilHat(lift, t)` — мятая фольга конусом; lift — приподнята над головой
 - `gasMask(k, m)`
 - `nikHand(P, a)`
@@ -548,4 +549,98 @@
 - `barrelIns(t, c)` — дырочка в корпусе: давление внутри = снаружи
 - `pocketIns(t, c)` — часовой карман: Levi's, конец 1870-х
 - `adviceIns(t, c)` — что делать
+
+## hf/episodes/ep27/set.js — Эп. 27 «Бургер как в рекламе — обман?» — декорация: ночная кухня-студия съёмной квартиры, 23:40.
+- `bunTop(w, h, col, seed, o = {})`
+- `adBurger(x, y, s, t, o = {})` — идеальный рекламный бургер: высокий, всё «смотрит» в камеру
+- `flatBurger(x, y, s, o = {})` — как приехало: сплющенная булка, котлета съехала, огурчик где-то
+- `pattyP(x, y, s, rot = 0, bite = 0)`
+- `burgerBox(x, y, s, o = {})` — картонная коробка-«раскладушка»; open 0..1 (крышка встаёт сзади), pickleLid — огурчик прилип к крышке изнутри
+- `marblesP(x, y, n, seed, r0 = 14)`
+- `sodaCup(x, y, s)`
+- `ketchupP(x, y, s)`
+- `nightCity(t)`
+- `studioWall(t, o = {})`
+- `barCounter(t, o = {})`
+- `studioFg(t)` — монстера у края
+- `studioLight(t, fn)`
+- `dinerBg(seed, t)`
+- `hoursIns(t, c)` — Макдоналдс: минута в ресторане против часов на съёмке
+- `soupIns(t, c)` — Кэмпбелл 1970: стеклянные шарики на дне тарелки
+- `propsIns(t, c)` — клей вместо молока, мороженое из жира
+- `reviewIns(t, c)` — что делать: фото из отзывов
+
+## hf/episodes/ep28/set.js — Эп. 28 «Закрывать приложения — экономит батарею?» — декорация: ночной лес, поход. Никита сидит на бревне у оранжевой палатки,
+- `flick(t, k = 1)`
+- `campFire(x, y, s, t)`
+- `kettleP(x, y, s, t)` — тренога
+- `mugP(x, y, s, t)`
+- `backpackP(x, y, s)`
+- `powerbankP(x, y, s)`
+- `lanternP(x, y, s, t)`
+- `mothP(t)`
+- `tinyPhone(x, y, s, pct, t, o = {})` — телефон в руке крупнее: заряд и, если надо, плитки приложений
+- `nightSky(t)`
+- `pine(x, y, h, col, seed)`
+- `forestMid(t)`
+- `campMid(t, o = {})`
+- `campFg(t)` — еловая лапа у края
+- `campLight(t, fn)`
+- `mapBg(seed, t)`
+- `appleIns(t, c)` — поддержка Эпл + ответ «Нет»
+- `sleepIns(t, c)` — спит — дёшево, с нуля — дорого
+- `drainIns(t, c)` — что жрёт: 1 экран, 2 фон, 3 поиск сети
+- `tipsIns(t, c)` — что делать в походе
+
+## hf/episodes/ep29/set.js — Эп. 29 «Кот всегда падает на лапы?» — декорация: комната на 9-м этаже панельки, апрельский день, окно нараспашку, занавеска дышит на ветру.
+- `wateringCan(x, y, s, rot = 0, pour = 0)`
+- `pigeonP(x, y, s, t, o = {})`
+- `netTorn(x, y, s)`
+- `springCity(t)`
+- `roomWall(t, o = {})`
+- `roomMid(t, o = {})`
+- `curtainFg(t)`
+- `roomLight(t, fn)`
+- `xrayBg(seed, t)`
+- `catSil(x, y, s, rot, col = '#1c1512', legs = 'down')`
+- `reflexIns(t, c)` — рефлекс переворота: 3–4 недели
+- `clinicIns(t, c)` — 1987, Нью-Йорк: 132 кота за 5 месяцев
+- `speedIns(t, c)` — разгоняется и растопыривается
+- `biasIns(t, c)` — ошибка выжившего
+- `netIns(t, c)` — что делать
+
+## hf/episodes/ep30/set.js — Эп. 30 «Кнопка на светофоре — пустышка?» — декорация: зимний перекрёсток в сумерках, снег, гирлянды над улицей, пекарня с тёплой витриной.
+- `btnBox(x, y, s, t, o = {})`
+- `pedSignal(x, y, s, green, t)`
+- `carP(x, y, s, col, seed, dir = 1)`
+- `snowfall(t, n, seed, sz, sp)`
+- `breathP(x, y, t, k = 1)`
+- `duskCity(t)`
+- `streetMid(t, o = {})`
+- `walkMid(t, o = {})`
+- `walkFg(t)`
+- `streetLight(t, o = {})`
+- `asphaltBg(seed, t)`
+- `miniBtn(x, y, s, dead)`
+- `nytIns(t, c)` — Нью-Йорк Таймс, 2004
+- `liftIns(t, c)` — закон 1990 и кнопка «закрыть»
+- `thermoIns(t, c)` — термостаты-пустышки
+- `controlIns(t, c)` — иллюзия контроля и что делать
+
+## hf/episodes/ep31/set.js — Эп. 31 «Инкогнито тебя прячет?» — декорация: ночной домашний «офис» в углу комнаты: стол, рабочий ноутбук с наклейкой «ПРОПУСК», лампа, кружка «РАБОТНИК МЕСЯЦА» (лор),
+- `hatGlasses(x, y, s, col = '#e8e2f2')`
+- `laptopP(x, y, s, t, o = {})`
+- `chiefPhone(x, y, s, t, ring)`
+- `figurine(x, y, s, rot)`
+- `mugBoss(x, y, s, t)`
+- `nightTown(t)`
+- `officeWall(t)`
+- `officeMid(t, o = {})`
+- `officeFg(t)` — край второго кресла
+- `officeLight(t, o = {})`
+- `deskBg(seed, t)`
+- `incogIns(t, c)` — что пишет сам Chrome
+- `suitIns(t, c)` — иск 2020 → соглашение 2024
+- `hidesIns(t, c)` — от кого на самом деле прячет
+- `workIns(t, c)` — что делать
 
