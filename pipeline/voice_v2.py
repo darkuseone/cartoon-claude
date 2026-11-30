@@ -39,11 +39,13 @@ def squeeze(a, thr_db=-42, max_pause=0.16, keep=0.1, pad=0.03, tail=0.1):
     win = int(0.01 * SR)
     n = len(a) // win
     rms = np.sqrt(np.mean(a[: n * win].reshape(n, win) ** 2, axis=1) + 1e-12)
-    thr_db = min(thr_db, 20 * np.log10(rms.max()) - 36)
     loud = 20 * np.log10(rms) > thr_db
-    idx = np.where(loud)[0]
+    soft = 20 * np.log10(rms) > min(thr_db, 20 * np.log10(rms.max()) - 36)      # края — по относительному порогу (тихий конец слова не теряется), паузы внутри — по прежнему
+    idx = np.where(soft)[0]
     a = a[max(idx[0] * win - int(pad * SR), 0): min((idx[-1] + 1) * win + int(tail * SR), len(a))]
-    loud = loud[idx[0]: idx[-1] + 1]
+    loud = loud[idx[0]: idx[-1] + 1].copy()
+    on = np.where(loud)[0]
+    if len(on): loud[: on[0]] = True; loud[on[-1]:] = True                    # тихие начало и конец реплики не ужимать
     out, i = [], 0
     while i < len(loud):
         j = i

@@ -19,7 +19,7 @@ const EP = { title: ['БУРГЕР КАК', 'В РЕКЛАМЕ?'], cens: { '…�
   hideMat: [['n06', '…Пиздец', CUE.wtf], ['t07', '…Блять', CUE.mat]] };
 const GRADE = { sat: 1.3, con: 1.08, bri: 1.02 };
 const TOMP = { x: 910, y: COUNTER - 239, s: 0.62 }, NIKX = 330, NIKS = 0.95, NY = 1041;
-const REST = { l: [-60, 210, 'open'], r: [150, 120, 'fist'] }, BOXH = { l: [-60, 210, 'open'], r: [250, 100, 'open'] }, POINTTV = { l: [-60, 210, 'open'], r: [210, -110, 'point'] };
+const REST = { l: [-60, 210, 'open'], r: [150, 120, 'fist'] }, BOXH = { l: [-60, 210, 'open'], r: [250, 100, 'open'] }, POINTTV = { l: [-60, 210, 'open'], r: [210, -110, 'open'] };
 const LIDP = { l: [-60, 210, 'open'], r: [240, 60, 'point'] }, OPEN = { l: [-170, 100, 'open'], r: [170, 100, 'open'] }, HEAD = { l: [-120, -60, 'open'], r: [120, -60, 'open'] };
 const MARB = { l: [-60, 210, 'open'], r: [250, 20, 'fist'] }, MARBO = { l: [-60, 210, 'open'], r: [250, 40, 'open'] };
 const lerpArm = (a, b, k) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k), b[2]];
