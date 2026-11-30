@@ -21,7 +21,7 @@ const EP = { title: ['ИНКОГНИТО', 'ТЕБЯ ПРЯЧЕТ?'], cens: { '�
 const GRADE = { sat: 1.25, con: 1.1, bri: 1.02 };
 const TOMP = { x: 610, y: SHELF - 239, s: 0.62 }, NIKX = 290, NIKS = 0.95, NY = 1041;
 const TYPE = t => ({ l: [lerp(140, 180, 0.5 + 0.5 * Math.sin(t * 17)), 140, 'open'], r: [lerp(230, 260, 0.5 + 0.5 * Math.sin(t * 19 + 1)), 130, 'open'] });
-const POINT = { l: [-60, 210, 'open'], r: [240, 40, 'point'] }, OPEN = { l: [-170, 100, 'open'], r: [170, 100, 'open'] }, HEAD = { l: [-120, -60, 'open'], r: [120, -60, 'open'] };
+const POINT = { l: [-60, 210, 'open'], r: [250, 90, 'point'] }, OPEN = { l: [-170, 100, 'open'], r: [170, 100, 'open'] }, HEAD = { l: [-120, -60, 'open'], r: [120, -60, 'open'] };
 const COVER = { l: [190, 60, 'open'], r: [250, 60, 'open'] };
 const ringing = t => t > CUE.chief - 0.3 && t < CUE.loop - 0.6;
 const dbl = t => t > CUE.inside && t < CUE.loop - 0.6;

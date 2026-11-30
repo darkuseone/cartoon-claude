@@ -248,7 +248,7 @@ function hand(pose, sd, o) {
   if (fist) for (let q = 0; q < 3; q++) stroke([[-14 + q * 14, 20], [-14 + q * 14, 30]], NC.skinD, 2.6);
   else for (let q = 0; q < 3; q++) stroke([[-14 + q * 14, 22], [-14 + q * 14, 42]], NC.skinD, 2.6);
   blobP([[sd * 18, 2], [sd * 40, 12], [sd * 36, 28], [sd * 20, 22]], NC.skin, { seed: 94 + sd, lw: 2.4 });
-  if (pose === 'point') { piece([[-8, 30], [8, 30], [7, 84], [-7, 84]], NC.skin, { seed: 96, lw: 2.4 }); stroke([[-4, 76], [4, 76]], NC.skinD, 2); }
+  if (pose === 'point') { const fx = sd * 13; piece([[fx - 7, 28], [fx + 7, 28], [fx + 6, 80], [fx - 6, 80]], NC.skin, { seed: 96, lw: 2.4 }); stroke([[fx - 3, 72], [fx + 3, 72]], NC.skinD, 2); }   // указательный — со стороны большого пальца, не по центру (по центру читался как средний)
 }
 function nikHead(o) {
   const t = o.t ?? 0, mood = o.mood || '', lk = o.lk || [0, 0];
