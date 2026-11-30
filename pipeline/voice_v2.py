@@ -33,14 +33,16 @@ def decode(path, tempo):
     return np.frombuffer(out, dtype=np.float32).copy()
 
 
-def squeeze(a, thr_db=-42, max_pause=0.16, keep=0.1, pad=0.03):
-    """Срезает тишину по краям и ужимает внутренние паузы длиннее max_pause до keep."""
+def squeeze(a, thr_db=-42, max_pause=0.16, keep=0.1, pad=0.03, tail=0.1):
+    """Срезает тишину по краям и ужимает внутренние паузы длиннее max_pause до keep.
+    Порог — не выше «пик − 36 дБ»: тихая реплика (шёпот, «sad, quiet») иначе теряла мягкий конец слова (эп. 27: «…к крышке» обрывалось)."""
     win = int(0.01 * SR)
     n = len(a) // win
     rms = np.sqrt(np.mean(a[: n * win].reshape(n, win) ** 2, axis=1) + 1e-12)
+    thr_db = min(thr_db, 20 * np.log10(rms.max()) - 36)
     loud = 20 * np.log10(rms) > thr_db
     idx = np.where(loud)[0]
-    a = a[max(idx[0] * win - int(pad * SR), 0): min((idx[-1] + 1) * win + int(pad * SR), len(a))]
+    a = a[max(idx[0] * win - int(pad * SR), 0): min((idx[-1] + 1) * win + int(tail * SR), len(a))]
     loud = loud[idx[0]: idx[-1] + 1]
     out, i = [], 0
     while i < len(loud):

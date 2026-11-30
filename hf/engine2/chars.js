@@ -120,7 +120,7 @@ function tomHead(o) {
   // морда: белая «буква W», нос, рот
   [-1, 1].forEach(sd => ellP(sd * 33, 62, 46, 34, TC.light, { seed: 36 + sd, lw: 2.4 }));
   ellP(0, 92, 30, 18, TC.light, { seed: 38, line: false });
-  let m = o.m || { open: 0, round: 0 }; if ((o.jaw ?? 0) > m.open) m = { open: o.jaw, round: o.jawR ?? 0.3 };
+  let m = o.m || { open: 0, round: 0 }; const jawT = (o.jaw ?? 0) * (m.talking ? 0.25 : 1); if (jawT > m.open) m = { open: jawT, round: o.jawR ?? 0.3, talking: m.talking };
   if (o.vein) { push(110, -100, o.vein); [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => stroke([[a * 16, b * 16], [a * 5, b * 5]], '#c8241c', 6)); pop(); }
   if (o.blush) [-1, 1].forEach(sd => ellP(sd * 120, 40, 26, 14, '#f08a9a', { line: false, a: 0.5 * o.blush, tex: false }));
   if (mood === 'strain' || mood === 'pain') mouth(0, 92, 64, m, { clench: m.open < 0.15, smile: -0.3 });
@@ -255,7 +255,7 @@ function nikHead(o) {
   // уши
   [-1, 1].forEach(sd => { ellP(sd * 96, 6, 16, 24, NC.skin, { seed: 100 + sd }); stroke([[sd * 96, -6], [sd * 102, 6], [sd * 96, 16]], NC.skinD, 3); });
   // голова: широкий овал с подбородком (взрослые пропорции)
-  const jw = (o.jaw ?? 0) * 26;                                    // отвисшая челюсть вытягивает подбородок (шок, ужас) — эмоция читается силуэтом
+  const jw = (o.jaw ?? 0) * ((o.m && o.m.talking) ? 0.4 : 1) * 26;                                    // отвисшая челюсть вытягивает подбородок (шок, ужас) — эмоция читается силуэтом
   const head = [[0, -102], [72, -94], [98, -42], [98, 22], [82, 76 + jw * 0.4], [44, 110 + jw * 0.85], [0, 120 + jw], [-44, 110 + jw * 0.85], [-82, 76 + jw * 0.4], [-98, 22], [-98, -42], [-72, -94]];
   blobP(head, NC.skin, { seed: 101, shade: () => {
     const r = rng(102); ctx.fillStyle = '#8a6a58'; for (let i = 0; i < 90; i++) { const a = 0.2 + r() * 2.7, rr = 0.6 + r() * 0.4, x = Math.cos(a) * 84 * rr, y = 44 + Math.sin(a) * 72 * rr; if (y < 60) continue; ctx.globalAlpha = 0.55; ctx.fillRect(x, y, 2.4, 2.4); }   // щетина
@@ -285,8 +285,8 @@ function nikHead(o) {
   // нос — короткий штрих
   stroke([[4, 14], [12, 32], [0, 36]], '#b98974', 3.4);
   // рот
-  let m = o.m || { open: 0, round: 0 }; if ((o.jaw ?? 0) > m.open) m = { open: o.jaw, round: o.jawR ?? 0.3 };
-  if (o.mshape) nikMouth(o.mshape, Math.max(m.open, o.jaw ?? 0), m.open, jw);
+  let m = o.m || { open: 0, round: 0 }; const jawE = (o.jaw ?? 0) * (m.talking ? 0.25 : 1); if (jawE > m.open) m = { open: jawE, round: o.jawR ?? 0.3, talking: m.talking };   // говорит — рот по звуку (липсинк), молчит — держит эмоцию
+  if (o.mshape) nikMouth(o.mshape, m.open, m.talking ? m.open : 0, jw);
   else if (o.grin && m.open < 0.06) mouth(0, 60, 74, { open: 0.42 * o.grin, round: 0 }, { smile: 1 });
   else if (mood === 'eww' && m.open < 0.06) { mouth(0, 64, 54, { open: 0.35, round: 0 }, { noTeeth: true }); piece(spline([[-8, 76], [10, 76], [8, 100], [-6, 100]], true, 5), '#e07a8a', { raw: true, lw: 2.2 }); }
   else if (mood === 'dread' && m.open < 0.06) mouth(0, 64, 46, { open: 0.0 }, { smile: -0.9 });
@@ -298,9 +298,10 @@ function nikHead(o) {
   piece(hair, NC.hair, { seed: 120, step: 12, edge: 1.2, shade: () => { piece([[-70, -120], [-10, -140], [40, -134], [10, -112], [-40, -104]], NC.hairL, { seed: 122, line: false, a: 0.8 }); [[-80, -110, -40, -80], [-20, -130, 10, -96], [40, -128, 60, -90], [90, -100, 100, -70]].forEach(v => stroke([[v[0], v[1]], [v[2], v[3]]], NC.hairL, 5)); } });
   // брови — поверх чёлки (под ней их не было видно, и лицо «не играло»); главный носитель эмоции у взрослого лица
   const br = o.brow ?? 0, ba = o.browA ?? 0, lid0 = Math.min(lid, 0.6);
-  [-1, 1].forEach(sd => { const lift = br * 15 + sd * ba * 15 - lid0 * 8, inner = o.browIn ?? (mood === 'angry' || mood === 'eww' ? 12 : (mood === 'shock' || mood === 'dread' || mood === 'dumb' ? -9 : 0));
-    const y0 = -52 - lift, arch = 5 - Math.max(inner, 0) * 0.35;
-    piece(spline([[sd * 12, y0 + inner * 1.15], [sd * 36, y0 - arch - 4], [sd * 62, y0 + 2], [sd * 60, y0 + 11], [sd * 36, y0 - arch + 7], [sd * 12, y0 + 11 + inner * 1.15]], true, 4), '#2a170e', { raw: true, lw: 2.4 }); });
+  // 12.2026 (владелец): чёрные толстые брови «не идут» → цвет волос, тонкие, ход умеренный — «как раньше, но чуть эмоциональнее»
+  [-1, 1].forEach(sd => { const lift = br * 11 + sd * ba * 11 - lid0 * 6, inner = 0.75 * (o.browIn ?? (mood === 'angry' || mood === 'eww' ? 12 : (mood === 'shock' || mood === 'dread' || mood === 'dumb' ? -9 : 0)));
+    const y0 = -54 - lift, arch = 4 - Math.max(inner, 0) * 0.3;
+    piece(spline([[sd * 14, y0 + inner], [sd * 36, y0 - arch - 2], [sd * 58, y0 + 2], [sd * 57, y0 + 7], [sd * 36, y0 - arch + 4], [sd * 14, y0 + 6 + inner]], true, 4), NC.hair, { raw: true, lw: 1.6 }); });
   if (o.wrinkle ?? (br > 0.75 ? (br - 0.75) * 4 : 0)) { const wk = Math.min(1, o.wrinkle ?? (br - 0.75) * 4); [-1, 1].forEach(sd => stroke([[sd * 30, -88 - br * 6], [sd * 44, -91 - br * 6], [sd * 56, -87 - br * 6]], '#b98974', 2.4, { a: 0.8 * wk })); }
   if ((o.foil ?? 0) > 0) foilHat(o.foilLift ?? 0, t);
   if (o.tears) [-1, 1].forEach(sd => { const ph = (step(t) * 1.2) % 1; stroke([[sd * 34, 24], [sd * 38, 24 + 70 * o.tears]], '#7cc8f2', 7, { a: 0.85 }); piece(spline([[sd * 38, 30 + ph * 60], [sd * 46, 44 + ph * 60], [sd * 38, 54 + ph * 60], [sd * 30, 44 + ph * 60]], true, 5), '#9fd8ff', { raw: true, lw: 1.6 }); });
