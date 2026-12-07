@@ -89,6 +89,6 @@ function careIns(t, c) {                                             // что �
   push(540, 740, 1, -0.01); card(0, 0, 900, 700, 0, 33731, '#fbfaf2'); txt('РЫБКА ЗАПОМИНАЕТ', 0, -290, 50, { font: 'Inter Black', col: '#1c1512', maxW: 840 });
   if (t > c.glass - 0.2) { stampX(-360, -150, 0.6, pr(t, c.glass - 0.2, c.glass + 0.2)); txt('не стучать по стеклу', -300, -136, 44, { font: 'Inter Black', col: '#c8243c', align: 'left', maxW: 680 }); }
   if (t > c.time - 0.2) { check(-360, 0, 0.8, pr(t, c.time - 0.2, c.time + 0.2)); txt('кормить в одно время', -300, 14, 44, { font: 'Inter Black', col: '#2a6a3a', align: 'left', maxW: 680 }); }
-  if (t > c.you - 0.2) { push(0, 180, popK(t, c.you - 0.2, 0.3)); txt('помнит тебя. И кота.', 0, 0, 48, { font: 'Inter Black', col: '#2a5a8a', maxW: 840 }); pop(); }
+  if (t > c.you2 - 0.2) { push(0, 180, popK(t, c.you2 - 0.2, 0.3)); txt('помнит тебя. И кота.', 0, 0, 48, { font: 'Inter Black', col: '#2a5a8a', maxW: 840 }); pop(); }
   pop();
 }

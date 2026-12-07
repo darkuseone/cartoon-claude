@@ -85,6 +85,6 @@ function okIns(t, c) {                                               // что �
   push(540, 740, 1, -0.01); card(0, 0, 900, 720, 0, 32731, '#fbfaf2'); txt('ХРУСТЕТЬ МОЖНО?', 0, -300, 50, { font: 'Inter Black', col: '#1c1512' });
   if (t > c.one - 0.2) txt('опыт — на 1 человеке', 0, -200, 40, { font: 'Inter Black', col: '#4a4038', maxW: 840 });
   if (t > c.nopain - 0.2) { check(-360, -70, 0.8, pr(t, c.nopain - 0.2, c.nopain + 0.2)); txt('не болит, не опухает — хрусти', -300, -56, 42, { font: 'Inter Black', col: '#2a6a3a', align: 'left', maxW: 680 }); }
-  if (t > c.doctor - 0.2) { stampX(-360, 90, 0.6, pr(t, c.doctor - 0.2, c.doctor + 0.2)); txt('болит — к врачу', -300, 104, 46, { font: 'Inter Black', col: '#c8243c', align: 'left', maxW: 680 }); }
+  if (t > c.doc2 - 0.2) { stampX(-360, 90, 0.6, pr(t, c.doc2 - 0.2, c.doc2 + 0.2)); txt('болит — к врачу', -300, 104, 46, { font: 'Inter Black', col: '#c8243c', align: 'left', maxW: 680 }); }
   pop();
 }
