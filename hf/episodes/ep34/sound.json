@@ -1,0 +1,11 @@
+{"voice": "../episodes/ep34_monetka/out/voice.wav", "key": "E",
+ "music": [{"type": "night", "from": 0.2, "to": "Lt02-0.05", "g": 0.07}, {"type": "pluck", "from": "Lt02-0.05", "to": "Ln03"}, {"type": "pluck", "from": "Lt03-0.05", "to": "Ln04"},
+   {"type": "tension", "from": "Lt04-0.05", "to": "Ln05", "g": 0.06}, {"type": "night", "from": "Ln05", "to": "pack+0.4", "g": 0.06}, {"type": "stop", "at": "pack+0.6"},
+   {"type": "endsting", "at": "sub-0.1"}, {"type": "night", "from": "sub+0.4", "to": "loop+0.6", "g": 0.06}],
+ "stings": ["Lt02-0.05", "Lt03-0.05", "Lt04-0.05"],
+ "sfx": [["cc0:gulls", 0.0, 0.03, {"to": "loop"}], ["cc0:engine", 0.0, 0.05, {"to": "loop"}], ["clink", 0.6, 0.3], ["clink", 2.6, 0.3], ["clink", 4.6, 0.3], ["slam", "put", 0.4],
+   ["cc0:whoosh", "tumble-0.2", 0.3], ["pop", "air", 0.3], ["slam", "kmh", 0.35], ["slam", "forty", 0.35], ["pop", "hurt", 0.3], ["slam", "kill", 0.35], ["pop", "flick", 0.3],
+   ["pop", "pen", 0.3], ["pop", "phone", 0.3], ["slam", "maim", 0.35], ["cc0:coins", "pack-0.3", 0.4, {"dur": 0.8}], ["slam", "mat", 0.7], ["slam", "brick", 0.35],
+   ["cc0:whoosh", "fountain-0.4", 0.3], ["clink", "fountain+0.3", 0.5], ["pop", "sub", 0.3], ["meow", "loop", 0.25],
+   ["cc0:whoosh", "Lt01-0.08", 0.3], ["cc0:whoosh", "Ln02-0.08", 0.3], ["cc0:whoosh", "Ln03-0.08", 0.3], ["cc0:whoosh", "Ln04-0.08", 0.3], ["cc0:whoosh", "Ln05-0.08", 0.3], ["cc0:whoosh", "brick-0.28", 0.3], ["cc0:whoosh", "Lt06-0.1", 0.3]],
+ "bleep": [["mat-0.03", "mat+0.6"]], "levels": {"music": 0.2, "fx": 0.45}}

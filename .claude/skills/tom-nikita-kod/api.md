@@ -644,3 +644,74 @@
 - `hidesIns(t, c)` — от кого на самом деле прячет
 - `workIns(t, c)` — что делать
 
+## hf/episodes/ep32/set.js — Эп. 32 «Хрустеть пальцами — будет артрит?» — декорация: ночная прачечная самообслуживания, 2:15. Ряд стиральных машин крутит бельё,
+- `washer(x, y, s, t, seed, o = {})` — стиральная машина: барабан крутится, бельё кувыркается
+- `handIcon(x, y, s, sd, col, o = {})`
+- `laundryBasket(x, y, s)`
+- `wetStreet(t)`
+- `laundryWall(t)`
+- `laundryMid(t, o = {})`
+- `laundryFg(t)`
+- `tubeLight(t)` — мигающая лампа дневного света
+- `laundryLight(t, fn)`
+- `gridBg(seed, t)`
+- `ungerIns(t, c)` — доктор Ангер: 60 лет, только левая рука
+- `mriIns(t, c)` — МРТ 2015: в суставе возникает пузырь
+- `okIns(t, c)` — что делать
+
+## hf/episodes/ep33/set.js — Эп. 33 «У рыбки память 3 секунды?» — декорация: вечерняя комната, закат в окне, на комоде новый аквариум с золотой рыбкой и замком.
+- `goldfish(x, y, s, t, o = {})`
+- `tankP(x, y, s, t, o = {})` — аквариум: вода, песок, замок, водоросли, пузыри, рыбка
+- `fishFood(x, y, s, rot = 0)`
+- `sunsetCity(t)`
+- `fishWall(t)`
+- `fishMid(t, o = {})`
+- `fishFg(t)` — фикус у края
+- `fishLight(t, fn)`
+- `waterBg(seed, t)`
+- `leverIns(t, c)` — Плимут: рычаг работал час в день
+- `seaIns(t, c)` — Израиль: звук кормёжки помнили 4–5 месяцев
+- `careIns(t, c)` — что делать
+
+## hf/episodes/ep34/set.js — Эп. 34 «Монетка с небоскрёба убьёт?» — декорация: ночная крыша 40-этажки, защитная сетка у края, антенна с красным огнём, бак с водой.
+- `coinP(x, y, s, rot = 0, flip = 1)`
+- `coinRoll(x, y, s, rot)`
+- `cityBelow(t)`
+- `roofMid(t)`
+- `roofTop(t, o = {})`
+- `roofFg(t)`
+- `roofLight(t, fn)`
+- `boardBg(seed, t)`
+- `speedIns(t, c)` — монетка кувыркается и не разгоняется
+- `flickIns(t, c)` — больно — да, убить — нет
+- `dangerIns(t, c)` — ручка и телефон — калечат
+
+## hf/episodes/ep35/set.js — Эп. 35 «Мы используем 10 % мозга?» — декорация: пустой ночной кинозал после последнего сеанса, на экране ползут титры и гигантский мозг «100 %».
+- `popcornBucket(x, y, s, t, o = {})`
+- `brainP(x, y, s, col = '#f2a8b8', o = {})`
+- `sodaCup2(x, y, s, rot = 0)`
+- `cinemaScreen(t)`
+- `cinemaHall(t)`
+- `heroRow(t, o = {})`
+- `rowFg(t)`
+- `cinemaLight(t, fn)`
+- `scanBg(seed, t)`
+- `energyIns(t, c)` — 2 % веса — 20 % энергии
+- `scanIns(t, c)` — томограф: за сутки работают почти все области
+- `mythIns(t, c)` — испорченный телефон: автора не нашли
+
+## hf/episodes/ep36/set.js — Эп. 36 «Кот видит в темноте?» — декорация: ночная кухня во время блэкаута. Холодильник выключен, в окне тёмные дома (свет только свечками),
+- `candleJar(x, y, s, t)`
+- `stoolP(x, y, s)`
+- `tailOnFloor(x0, y0, x1, t, stepped)`
+- `eyeShine(x, y, s, k)`
+- `blackoutNight(t)`
+- `nightKitchenWall(t)`
+- `nightKitchen(t, o = {})`
+- `tableFg(t)`
+- `blackoutLight(t, o = {})`
+- `eyesBg(seed, t)`
+- `lightIns(t, c)` — в 6 раз меньше света, но 0 / 6 = 0
+- `mirrorIns(t, c)` — зеркальный слой за сетчаткой
+- `whiskerIns(t, c)` — усы и нос
+

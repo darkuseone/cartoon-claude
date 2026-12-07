@@ -1,0 +1,10 @@
+{"voice": "../episodes/ep35_mozg/out/voice.wav", "key": "D",
+ "music": [{"type": "night", "from": 0.2, "to": "Lt02-0.05", "g": 0.07}, {"type": "pluck", "from": "Lt02-0.05", "to": "Ln03"}, {"type": "pluck", "from": "Lt03-0.05", "to": "Ln04"},
+   {"type": "pluck", "from": "Lt04-0.05", "to": "Ln05"}, {"type": "night", "from": "Ln05", "to": "noStudy+0.5", "g": 0.06}, {"type": "stop", "at": "noStudy+0.7"},
+   {"type": "endsting", "at": "sub-0.1"}, {"type": "night", "from": "sub+0.4", "to": "loop+0.6", "g": 0.06}],
+ "stings": ["Lt02-0.05", "Lt03-0.05", "Lt04-0.05"],
+ "sfx": [["chomp", 0.6, 0.4], ["chomp", 3.0, 0.4], ["chomp", 5.4, 0.4], ["slam", "result", 0.35], ["slam", "tenP", 0.3], ["pop", "w2", 0.3], ["slam", "e20", 0.35], ["pop", "ballast", 0.3],
+   ["pop", "all", 0.3], ["pop", "sleep", 0.3], ["cc0:splash", "where+0.6", 0.45, {"dur": 0.7}], ["pop", "wrong", 0.3], ["pop", "author", 0.3], ["slam", "myth", 0.45],
+   ["slam", "mat", 0.7], ["slam", "zero+1.6", 0.35], ["chomp", "Lt06+0.6", 0.4], ["chomp", "Lt06+1.4", 0.4], ["chomp", "Lt06+2.2", 0.4], ["pop", "sub", 0.3], ["meow", "loop", 0.25],
+   ["cc0:whoosh", "Lt01-0.08", 0.3], ["cc0:whoosh", "Ln02-0.08", 0.3], ["cc0:whoosh", "Ln03-0.08", 0.3], ["cc0:whoosh", "Ln04-0.08", 0.3], ["cc0:whoosh", "Ln05-0.08", 0.3], ["cc0:whoosh", "zero-0.28", 0.3], ["cc0:whoosh", "Lt06-0.1", 0.3]],
+ "bleep": [["mat-0.03", "mat+0.6"]], "levels": {"music": 0.2, "fx": 0.8}}

@@ -1,0 +1,11 @@
+{"voice": "../episodes/ep32_palcy/out/voice.wav", "key": "A",
+ "music": [{"type": "groove", "from": 0.2, "to": "Lt02-0.05", "g": 0.07}, {"type": "pluck", "from": "Lt02-0.05", "to": "Ln03"}, {"type": "pluck", "from": "Lt03-0.05", "to": "Ln04"},
+   {"type": "pluck", "from": "Lt04-0.05", "to": "Ln05"}, {"type": "groove", "from": "Ln05", "to": "old+0.4", "g": 0.06}, {"type": "stop", "at": "old+0.6"},
+   {"type": "endsting", "at": "sub-0.1"}, {"type": "groove", "from": "sub+0.4", "to": "loop+0.6", "g": 0.06}],
+ "stings": ["Lt02-0.05", "Lt03-0.05", "Lt04-0.05"],
+ "sfx": [["cc0:rain", 0.0, 0.05, {"to": "loop"}], ["cc0:fridge", 0.0, 0.1, {"to": "loop"}], ["click", 0.35, 0.6], ["click", 0.75, 0.6], ["click", 1.15, 0.6], ["slam", "y60", 0.35],
+   ["slam", "why", 0.3], ["pop", "compare", 0.3], ["slam", "noarth", 0.35], ["pop", "ig", 0.3], ["click", "bones-0.4", 0.6], ["click", "bones-0.1", 0.6],
+   ["pop", "apart", 0.3], ["slam", "bubble", 0.3], ["pop", "mri", 0.3], ["cc0:lick", "Ln04+0.2", 0.3], ["pop", "nopain", 0.3], ["pop", "doc2", 0.3],
+   ["click", "idea-0.3", 0.6], ["slam", "mat", 0.7], ["slam", "science", 0.35], ["click", "sleep+0.3", 0.6], ["pop", "sub", 0.3], ["meow", "loop", 0.25],
+   ["cc0:whoosh", "Lt01-0.08", 0.3], ["cc0:whoosh", "Ln02-0.08", 0.3], ["cc0:whoosh", "Ln03-0.08", 0.3], ["cc0:whoosh", "Ln04-0.08", 0.3], ["cc0:whoosh", "Ln05-0.08", 0.3], ["cc0:whoosh", "science-0.28", 0.3], ["cc0:whoosh", "Lt06-0.1", 0.3]],
+ "bleep": [["mat-0.03", "mat+0.6"]], "levels": {"music": 0.2, "fx": 1.0}}

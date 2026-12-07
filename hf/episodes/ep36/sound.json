@@ -1,0 +1,11 @@
+{"voice": "../episodes/ep36_temnota/out/voice.wav", "key": "D",
+ "music": [{"type": "night", "from": 0.2, "to": "Lt02-0.05", "g": 0.07}, {"type": "pluck", "from": "Lt02-0.05", "to": "Ln03"}, {"type": "night", "from": "Ln03", "to": "Lt03-0.05", "g": 0.06},
+   {"type": "pluck", "from": "Lt03-0.05", "to": "Ln04"}, {"type": "pluck", "from": "Lt04-0.05", "to": "Ln05"}, {"type": "night", "from": "Ln05", "to": "mustache+0.4", "g": 0.06}, {"type": "stop", "at": "mustache+0.6"},
+   {"type": "endsting", "at": "sub-0.1"}, {"type": "night", "from": "sub+0.4", "to": "loop+0.6", "g": 0.06}],
+ "stings": ["Lt02-0.05", "Lt03-0.05", "Lt04-0.05"],
+ "sfx": [["cc0:crickets", 0.0, 0.06, {"to": "loop"}], ["cc0:steps", 1.8, 0.3, {"dur": 2.2}], ["meow", "ay-0.05", 0.7], ["slam", "ay", 0.4], ["slam", "nothing", 0.35],
+   ["cc0:lick", "Ln02+0.2", 0.3], ["pop", "six", 0.3], ["slam", "zero", 0.35], ["cc0:flash", "Ln03", 0.3, {"dur": 0.5}], ["blip", "Ln03+0.4", 0.3],
+   ["slam", "reflect", 0.35], ["pop", "layer", 0.3], ["pop", "twice", 0.3], ["pop", "nose", 0.3], ["pop", "air", 0.3], ["slam", "mat", 0.7], ["slam", "candle", 0.35],
+   ["cc0:steps", "tail2-0.4", 0.25, {"dur": 1.2}], ["pop", "sub", 0.3], ["meow", "loop", 0.25],
+   ["cc0:whoosh", "Lt01-0.08", 0.3], ["cc0:whoosh", "Ln02-0.08", 0.3], ["cc0:whoosh", "Ln03-0.08", 0.3], ["cc0:whoosh", "Ln04-0.08", 0.3], ["cc0:whoosh", "Ln05-0.08", 0.3], ["cc0:whoosh", "candle-0.28", 0.3], ["cc0:whoosh", "Lt06-0.1", 0.3]],
+ "bleep": [["mat-0.03", "mat+0.6"]], "levels": {"music": 0.2, "fx": 0.6}}

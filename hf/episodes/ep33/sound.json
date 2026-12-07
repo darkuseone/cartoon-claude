@@ -1,0 +1,10 @@
+{"voice": "../episodes/ep33_rybka/out/voice.wav", "key": "G",
+ "music": [{"type": "groove", "from": 0.2, "to": "Lt02-0.05", "g": 0.07}, {"type": "pluck", "from": "Lt02-0.05", "to": "Ln03"}, {"type": "pluck", "from": "Lt03-0.05", "to": "Ln04"},
+   {"type": "pluck", "from": "Lt04-0.05", "to": "Ln05"}, {"type": "groove", "from": "Ln05", "to": "remote+0.4", "g": 0.06}, {"type": "stop", "at": "remote+0.6"},
+   {"type": "endsting", "at": "sub-0.1"}, {"type": "groove", "from": "sub+0.4", "to": "loop+0.6", "g": 0.06}],
+ "stings": ["Lt02-0.05", "Lt03-0.05", "Lt04-0.05"],
+ "sfx": [["bubbles", 0.2, 0.2], ["bubbles", "Lt01", 0.15], ["bubbles", "tank-0.2", 0.25], ["bubbles", "Lt06+0.5", 0.2], ["click", 0.6, 0.5], ["click", 1.4, 0.5], ["slam", "sec3", 0.35], ["slam", "you", 0.35],
+   ["pop", "lever", 0.3], ["pop", "hour", 0.3], ["pop", "came", 0.3], ["slam", "clock", 0.35], ["pop", "sea", 0.3], ["slam", "months", 0.35],
+   ["cc0:lick", "Ln04+0.2", 0.3], ["pop", "glass", 0.3], ["pop", "time", 0.3], ["pop", "you2", 0.3], ["slam", "mat", 0.7], ["slam", "tank", 0.35], ["pop", "sub", 0.3], ["meow", "loop", 0.25],
+   ["cc0:whoosh", "Lt01-0.08", 0.3], ["cc0:whoosh", "Ln02-0.08", 0.3], ["cc0:whoosh", "Ln03-0.08", 0.3], ["cc0:whoosh", "Ln04-0.08", 0.3], ["cc0:whoosh", "Ln05-0.08", 0.3], ["cc0:whoosh", "tank-0.38", 0.3], ["cc0:whoosh", "Lt06-0.1", 0.3]],
+ "bleep": [["mat-0.03", "mat+0.6"]], "levels": {"music": 0.2, "fx": 0.5}}
