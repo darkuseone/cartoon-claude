@@ -8,4 +8,4 @@
    ["slam", "reflect", 0.35], ["pop", "layer", 0.3], ["pop", "twice", 0.3], ["pop", "nose", 0.3], ["pop", "air", 0.3], ["slam", "mat", 0.7], ["slam", "candle", 0.35],
    ["cc0:steps", "tail2-0.4", 0.25, {"dur": 1.2}], ["pop", "sub", 0.3], ["meow", "loop", 0.25],
    ["cc0:whoosh", "Lt01-0.08", 0.3], ["cc0:whoosh", "Ln02-0.08", 0.3], ["cc0:whoosh", "Ln03-0.08", 0.3], ["cc0:whoosh", "Ln04-0.08", 0.3], ["cc0:whoosh", "Ln05-0.08", 0.3], ["cc0:whoosh", "candle-0.28", 0.3], ["cc0:whoosh", "Lt06-0.1", 0.3]],
- "bleep": [["mat-0.03", "mat+0.6"]], "levels": {"music": 0.2, "fx": 0.6}}
+ "bleep": [["mat-0.03", "mat+0.6"]], "levels": {"music": 0.12, "fx": 0.42}}
