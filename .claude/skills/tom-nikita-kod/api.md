@@ -715,3 +715,120 @@
 - `mirrorIns(t, c)` — зеркальный слой за сетчаткой
 - `whiskerIns(t, c)` — усы и нос
 
+## hf/episodes/ep37/set.js — Эп. 37 «Бутерброд всегда маслом вниз?» — декорация: комната в студенческой общаге, зимнее утро, рассвет.
+- `toastSide(x, y, s, rot, o = {})` — бутерброд сбоку: хлеб + слой масла сверху (rot = π — маслом вниз)
+- `toastFlat(x, y, s)` — бутерброд в руке
+- `tapeRoll(x, y, s)`
+- `coinP(x, y, s, t)`
+- `butterDish(x, y)`
+- `plateT(x, y)`
+- `toasterP(x, y, t)`
+- `mugSteam(x, y, t, col = '#3a8ac8')`
+- `bookStack(x, y)`
+- `fallToast(t, t0, x0, y0, dir = 1, dur = 0.5, dx = 70)`
+- `drawFall(f)`
+- `dormSky(t)`
+- `dormWall(t)`
+- `bunkBed(t)`
+- `dormRoom(t)`
+- `chairBack(x)`
+- `chairSeat(x)`
+- `deskFront()` — стол на ножках — под ним виден пол, мини-холодильник соседа
+- `deskItems(t, o = {})`
+- `floorToasts(n)`
+- `deskFg(t)`
+- `dormLight(t)`
+- `clothBg(seed, t)`
+- `halfIns(t, c)` — полоборота до пола
+- `matthewsIns(t, c)` — Мэтьюз, Шнобелевка, 62 %
+- `tallIns(t, c)` — стол 3 метра — полный оборот
+
+## hf/episodes/ep38/set.js — Эп. 38 «Бык бесится от красного?» — декорация: деревенский выгон у дедовой дачи, летний полдень.
+- `capP(x, y, s, rot = 0)`
+- `cloakP(x, y, s, k, t)`
+- `butterflyP(x, y, t, s = 1)`
+- `canisterP(x, y, s)`
+- `bullP(x, y, s, t, o = {})`
+- `farmSky(t)`
+- `pasture(t)`
+- `fenceBack()` — земля по ту сторону (вытоптанная у забора)
+- `fenceFront(t)`
+- `ourSide(t)`
+- `grassFg(t)`
+- `farmLight(t)`
+- `barnBg(seed, t)`
+- `eyeIco(x, y, s, cols)`
+- `coneIns(t, c)` — 3 колбочки vs 2, красный → буро-серый
+- `flagP(x, y, col, s = 1, t = 0)`
+- `bullIco(x, y, s)`
+- `mythIns(t, c)` — «Разрушители легенд»: двигался синий — бык за ним, красный не тронул
+- `doIns(t, c)` — что делать рядом с быком — крафт-записка
+
+## hf/episodes/ep39/set.js — Эп. 39 «Бритьё — борода гуще?» — декорация: барбершоп после закрытия, ночь перед Новым годом.
+- `razorP(x, y, s, rot)`
+- `clipperP(x, y, s, rot, on, t)`
+- `mirrorH(x, y, s)`
+- `towelNeck()`
+- `foamFace(k = 1, shaved = 0)` — пена в координатах головы Никиты: пузырчатые облачка на щеках и подбородке, рот свободен (липсинк)
+- `poleP(x, y, t)`
+- `nightStreet(t)`
+- `barberWall(t)`
+- `barberFloor(t)`
+- `barberChair(x)`
+- `chairFront(x)`
+- `counter(t, o = {})`
+- `dryerFg(t)`
+- `barberLight(t)`
+- `trayBg(seed, t)`
+- `hairStrand(x, y, h, w, tip, col = '#5a3a1a')`
+- `taperIns(t, c)` — свой волос сужается к концу, бритва режет в самом толстом месте
+- `studyIns(t, c)` — не выгорела + дерматологи: разницы ноль
+- `geneIns(t, c)` — от чего густая: гены и гормоны; бриться чаще — раздражение
+
+## hf/episodes/ep40/set.js — Эп. 40 «Кот ест ёлку — заболел?» — декорация: гостиная 31 декабря, поздний вечер.
+- `vetCarrier(x, y, s)`
+- `tangerine(x, y, r, seed)`
+- `ballOrn(x, y, r, col, seed, k = 1)`
+- `lilyP(x, y, s, rot = 0)`
+- `oatPot(x, y, s)`
+- `chewBranch(x1, y1, x2, y2, t)` — нижняя ветка ёлки тянется ко рту Тома
+- `yolkaP(x, t, o = {})`
+- `giftsP(t)`
+- `winterYard(t)`
+- `livingWall(t)`
+- `livingFloor(t)`
+- `poufP()`
+- `coffeeTable(t)`
+- `livingRoom(t, o = {})`
+- `bowlFg(t)`
+- `livingLight(t)`
+- `wrapBg(seed, t)`
+- `catHead(x, y, s, col = '#8a7a6a', sick = 0)`
+- `surveyIns(t, c)` — опрос хозяев ~2000 кошек: перед травой больными почти никто
+- `vomitIns(t, c)` — тошнит часто только каждого 4-го; молодые жуют чаще, тошнит реже → инстинкт
+- `doIns(t, c)` — зачем: древняя привычка от паразитов; посади овёс; хвоя раздражает
+- `lilyIns(t, c)` — лилии смертельны для кошек, даже пыльца
+
+## hf/episodes/ep41/set.js — Эп. 41 «Кофе обезвоживает?» — декорация: магазин ночной заправки на трассе, 3:10 ночи, по дороге на дачу.
+- `kofeCarrier(x, y, s)`
+- `paperCup(x, y, s, rot = 0, o = {})`
+- `waterBottle(x, y, s, rot = 0, lvl = 0.3)`
+- `receiptTally(x, y, n, k)` — чек на прилавке: Том когтем считает остановки
+- `coffeeMachine(t, o = {})`
+- `hotDogs(t)`
+- `register(t)`
+- `cupRow(t, t0, n)`
+- `cupLid(t, t0)`
+- `highway(t)`
+- `shopWall(t, o = {})`
+- `shopFloor(t)`
+- `waterFridge(t)`
+- `counterShop(t, o = {})`
+- `counterFront(t)`
+- `chipsFg(t)`
+- `shopLight(t)`
+- `beanBg(seed, t)`
+- `studyIns(t, c)` — 50 мужчин, 3 дня: 4 чашки кофе vs столько же воды → анализы одинаковые
+- `diurIns(t, c)` — мочегонный эффект — только при большой дозе разом и у непривыкших
+- `limitIns(t, c)` — норма до 400 мг кофеина ≈ 4 чашки; дальше трясучка и бессонница
+

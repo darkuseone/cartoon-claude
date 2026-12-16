@@ -1,0 +1,12 @@
+{"voice": "../episodes/ep41_kofe/out/voice.wav", "key": "E",
+ "music": [{"type": "groove", "from": 0.0, "to": "Lt02-0.05", "g": 0.06}, {"type": "pluck", "from": "Lt02-0.05", "to": "Ln03"}, {"type": "night", "from": "Ln03", "to": "Lt03-0.05", "g": 0.06},
+   {"type": "pluck", "from": "Lt03-0.05", "to": "Ln04"}, {"type": "night", "from": "Ln04", "to": "Lt04-0.05", "g": 0.06}, {"type": "pluck", "from": "Lt04-0.05", "to": "Ln05"}, {"type": "groove", "from": "Ln05", "to": "eight+0.4", "g": 0.06}, {"type": "stop", "at": "eight+0.7"},
+   {"type": "tension", "from": "newyear-0.3", "to": "Lt06-0.1", "g": 0.06}, {"type": "endsting", "at": "sub-0.1"}, {"type": "groove", "from": "sub+0.4", "to": "loop+0.5", "g": 0.06}],
+ "stings": ["Lt02-0.05", "Lt03-0.05", "Lt04-0.05"],
+ "sfx": [["cc0:neon", 0.0, 0.05, {"to": "loop"}], ["cc0:engine", 0.0, 0.04, {"to": "loop"}], ["cc0:fridge", 0.0, 0.04, {"to": "loop"}], ["cc0:switch", 0.1, 0.3], ["cc0:paper", 0.6, 0.3, {"dur": 0.6}], ["slam", "hour", 0.3], ["cc0:pour", "bottle-0.3", 0.2, {"dur": 1.2}],
+   ["slam", "overdrank", 0.35], ["pop", "run", 0.25], ["slam", "liter", 0.3], ["pop", "men", 0.3], ["pop", "days", 0.25], ["pop", "cups", 0.3], ["pop", "water", 0.3], ["slam", "none", 0.35],
+   ["cc0:spoon", "Ln03+0.5", 0.35, {"dur": 0.8}], ["pop", "diu", 0.3], ["pop", "dose", 0.3], ["pop", "rarely", 0.3], ["cc0:lick", "Ln04+0.1", 0.3, {"dur": 1.0}],
+   ["pop", "mg", 0.3], ["pop", "cups4", 0.3], ["slam", "shake", 0.35], ["pop", "eight", 0.3], ["cc0:register", "eight+0.2", 0.25, {"dur": 0.8}], ["slam", "mat", 0.7], ["slam", "sleep", 0.35],
+   ["pop", "sub", 0.3], ["cc0:steps", "again-0.1", 0.4, {"dur": 1.4}], ["cc0:drawer", "loop-0.2", 0.3, {"dur": 0.6}],
+   ["cc0:whoosh", "Lt01-0.08", 0.3], ["cc0:whoosh", "Ln02-0.08", 0.3], ["cc0:whoosh", "Lt02-0.08", 0.3], ["cc0:whoosh", "Ln03-0.08", 0.3], ["cc0:whoosh", "Ln04-0.08", 0.3], ["cc0:whoosh", "Ln05-0.08", 0.3], ["cc0:whoosh", "newyear-0.33", 0.3], ["cc0:whoosh", "Lt06-0.1", 0.3]],
+ "bleep": [["mat-0.03", "mat+0.6"]], "levels": {"music": 0.22, "fx": 0.62}}

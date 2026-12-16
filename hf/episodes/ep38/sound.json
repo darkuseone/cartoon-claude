@@ -1,0 +1,11 @@
+{"voice": "../episodes/ep38_byk/out/voice.wav", "key": "A",
+ "music": [{"type": "tension", "from": 0.0, "to": "Lt01-0.05", "g": 0.07}, {"type": "groove", "from": "Lt01-0.05", "to": "Lt02-0.05", "g": 0.06}, {"type": "pluck", "from": "Lt02-0.05", "to": "Ln03"}, {"type": "tension", "from": "Ln03", "to": "Lt03-0.05", "g": 0.06},
+   {"type": "pluck", "from": "Lt03-0.05", "to": "Ln04"}, {"type": "tension", "from": "Ln04", "to": "Lt04-0.05", "g": 0.06}, {"type": "pluck", "from": "Lt04-0.05", "to": "Ln05"}, {"type": "groove", "from": "Ln05", "to": "invis+0.4", "g": 0.06}, {"type": "stop", "at": "invis+0.7"},
+   {"type": "endsting", "at": "sub-0.1"}, {"type": "tension", "from": "sub+0.4", "to": "loop+0.6", "g": 0.06}],
+ "stings": ["Lt02-0.05", "Lt03-0.05", "Lt04-0.05"],
+ "sfx": [["cc0:cowbell", 0.0, 0.06, {"to": "loop"}], ["cc0:steps", 0.0, 0.35, {"dur": 0.6}], ["slam", 0.1, 0.4], ["cc0:moo", 0.4, 0.4, {"dur": 1.4}], ["slam", "run", 0.35], ["cc0:chew", "Lt01+0.3", 0.2, {"dur": 3}],
+   ["pop", "two", 0.3], ["pop", "three", 0.3], ["pop", "brown", 0.3], ["slam", "viewers", 0.35], ["cc0:whoosh", "Ln03+0.2", 0.25, {"dur": 1.2}], ["cc0:moo", "besit-0.3", 0.5, {"dur": 1.2}], ["slam", "besit", 0.35],
+   ["pop", "blue", 0.3], ["pop", "red", 0.3], ["slam", "motion", 0.35], ["cc0:moo", "Ln04+0.3", 0.3, {"dur": 1.0}], ["slam", "wave", 0.3], ["slam", "lug", 0.3], ["pop", "terr", 0.3],
+   ["cc0:paper", "red2-0.3", 0.3, {"dur": 0.6}], ["pop", "invis", 0.3], ["slam", "mat", 0.7], ["slam", "sees", 0.35], ["pop", "sub", 0.3], ["cc0:steps", "loop-0.4", 0.3, {"dur": 0.6}], ["cc0:moo", "loop-0.3", 0.35, {"dur": 0.8}],
+   ["cc0:whoosh", "Lt01-0.08", 0.3], ["cc0:whoosh", "Ln02-0.08", 0.3], ["cc0:whoosh", "Ln03-0.08", 0.3], ["cc0:whoosh", "Lt03-0.08", 0.3], ["cc0:whoosh", "Ln04-0.08", 0.3], ["cc0:whoosh", "Ln05-0.08", 0.3], ["cc0:whoosh", "sees-0.28", 0.3], ["cc0:whoosh", "Lt06-0.1", 0.3]],
+ "bleep": [["mat-0.03", "mat+0.6"]], "levels": {"music": 0.2, "fx": 0.42}}

@@ -48,3 +48,6 @@
 - `fart.mp3` — Flatulence #3 — Free Download WAV & MP3 | BigSoundBank — https://bigsoundbank.com/flatulence-3-s0241.html — CC0
 - `elevator.mp3` — Elevator, 3 floors — Free Sound Effect Download | BigSoundBank — https://bigsoundbank.com/elevator-3-floors-s1711.html — CC0
 - `train.mp3` — Metro, Paris #2 — Free Download WAV & MP3 | BigSoundBank — https://bigsoundbank.com/metro-paris-2-s0092.html — CC0
+- `shave.mp3` — Shaving — Free Sound Effect Download | BigSoundBank — https://bigsoundbank.com/shaving-s0719.html — CC0
+- `hiss.mp3` — Cat roar #1 — Free Download WAV & MP3 | BigSoundBank — https://bigsoundbank.com/cat-roar-1-s1881.html — CC0
+- `clipper.mp3` — Hair clippersin #1 — Free Sound Effect Download | BigSoundBank — https://bigsoundbank.com/hair-clippersin-1-s0891.html — CC0
