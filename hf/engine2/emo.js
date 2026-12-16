@@ -7,20 +7,20 @@ const EN = {                                                           // Ник
   // 12.2026: эмоцию несут брови (теперь поверх чёлки), наклон век (lidT), форма рта (mshape: o/grim/snarl/frown/grin) и челюсть (jaw тянет подбородок)
   proud:    { mood: '', smirkN: 0.8, lid: 0.32, brow: 0.2, browA: 0.35, lk: [0.4, -0.3] },
   naive:    { mood: 'dumb', smile: 0.9, brow: 0.9, browIn: -6, lk: [0, -0.2] },
-  awe:      { mood: '', eyeS: 1.08, pupS: 1.15, jaw: 0.35, mshape: 'o', brow: 1, browIn: -4, lid: 0, lk: [0, -0.4] },
+  awe:      { mood: '', pupS: 1.05, jaw: 0.3, mshape: 'o', brow: 1, browIn: -4, lid: 0, lk: [0, -0.4] },
   doubt:    { mood: '', lid: 0.42, browA: 1, lidT: 0.3, smile: -0.35, smirkN: 0.3, lk: [0.8, -0.1] },
   dismiss:  { mood: '', lid: 0.58, brow: 0.5, smirkN: 0.8, lk: [-0.6, -0.5] },
-  shock:    { mood: 'shock', eyeS: 1.08, pupS: 0.6, jaw: 0.6, mshape: 'o', brow: 1.1, browIn: -6 },
-  horror:   { mood: 'dread', eyeS: 1.06, pupS: 0.5, pupT: 1, jaw: 0.45, mshape: 'grim', pale: 0.3, sweat: 1, brow: 1.1, browIn: -16 },
+  shock:    { mood: 'shock', pupS: 0.8, jaw: 0.5, mshape: 'o', brow: 1.1, browIn: -6 },
+  horror:   { mood: 'dread', pupS: 0.75, pupT: 0.6, jaw: 0.45, mshape: 'grim', pale: 0.3, sweat: 1, brow: 1.1, browIn: -16 },
   outrage:  { mood: 'angry', browIn: 16, brow: -0.3, lid: 0.15, lidT: 0.45, jaw: 0.2, mshape: 'snarl', blush: 0.2 },
-  panic:    { mood: 'dread', pupS: 0.55, pupT: 1.4, jaw: 0.7, mshape: 'grim', sweat: 1, pale: 0.25, brow: 1.2, browIn: -18 },
+  panic:    { mood: 'dread', pupS: 0.75, pupT: 0.8, jaw: 0.7, mshape: 'grim', sweat: 1, pale: 0.25, brow: 1.2, browIn: -18 },
   sad:      { mood: '', browIn: -14, brow: 0.3, lid: 0.38, lidT: -0.5, smile: -0.7, mshape: 'frown', lk: [0.2, 0.5] },
-  eureka:   { mood: 'dumb', smile: 1, grin: 0.6, mshape: 'grin', jaw: 0.4, brow: 1.2, browIn: -4, pupS: 1.15, lk: [0, -0.4] },
+  eureka:   { mood: 'dumb', smile: 1, grin: 0.6, mshape: 'grin', jaw: 0.35, brow: 1.1, browIn: -4, pupS: 1.05, lk: [0, -0.4] },
   worried:  { mood: 'dread', browIn: -16, brow: 0.6, lidT: -0.4, smile: -0.5, mshape: 'frown', sweat: 0.5, lk: [0.5, 0.2] },
   eww:      { mood: 'eww', browIn: 12, brow: -0.2, lid: 0.5, lidT: 0.2, lk: [0.6, 0.3] },
   smug:     { mood: '', lid: 0.45, brow: 0.1, browA: 0.6, smirkN: 1, smile: 0.3, lk: [-0.5, 0] },     // самодовольный «я же говорил»
   confused: { mood: '', lid: 0.15, browA: -1, brow: 0.3, smile: -0.4, smirkN: -0.4, lk: [0.6, -0.6] },  // «в смысле?» — одна бровь вверх, другая вниз
-  dread:    { mood: '', pupS: 0.6, lid: 0, brow: 0.9, browIn: -14, jaw: 0.15, mshape: 'frown', pale: 0.2, lk: [0.2, 0.1] }   // медленное «осознание»
+  dread:    { mood: '', pupS: 0.8, lid: 0.05, brow: 0.9, browIn: -14, jaw: 0.15, mshape: 'frown', pale: 0.2, lk: [0.2, 0.1] }   // медленное «осознание»
 };
 const ET = {                                                           // Том — сухой усталый профессор: веки, брови, взгляд, полуулыбка
   deadpan:  { lid: 0.62, lk: [-0.8, 0.1], smirk: 0 },

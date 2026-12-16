@@ -266,7 +266,7 @@ function nikHead(o) {
   // глаза-овалы (как в «ЮП»), мешки, веки
   const bl = Math.max(blinkAt(t, 3), o.blink ?? 0); let lid = bl ? 1 : (o.lid ?? 0.12);
   if (mood === 'sleepy') lid = Math.max(lid, 0.5); if (mood === 'shock' || mood === 'dread') lid = bl ? 1 : 0; if (mood === 'eww' || mood === 'sick') lid = Math.max(lid, 0.45);
-  const big = (mood === 'shock' ? 1.15 : 1) * (o.eyeS ?? 1);
+  const big = Math.min(1.03, o.eyeS ?? 1);                          // 12.2026 (владелец): глаза при удивлении не раздуваем — «кринж»; удивление несут брови, рот и зрачки
   [-1, 1].forEach(sd => {
     const ex = sd * 28, ey = -10, rx = 28 * big, ry = 34 * big;
     if (lid > 0.95) { stroke([[ex - 24, ey + 4], [ex, ey + 10], [ex + 24, ey + 4]], NC.line, 5); return; }
@@ -286,7 +286,9 @@ function nikHead(o) {
   stroke([[4, 14], [12, 32], [0, 36]], '#b98974', 3.4);
   // рот
   let m = o.m || { open: 0, round: 0 }; const jawE = (o.jaw ?? 0) * (m.talking ? 0.25 : 1); if (jawE > m.open) m = { open: jawE, round: o.jawR ?? 0.3, talking: m.talking };   // говорит — рот по звуку (липсинк), молчит — держит эмоцию
-  if (o.mshape) nikMouth(o.mshape, m.open, m.talking ? m.open : 0, jw);
+  const MSM = { o: 0, grim: -0.6, snarl: -0.4, frown: -0.8, grin: 0.9 };
+  if (m.talking) mouth(0, 62 + jw * 0.4, 58, m, { smile: o.smile ?? MSM[o.mshape] ?? (mood === 'dumb' ? 0.8 : 0), smirk: o.smirkN ?? 0 });   // говорит — классический липсинк (как в старых сериях), эмоция только в уголках рта
+  else if (o.mshape) nikMouth(o.mshape, m.open, 0, jw);                                                                                  // молчит — форма рта по эмоции
   else if (o.grin && m.open < 0.06) mouth(0, 60, 74, { open: 0.42 * o.grin, round: 0 }, { smile: 1 });
   else if (mood === 'eww' && m.open < 0.06) { mouth(0, 64, 54, { open: 0.35, round: 0 }, { noTeeth: true }); piece(spline([[-8, 76], [10, 76], [8, 100], [-6, 100]], true, 5), '#e07a8a', { raw: true, lw: 2.2 }); }
   else if (mood === 'dread' && m.open < 0.06) mouth(0, 64, 46, { open: 0.0 }, { smile: -0.9 });
