@@ -49,7 +49,7 @@ function tom(o) {
   pop();
 }
 function tomBody(o) {
-  const t = o.t ?? 0, sw = Math.sin(step(t) * 1.6) * 10 + (o.tailK ?? 0) * 30;
+  const t = o.t ?? 0, sw = Math.sin(step(t) * 1.6) * 10 + Math.max(-1.5, Math.min(1.5, o.tailK ?? 0)) * 30;   // хвост не тянется (анатомия, 12.2026)
   // хвост позади-сбоку, полосатый
   const tl = tube([[150, 330], [235, 300], [262, 200], [240 + sw * 0.4, 120], [205 + sw, 92]], 52, 38);
   piece(tl.pts, TC.fur, { raw: true, seed: 41, shade: () => { for (let i = 1; i < 5; i++) { const a = tl.axis[Math.floor(tl.axis.length * i / 5)]; stroke([[a[0] - 30, a[1] - 6], [a[0] + 30, a[1] + 6]], TC.stripe, 10); } const e = tl.axis[tl.axis.length - 1]; ellP(e[0], e[1], 26, 22, TC.light, { seed: 48, line: false }); } });
@@ -66,7 +66,9 @@ function tomBody(o) {
   if ((o.paw ?? 0) < 0.02) { ellP(30, 362, 52, 26, TC.light, { seed: 45, rot: -0.35 }); [-1, 0, 1].forEach(k => stroke([[30 + k * 16 + 3, 350 + k * 5], [30 + k * 16 - 2, 372 + k * 5]], TC.line, 2.4)); }
 }
 function tomPaw(o) {                                                // поднятая правая лапа подушечками к зрителю («щас объясню»)
-  const k = sm(o.paw), hx = lerp(30, o.pawX ?? 175, k), hy = lerp(362, o.pawY ?? 150, k);
+  let tx = o.pawX ?? 175, ty = o.pawY ?? 150;
+  { const dx = tx - 120, dy = ty - 200, L = Math.hypot(dx, dy), MAX = o.pawBack ? 250 : 170; if (L > MAX) { tx = 120 + dx * MAX / L; ty = 200 + dy * MAX / L; } }   // анатомия: лапа не длиннее кошачьей (12.2026)
+  const k = sm(o.paw), hx = lerp(30, tx, k), hy = lerp(362, ty, k);
   const lg = tube([[120, 200], [lerp(100, 160, k), lerp(300, 260, k)], [hx, hy + 30]], 66, 56); piece(lg.pts, TC.fur, { raw: true, seed: 46, lw: 2.6 });
   for (let q = 1; q < 3; q++) { const a = lg.axis[Math.floor(lg.axis.length * q / 3)]; stroke([[a[0] - 24, a[1]], [a[0] + 24, a[1] + 4]], TC.stripe, 8); }
   if (o.pawBack) {                                                  // тыльной стороной (фейспалм): шерсть с полосками, без подушечек
