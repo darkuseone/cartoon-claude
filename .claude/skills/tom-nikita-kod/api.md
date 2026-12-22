@@ -832,3 +832,29 @@
 - `diurIns(t, c)` — мочегонный эффект — только при большой дозе разом и у непривыкших
 - `limitIns(t, c)` — норма до 400 мг кофеина ≈ 4 чашки; дальше трясучка и бессонница
 
+## hf/episodes/ep42/set.js — Эп. 42 «Сок без сахара?» — декорация: круглосуточный спортзал поздним вечером перед Новым годом.
+- `sokPack(x, y, s, rot = 0)` — пакет сока
+- `orangeP(x, y, s = 1, rot = 0)`
+- `halfOrange(x, y, s = 1, rot = 0)`
+- `drinkGlass(x, y, s, col, o = {})`
+- `sugarSpoon(x, y, s, rot = 0)`
+- `bucketP(x, y, s, fill, rot = 0)`
+- `juiceTank(x, y, s, t)`
+- `dumbbellP(x, y, s, col)`
+- `speedAt(t)`
+- `beltOff(t)`
+- `treadBack(t)`
+- `treadConsole(t, press = 0)`
+- `plyoBox()`
+- `winterCity(t)`
+- `gymWall(t)`
+- `gymFloor(t)`
+- `orangesOnBox(t)`
+- `gymFg(t)`
+- `gymLight(t)`
+- `plankBg(seed, t)`
+- `spoonsIns(t, c)` — стакан 250 мл: кола — 6 ложек, апельсиновый сок — 5
+- `whoIns(t, c)` — ВОЗ: сахар в соке — «свободный», как в газировке
+- `tankIns(t, c)` — бак без воздуха до года → вкус пропадает → возвращают ароматом
+- `drinkIns(t, c)` — что делать: вода, апельсин целиком, сок — 150 мл
+
