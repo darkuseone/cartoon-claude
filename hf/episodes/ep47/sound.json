@@ -1,0 +1,401 @@
+{
+ "voice": "../episodes/ep47_sushilka/out/voice.wav",
+ "key": "A",
+ "music": [
+  {
+   "type": "groove",
+   "from": 0.0,
+   "to": "gives-0.4",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "gives-0.3"
+  },
+  {
+   "type": "groove",
+   "from": "Ln02",
+   "to": "wc-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "sci-0.1",
+   "to": "half-0.1"
+  },
+  {
+   "type": "tension",
+   "from": "half-0.1",
+   "to": "sixty",
+   "g": 0.06
+  },
+  {
+   "type": "groove",
+   "from": "Ln03",
+   "to": "Lt03-0.05",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt03-0.05",
+   "to": "but-0.1"
+  },
+  {
+   "type": "night",
+   "from": "but-0.1",
+   "to": "Lt04-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Lt04-0.05",
+   "to": "Lt05-0.05",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt05-0.05",
+   "to": "Ln06"
+  },
+  {
+   "type": "groove",
+   "from": "Ln06",
+   "to": "fluffy+0.3",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "fluffy+0.4"
+  },
+  {
+   "type": "trombone",
+   "at": "just+0.1"
+  },
+  {
+   "type": "endsting",
+   "at": "sub-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "sub+0.4",
+   "to": "loop",
+   "g": 0.06
+  }
+ ],
+ "stings": [
+  "sci-0.1",
+  "Lt03-0.05",
+  "Lt04-0.05",
+  "Lt05-0.05"
+ ],
+ "sfx": [
+  [
+   "cc0:handdryer",
+   0.0,
+   0.09,
+   {
+    "from": 2.0,
+    "dur": 4.3
+   }
+  ],
+  [
+   "cc0:handdryer",
+   "Lt01",
+   0.07,
+   {
+    "from": 6.0,
+    "dur": 5.6
+   }
+  ],
+  [
+   "cc0:handdryer",
+   "half",
+   0.12,
+   {
+    "from": 4.0,
+    "dur": 1.7
+   }
+  ],
+  [
+   "cc0:handdryer",
+   "washv+0.1",
+   0.1,
+   {
+    "from": 2.0,
+    "dur": 1.6
+   }
+  ],
+  [
+   "cc0:lick",
+   0.4,
+   0.2,
+   {
+    "dur": 1.6
+   }
+  ],
+  [
+   "slam",
+   "germs",
+   0.3
+  ],
+  [
+   "bubbles",
+   "gives",
+   0.35
+  ],
+  [
+   "slam",
+   "gives",
+   0.35
+  ],
+  [
+   "pop",
+   "touch-0.4",
+   0.25
+  ],
+  [
+   "click",
+   "blow-0.3",
+   0.5
+  ],
+  [
+   "pop",
+   "wc",
+   0.3
+  ],
+  [
+   "clink",
+   "clean-0.1",
+   0.3
+  ],
+  [
+   "pop",
+   "half-0.15",
+   0.3
+  ],
+  [
+   "slam",
+   "sixty-0.2",
+   0.4
+  ],
+  [
+   "pop",
+   "fu",
+   0.4
+  ],
+  [
+   "slam",
+   "towel-0.2",
+   0.25
+  ],
+  [
+   "cc0:whoosh",
+   "jet",
+   0.3
+  ],
+  [
+   "slam",
+   "twenty-0.15",
+   0.45
+  ],
+  [
+   "cc0:paper",
+   "but-0.1",
+   0.45,
+   {
+    "dur": 1.4
+   }
+  ],
+  [
+   "cc0:paper",
+   "paid-0.2",
+   0.35,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "pop",
+   "Ln04",
+   0.25
+  ],
+  [
+   "cc0:register",
+   "Lt04+0.3",
+   0.3,
+   {
+    "dur": 1.0
+   }
+  ],
+  [
+   "cc0:coins",
+   "Lt04+0.7",
+   0.25,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "slam",
+   "paperw-0.1",
+   0.35
+  ],
+  [
+   "purr",
+   "Ln05",
+   0.2
+  ],
+  [
+   "cc0:bell",
+   "ok+0.1",
+   0.2,
+   {
+    "dur": 0.5
+   }
+  ],
+  [
+   "cc0:bell",
+   "other-0.05",
+   0.2,
+   {
+    "dur": 0.5
+   }
+  ],
+  [
+   "pop",
+   "main-0.15",
+   0.3
+  ],
+  [
+   "bubbles",
+   "soap",
+   0.25
+  ],
+  [
+   "slam",
+   "wipe-0.15",
+   0.35
+  ],
+  [
+   "bubbles",
+   "wetc",
+   0.25
+  ],
+  [
+   "cc0:bell",
+   "Ln06",
+   0.2,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "cc0:steps",
+   "you-0.1",
+   0.25,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "cc0:bag",
+   "fluffy+0.35",
+   0.35,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "slam",
+   "fluffy+0.35",
+   0.3
+  ],
+  [
+   "meow",
+   "fluffy+0.4",
+   0.3
+  ],
+  [
+   "slam",
+   "mat",
+   0.45
+  ],
+  [
+   "pop",
+   "sub",
+   0.3
+  ],
+  [
+   "cc0:lick",
+   "washv+0.2",
+   0.2,
+   {
+    "dur": 1.3
+   }
+  ],
+  [
+   "cc0:whoosh",
+   "Lt01-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln02-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt02-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln03-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln04-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln05-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln06-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "gives-0.4",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "but-0.15",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "you-0.2",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "just-0.1",
+   0.3
+  ]
+ ],
+ "bleep": [
+  [
+   "mat-0.03",
+   "mat+0.6"
+  ]
+ ],
+ "levels": {
+  "music": 0.175,
+  "fx": 0.38
+ }
+}

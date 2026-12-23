@@ -22,6 +22,7 @@ from sound import (SR, T, filt, noise, note, m, stereo_reverb, Bus, bass, chord,
                    blip, gliss, slam, riser, click, hum, buzzer, load, bubbles, chomp, snip, sniff, purr, chirp)
 from sound2 import strum, sting, trombone, paper, tear, scratch
 import pyloudnorm as pyln
+from scipy.signal import fftconvolve
 
 HF = Path(__file__).resolve().parent.parent
 KEYS = {'E': (['E2', 'B2', 'E3', 'G#3', 'B3'], ['A2', 'E3', 'A3', 'C#4', 'E4'], ['B2', 'F#3', 'B3', 'D#4', 'F#4'], ['A2', 'E3', 'A3', 'C#4', 'E4']),
@@ -124,7 +125,7 @@ def main(ep):
             i0, i1 = int(at(a0) * SR), int(at(b0) * SR); tt = np.arange(i1 - i0) / SR
             v[i0:i1] = 0.35 * np.sin(2 * np.pi * 1000 * tt) * np.minimum(1, np.minimum(tt, tt[::-1]) / 0.01)
     mus = MUS.b[:n]; fx = FX.b[:n]
-    w = int(0.05 * SR); e = np.sqrt(np.convolve(v ** 2, np.ones(w) / w, 'same')); e = np.convolve(e, np.ones(int(0.25 * SR)) / int(0.25 * SR), 'same')
+    w = int(0.05 * SR); e = np.sqrt(np.maximum(0, fftconvolve(v ** 2, np.ones(w) / w, 'same'))); e = fftconvolve(e, np.ones(int(0.25 * SR)) / int(0.25 * SR), 'same')   # БПФ: np.convolve считал это минутами
     duck = 1 - 0.5 * np.clip(e / (e.max() * 0.35 + 1e-9), 0, 1); L0 = S.get('levels', {})
     mus = mus / (np.abs(mus).max() + 1e-9) * L0.get('music', 0.22) * duck; fx = fx / (np.abs(fx).max() + 1e-9) * L0.get('fx', 0.7)
     st = stereo_reverb(mus, 1.2, 0.22, 1) + stereo_reverb(fx, 0.7, 0.12, 2) + np.stack([v, v], 1)

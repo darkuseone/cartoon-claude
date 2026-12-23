@@ -119,6 +119,17 @@
 - `nikitaSide(o)`
 - `tomSide(o)`
 
+## hf/engine2/stage.js
+- `stTom(t, tomO = {})`
+- `stPaw(px, py, side = 1)`
+- `stNik(t, n = {})`
+- `stScene(t, tomO, nikO, o = {})`
+- `stShare(t, t0, t1, line2, seed, size = 66)`
+- `vignette(col = 'rgba(30,14,0,0.5)`
+- `popCard(t, t0, x, y, w, h, rot, seed, col, fn)`
+- `dizzy(x, y, t, a = 1)`
+- `lumpP(x, y, s = 1)`
+
 # Декорации и вставки серий (копировать и менять, а не писать с нуля)
 
 ## hf/episodes/ep02/set.js — Эп. 2 «Телефоны нас слушают?» — декорация (гостиная ночью) и вставки-коллажи.
@@ -868,4 +879,128 @@
 - `whoIns(t, c)` — ВОЗ: сахар в соке — «свободный», как в газировке
 - `tankIns(t, c)` — бак без воздуха до года → вкус пропадает → возвращают ароматом
 - `drinkIns(t, c)` — что делать: вода, апельсин целиком, сок — 150 мл
+
+## hf/episodes/ep43/set.js — Эп. 43 «Морковь — и видишь в темноте?» — декорация: ангар музея авиации, «Ночь в музее», свет погашен.
+- `carrotP(x, y, s = 1, rot = 0, bite = 0)`
+- `carrotBag(x, y, s, t)`
+- `catFoodCan(x, y, s, rot = 0)`
+- `goggles()`
+- `flashP(x, y, s, rot, on)`
+- `paperP(x, y, s, rot, head = 'КОШАЧИЙ ГЛАЗ')`
+- `bomberP(x, y, s, rot = 0, col = '#1c2030')`
+- `nightFighter(x, y, s, rot = 0)`
+- `radarDish(x, y, s, t)`
+- `airSky(t)`
+- `hangarWall(t)`
+- `hangModels(t)`
+- `hangarFloor(t)`
+- `planeBody(t)`
+- `propeller(t, hit = 0)`
+- `signP(x)`
+- `dust(t)`
+- `ropeFg(t)`
+- `hangarLight(t, o = {})`
+- `mapBg(seed, t)`
+- `catsEyeIns(t, c)` — 1940: ночь, прожекторы, пилот сбивает бомбардировщики
+- `radarIns(t, c)` — газета: «ест морковь!» → на самом деле бортовой радар
+- `hillIns(t, c)` — излишек: 100 000 тонн
+- `vitIns(t, c)` — витамин A: помогает только при нехватке
+
+## hf/episodes/ep44/set.js — Эп. 44 «Почему кот лезет в коробку?» — декорация: день переезда, полупустая квартира, морозное солнце.
+- `boxTop(k, t)` — задняя стенка и клапаны (позади Тома)
+- `boxFront(k, t, o = {})` — передняя стенка: закрывает тело Тома; k 1 — открыта, 0 — закрыта и заклеена
+- `catHouse(x, t)`
+- `tapeRoll(x, y, s, rot = 0)`
+- `manualP(x, y, s, rot)`
+- `tapeSquare(k)`
+- `catIco(x, y, s, col, calm, seed, t = 0)`
+- `miniBox(x, y, s, seed)`
+- `snowRoofs(t)`
+- `moveWall(t)`
+- `moveFloor(t)`
+- `ladderP()`
+- `pileP()`
+- `moveFg(t)`
+- `moveLight(t)`
+- `cardboardBg(seed, t)`
+- `shelterIns(t, c)` — приют: 19 кошек, одним — коробки, другим — нет
+- `calmIns(t, c)` — успокоились: 3 дня против 2 недель
+- `warmIns(t, c)` — коту уютно от +30, а дома +22
+- `kanizsaIns(t, c)` — квадрат, которого нет: зрительная иллюзия — и кот всё равно садится
+- `boxTipsIns(t, c)` — что делать с коробкой
+
+## hf/episodes/ep45/set.js — Эп. 45 «Телефон на зарядке всю ночь?» — декорация: общая комната хостела, 3:12 ночи, 12-й этаж.
+- `phoneFace(kind, t, o = {})` — экран: 'alarm' | 'full' | 'panic' | 'chill' (координаты phoneCut: ±96 × ±190)
+- `phoneAt(x, y, s, rot, kind, t, o = {})`
+- `nightcap()`
+- `sleepMask()`
+- `pillowP(x, y, s, rot)`
+- `plugP(x, y, s, rot)`
+- `hostelCity(t)`
+- `hostelWall(t, o = {})`
+- `hostelFloor(t)`
+- `bunkBack(t)`
+- `ladderB()`
+- `nightStand(t, o = {})`
+- `hostelFg(t)`
+- `hostelLight(t, o = {})`
+- `quiltBg(seed, t)`
+- `fullIns(t, c)` — 100 % → электроника отключает ток
+- `oldBattery(x, y, s, age, t)`
+- `agingIns(t, c)` — часами 100 % → батарея стареет
+- `planIns(t, c)` — «умная» зарядка: 80 % ночью → 100 % к подъёму
+- `heatIns(t, c)` — под подушкой жарко; выше 35° не заряжать
+- `fireIns(t, c)` — пожарные службы: не заряжать во сне
+- `deskIns(t, c)` — на столе, не в постели; чехол греется — снять
+- `facade(t, t0)`
+
+## hf/episodes/ep46/set.js — Эп. 46 «Без шапки простудишься?» — декорация: предбанник деревенской бани, ясный морозный день.
+- `ushanka(x, y, s, rot, col, o = {})` — шапка-ушанка; o.down — уши опущены, o.ears — прорези с ушами Тома
+- `hatStack()`
+- `wetHair()`
+- `tomHat()`
+- `icicleHat()`
+- `mugP(x, y, s, rot, o = {})`
+- `virusP(x, y, s, t, col = '#8ad04a', o = {})`
+- `steam(x, y, t, n, a, w = 60)`
+- `kolya(t, sn)` — голова дяди Коли в окошке парной; sn 0..1 — чих
+- `village(t)`
+- `banyaWall(t, o = {})`
+- `banyaMid(t, o = {})`
+- `samovar(x, y, s, t)`
+- `soapP(x, y, s)`
+- `teaTable(t, o = {})`
+- `stitch(x0, y0, w, s = 1)`
+- `banyaFg(t)`
+- `banyaLight(t, o = {})`
+- `linenBg(seed, t)`
+- `virusIns(t, c)` — простуду вызывает вирус
+- `legPair(x, y, s, wet)`
+- `cardiffIns(t, c)` — Кардифф, 2005: 90 человек, ноги в холодной воде
+- `crowd(n, t, t0, t1, col)`
+- `resultIns(t, c)` — 13 из 90 против 5 из 90
+- `testIns(t, c)` — анализов на вирус не брали
+- `noseIns(t, c)` — догадка: вирус уже сидел в носу, холод помог
+- `washIns(t, c)` — мыть руки с мылом: простуд примерно на 1/5 меньше
+
+## hf/episodes/ep47/set.js — Эп. 47 «Сушилка для рук чище полотенец?» — декорация: туалет торгового центра перед Новым годом.
+- `dryerP(x, y, s, t, on, o = {})`
+- `rollP(x, y, s, o = {})`
+- `paperTrail(x0, y0, x1, y1, k)`
+- `pegHat()`
+- `wetTufts()`
+- `sinkP(x, y, s, t, on)`
+- `soapBottle(x, y, s)`
+- `mall(t)`
+- `wcWall(t, o = {})`
+- `wcMid(t, o = {})`
+- `counterP(t, o = {})`
+- `wcFg(t)`
+- `wcLight(t, o = {})`
+- `duckBg(seed, t)`
+- `dishP(x, y, s, n, t, k = 1)`
+- `dishIns(t, c)` — чистая чашка под сушилкой, 30 секунд → до 60 колоний
+- `jetIns(t, c)` — в 27 раз больше бактерий в воздухе, чем у полотенец
+- `payIns(t, c)` — заплатили производители бумажных полотенец
+- `cdcIns(t, c)` — годится и то и другое; мыть с мылом, вытирать насухо
 

@@ -1,0 +1,410 @@
+{
+ "voice": "../episodes/ep45_zaryadka/out/voice.wav",
+ "key": "C",
+ "music": [
+  {
+   "type": "tension",
+   "from": 0.0,
+   "to": "pull+0.2",
+   "g": 0.06
+  },
+  {
+   "type": "groove",
+   "from": "pull+0.3",
+   "to": "took-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "took-0.1",
+   "to": "Ln03"
+  },
+  {
+   "type": "groove",
+   "from": "Ln03",
+   "to": "Lt03-0.05",
+   "g": 0.06
+  },
+  {
+   "type": "night",
+   "from": "Lt03-0.05",
+   "to": "yours-0.05"
+  },
+  {
+   "type": "groove",
+   "from": "yours-0.05",
+   "to": "Lt04-0.05",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "Lt04-0.05",
+   "to": "Ln05",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Ln05",
+   "to": "Ln06"
+  },
+  {
+   "type": "groove",
+   "from": "Ln06",
+   "to": "outw+0.4",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "outw+0.5"
+  },
+  {
+   "type": "trombone",
+   "at": "nohot-0.05"
+  },
+  {
+   "type": "endsting",
+   "at": "sub-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "sub+0.4",
+   "to": "me-0.1",
+   "g": 0.06
+  }
+ ],
+ "stings": [
+  "took-0.1",
+  "Lt03-0.05",
+  "most-0.1",
+  "Lt05-0.05"
+ ],
+ "sfx": [
+  [
+   "cc0:neon",
+   0.0,
+   0.03,
+   {
+    "to": "loop"
+   }
+  ],
+  [
+   "cc0:chime",
+   0.0,
+   0.3,
+   {
+    "dur": 0.75
+   }
+  ],
+  [
+   "cc0:chime",
+   0.85,
+   0.3,
+   {
+    "dur": 0.75
+   }
+  ],
+  [
+   "cc0:chime",
+   1.6,
+   0.25,
+   {
+    "dur": 0.4
+   }
+  ],
+  [
+   "cc0:switch",
+   "pull+0.25",
+   0.45
+  ],
+  [
+   "slam",
+   "boom",
+   0.3
+  ],
+  [
+   "cc0:yawn",
+   "Lt01-0.2",
+   0.15,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "slam",
+   "stopd-0.05",
+   0.3
+  ],
+  [
+   "pop",
+   "swell",
+   0.35
+  ],
+  [
+   "pop",
+   "Lt02+0.4",
+   0.2
+  ],
+  [
+   "pop",
+   "Lt02+0.8",
+   0.2
+  ],
+  [
+   "cc0:bell",
+   "pct",
+   0.2,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "cc0:switch",
+   "offc",
+   0.45
+  ],
+  [
+   "cc0:yawn",
+   "Ln03",
+   0.3,
+   {
+    "dur": 1.2
+   }
+  ],
+  [
+   "cc0:clock",
+   "hours-0.6",
+   0.3,
+   {
+    "dur": 2.0
+   }
+  ],
+  [
+   "cc0:cough",
+   "oldb+0.2",
+   0.2,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "pop",
+   "iphone",
+   0.3
+  ],
+  [
+   "pop",
+   "eighty-0.1",
+   0.35
+  ],
+  [
+   "cc0:chime",
+   "rise-0.2",
+   0.2,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "slam",
+   "threeb-0.25",
+   0.3
+  ],
+  [
+   "cc0:chime",
+   "panic-0.1",
+   0.2,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "cc0:bag",
+   "pillow",
+   0.35,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "slam",
+   "danger-0.05",
+   0.4
+  ],
+  [
+   "cc0:sizzle",
+   "most",
+   0.15,
+   {
+    "dur": 2.2
+   }
+  ],
+  [
+   "slam",
+   "apple-0.2",
+   0.3
+  ],
+  [
+   "cc0:smokealarm",
+   "fire-0.15",
+   0.12,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "slam",
+   "nocharge-0.15",
+   0.35
+  ],
+  [
+   "pop",
+   "table-0.25",
+   0.3
+  ],
+  [
+   "cc0:bell",
+   "table+0.2",
+   0.2,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "pop",
+   "bed-0.4",
+   0.25
+  ],
+  [
+   "pop",
+   "cover-0.25",
+   0.3
+  ],
+  [
+   "cc0:boxsnap",
+   "off-0.1",
+   0.25,
+   {
+    "dur": 0.4
+   }
+  ],
+  [
+   "cc0:hiss",
+   "hold-0.05",
+   0.15,
+   {
+    "dur": 2.0
+   }
+  ],
+  [
+   "cc0:whoosh",
+   "outw+0.75",
+   0.5
+  ],
+  [
+   "cc0:smash",
+   "outw+1.31",
+   0.5,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "slam",
+   "mat",
+   0.5
+  ],
+  [
+   "pop",
+   "sub",
+   0.3
+  ],
+  [
+   "cc0:steps",
+   "sub",
+   0.15,
+   {
+    "dur": 2.0
+   }
+  ],
+  [
+   "slam",
+   "me",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt01-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln02-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt02-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln03-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln04-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt04-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln05-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln06-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "iphone-0.5",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "yours-0.1",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "hold-0.13",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "nohot-0.1",
+   0.3
+  ],
+  [
+   "meow",
+   "loop-0.05",
+   0.5
+  ]
+ ],
+ "bleep": [
+  [
+   "mat-0.03",
+   "mat+0.68"
+  ]
+ ],
+ "levels": {
+  "music": 0.205,
+  "fx": 0.35
+ }
+}

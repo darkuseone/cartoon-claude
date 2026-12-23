@@ -51,3 +51,6 @@
 - `shave.mp3` — Shaving — Free Sound Effect Download | BigSoundBank — https://bigsoundbank.com/shaving-s0719.html — CC0
 - `hiss.mp3` — Cat roar #1 — Free Download WAV & MP3 | BigSoundBank — https://bigsoundbank.com/cat-roar-1-s1881.html — CC0
 - `clipper.mp3` — Hair clippersin #1 — Free Sound Effect Download | BigSoundBank — https://bigsoundbank.com/hair-clippersin-1-s0891.html — CC0
+- `handdryer.mp3` — Electric hand dryer — Free Sound Effect Download | BigSoundBank — https://bigsoundbank.com/electric-hand-dryer-s0835.html — CC0
+- `sneeze.mp3` — Woman sneezing — Free Sound Effect Download | BigSoundBank — https://bigsoundbank.com/woman-sneezing-s3439.html — CC0
+- `faucet.mp3` — Gurgling sink #1 — Free Sound Effect Download | BigSoundBank — https://bigsoundbank.com/gurgling-sink-1-s1026.html — CC0

@@ -148,6 +148,7 @@ function tomHead(o) {
     ellP(0, 0, 60, 60, '#1c1a18', { seed: 66, lw: 3, a: k }); ellP(0, 0, 48, 48, TC.eye, { raw: true, lw: 2, tex: false }); ctx.fillStyle = '#0a0806'; ctx.beginPath(); ctx.ellipse(4, 2, 9, 40, 0, 0, 6.3); ctx.fill(); ellP(0, 0, 48, 48, 'rgba(190,220,235,0.3)', { raw: true, line: false, tex: false });   // увеличенный глаз в лупе
     piece([[-44, -30], [-30, -98], [30, -98], [44, -30]], '#2a2622', { seed: 67, lw: 2.6 }); ellP(0, -98, 30, 10, '#3a3632', { seed: 68, lw: 2 });
     stroke([[-24, -18], [-8, -34]], '#ffffff', 6, { a: 0.8 }); pop(); }
+  if (o.hat) o.hat(t);                                               // головной убор серии (координаты головы, до 12.2026 рисовали поверх и он съезжал)
   pop();
 }
 
@@ -323,6 +324,7 @@ function nikHead(o) {
   if (o.tears) [-1, 1].forEach(sd => { const ph = (step(t) * 1.2) % 1; stroke([[sd * 34, 24], [sd * 38, 24 + 70 * o.tears]], '#7cc8f2', 7, { a: 0.85 }); piece(spline([[sd * 38, 30 + ph * 60], [sd * 46, 44 + ph * 60], [sd * 38, 54 + ph * 60], [sd * 30, 44 + ph * 60]], true, 5), '#9fd8ff', { raw: true, lw: 1.6 }); });
   if (o.vein) { push(62, -84, o.vein); stroke([[-14, -14], [-4, -4]], '#c8241c', 5); stroke([[14, -14], [4, -4]], '#c8241c', 5); stroke([[-14, 14], [-4, 4]], '#c8241c', 5); stroke([[14, 14], [4, 4]], '#c8241c', 5); pop(); }
   if (o.sweat) { const ph = (step(t) * 0.8) % 1; piece(spline([[118, -40 + ph * 50], [128, -20 + ph * 50], [118, -8 + ph * 50], [108, -20 + ph * 50]], true, 5), '#9fd8ff', { raw: true, lw: 2 }); }
+  if (o.hat) o.hat(t);
 }
 
 /* рот Никиты для эмоций: shape 'o' | 'grim' | 'snarl' | 'frown' | 'grin'; op — раскрытие (челюсть или речь), talk — открытие от липсинка */
