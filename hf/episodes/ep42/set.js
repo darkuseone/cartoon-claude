@@ -3,7 +3,7 @@
    Никита бежит на дорожке с пакетом сока; Том сидит на плиометрическом ящике у пульта и хвостом прибавляет скорость каждый раз, когда Никита говорит глупость.
    Боксёрская груша качается, кулер булькает, стойка с гантелями, фитболы. 2.5D: улица 2.4, стена 1.35, зал и герои 1.0, гиря и полотенце на переднем плане 0.6. */
 
-const FLOOR = 1700, BOXY = 1330, BELT = 1640, AMB = '#6a6490', CONX = 626, CONY = 1162;
+const FLOOR = 1700, BOXY = 1330, BELT = 1640, AMB = '#6a6490', CONX = 655, CONY = 1162;
 /* ---------- реквизит */
 function sokPack(x, y, s, rot = 0) { push(x, y, s, rot);                 // пакет сока
   piece([[-44, -70], [44, -70], [44, 80], [-44, 80]], '#ff9a1a', { raw: true, lw: 2.4, seed: 42001, shade: () => { rectP(24, -70, 22, 150, '#e87a0a', { seed: 42002, line: false }); } });
@@ -26,7 +26,9 @@ function dumbbellP(x, y, s, col) { push(x, y, s); stroke([[-30, 0], [30, 0]], '#
 /* ---------- тренажёр: дорожка сбоку, пульт — лицом к Тому */
 const SPEED = [];                                                       // [[t, км/ч]…] заполняет scenes.js
 function speedAt(t) { let v = 6; for (const [a, b] of SPEED) if (t >= a) v = b; return v; }
-function beltOff(t) { let s = 0, p = 0, v = 6; for (const [a, b] of SPEED) { if (t < a) break; s += (a - p) * v; p = a; v = b; } return (s + (t - p) * v) * 55; }
+const strideF = v => 1.45 + (v - 6) / 24 * 1.75;                        // циклов бега в секунду при скорости v
+function runPh(t) { let s = 0, p = 0, v = 6; for (const [a, b] of SPEED) { if (t < a) break; s += (a - p) * strideF(v); p = a; v = b; } return s + (t - p) * strideF(v); }
+function beltOff(t) { return runPh(t) * runTravel(0.95); }              // лента едет ровно со скоростью опорной стопы — ноги не скользят
 function treadBack(t) {
   rectP(20, BELT, 560, 26, '#1c1c26', { seed: 42100, lw: 2.4 }); ctx.save(); ctx.beginPath(); ctx.rect(24, BELT + 2, 552, 22); ctx.clip(); const o = beltOff(t) % 70; for (let x = 20 - o; x < 600; x += 70) stroke([[x + 14, BELT], [x, BELT + 26]], '#5a5a70', 7); ctx.restore();
   rectP(0, BELT + 24, 620, 38, '#e8423a', { seed: 42101, lw: 2.6, shade: () => txt('ТУРБО-ЖИРОСЖИГ', 290, BELT + 52, 25, { font: 'Inter Black', col: '#ffffff', maxW: 420 }) }); [40, 560].forEach((x, i) => ellP(x, FLOOR - 4, 20, 12, '#1c1c26', { seed: 42102 + i, lw: 1.6 }));
@@ -38,8 +40,9 @@ function treadConsole(t, press = 0) {
   txt(v.toFixed(0), -21, -4, 50, { font: "'Courier 10 Pitch'", col: v > 20 ? '#ff5a4a' : '#5aff8a' }); txt('КМ/Ч', -21, 36, 20, { font: 'Inter Black', col: '#a8b0c8' });
   ellP(56, -22 + 5 * press, 25, 24 - 3 * press, press > 0.5 ? '#ff7a5a' : '#e8242c', { seed: 42112, lw: 2.4 }); txt('+', 56, -9 + 5 * press, 38, { font: 'Inter Black', col: '#ffffff' }); ellP(56, 34, 15, 14, '#3a8ae8', { seed: 42113, lw: 1.8 }); stroke([[49, 34], [63, 34]], '#ffffff', 4); pop();
 }
-function plyoBox() { rectP(745, BOXY, 300, FLOOR - BOXY + 6, '#e8b05a', { seed: 42120, lw: 2.8, shade: () => { rectP(985, BOXY, 60, 380, '#c88a3a', { seed: 42121, line: false }); for (let y = BOXY + 60; y < FLOOR; y += 74) stroke([[750, y], [1040, y + 4]], '#d89a44', 4); [[766, BOXY + 20], [1022, BOXY + 20], [766, FLOOR - 16], [1022, FLOOR - 16]].forEach(([x, y]) => dot(x, y, 6, '#6a4a1a'));
-  txt('НЕ КОРМИТЬ', 880, BOXY + 180, 36, { font: 'Inter Black', col: '#5a3a14', maxW: 230 }); txt('ТРЕНЕРА', 880, BOXY + 224, 36, { font: 'Inter Black', col: '#5a3a14', maxW: 230 }); } }); }
+function plyoBox() { rectP(735, BOXY, 760, FLOOR - BOXY + 6, '#e8b05a', { seed: 42120, lw: 2.8, shade: () => { for (let y = BOXY + 60; y < FLOOR; y += 74) stroke([[740, y], [1490, y + 4]], '#d89a44', 4); [1055, 1375].forEach(x => { stroke([[x, BOXY], [x, FLOOR]], '#a86a2a', 7); }); [[756, BOXY + 20], [1032, BOXY + 20], [756, FLOOR - 16], [1032, FLOOR - 16], [1078, BOXY + 20], [1078, FLOOR - 16]].forEach(([x, y]) => dot(x, y, 6, '#6a4a1a'));
+  txt('НЕ КОРМИТЬ', 895, BOXY + 180, 36, { font: 'Inter Black', col: '#5a3a14', maxW: 230 }); txt('ТРЕНЕРА', 895, BOXY + 224, 36, { font: 'Inter Black', col: '#5a3a14', maxW: 230 }); } });
+  rectP(722, BOXY - 10, 780, 26, '#ffd23a', { seed: 42121, lw: 2.6 }); }                                                    // помост: Том по нему ходит
 /* ---------- улица (d 2.4) */
 function winterCity(t) {
   rectP(-500, -400, 2000, 1900, '#1c2050', { seed: 42200, line: false, shade: () => { const g = ctx.createLinearGradient(0, -200, 0, 1000); g.addColorStop(0, '#141848'); g.addColorStop(0.7, '#4a3a8a'); g.addColorStop(1, '#8a5a9a'); ctx.fillStyle = g; ctx.fillRect(-500, -400, 2000, 1900); } });
@@ -64,9 +67,9 @@ function gymFloor(t) {
   [[-40, 90, '#ff6ab0'], [-120, 70, '#6ad0ff']].forEach(([x, r, c], i) => { ellP(x, FLOOR - r + 6, r, r, c, { seed: 42420 + i, lw: 2.6 }); dot(x - r * 0.35, FLOOR - r * 1.35, r * 0.16, '#ffffff', 0.7); });
   push(1130, FLOOR); rectP(-70, -330, 160, 330, '#e8ecf4', { seed: 42430, lw: 2.6 }); rectP(-44, -240, 96, 70, '#5a6a8a', { seed: 42431, lw: 1.6 }); piece(spline([[-54, -330], [-60, -500], [-20, -540], [40, -540], [76, -500], [70, -330]], true, 6), 'rgba(110,190,255,0.75)', { raw: true, lw: 2.4, seed: 42432 }); for (let i = 0; i < 5; i++) dot(-30 + (i * 29) % 80, -345 - ((t * 60 + i * 44) % 160), 7, '#ffffff', 0.7); pop();      // кулер
 }
-function orangesOnBox(t) { [[1000, 0], [1030, 1]].forEach(([x, i]) => orangeP(x, BOXY - 32, 0.95, i)); }
-function gymFg(t) { push(-20, 1960); ellP(0, 0, 150, 140, '#2a2a38', { seed: 42500, lw: 3.4 }); stroke(spline([[-80, -100], [-70, -220], [70, -220], [80, -100]], false, 8), '#2a2a38', 34); txt('16', 0, 26, 90, { font: 'Inter Black', col: '#ffd23a' }); pop();
-  push(1130, 1990, 1, 0.12); rectP(-150, -150, 260, 300, '#ff8ab0', { seed: 42510, lw: 3 }); [-60, 20, 60].forEach((x, i) => stroke([[x, -150], [x, 150]], '#ffffff', 12)); pop(); }
+function orangesOnBox(t) { [[1085, 0], [1130, 1]].forEach(([x, i]) => orangeP(x, BOXY - 32, 0.95, i)); }
+function gymFg(t) { push(-10, 2150); ellP(0, 0, 150, 140, '#2a2a38', { seed: 42500, lw: 3.4 }); stroke(spline([[-80, -100], [-70, -220], [70, -220], [80, -100]], false, 8), '#2a2a38', 34); txt('16', 0, 26, 90, { font: 'Inter Black', col: '#ffd23a' }); pop();
+  push(1090, 2190, 1, 0.12); rectP(-150, -150, 260, 300, '#ff8ab0', { seed: 42510, lw: 3 }); [-60, 20, 60].forEach((x, i) => stroke([[x, -150], [x, 150]], '#ffffff', 12)); pop(); }
 function gymLight(t) { lightmap(AMB, () => { radial(300, 1200, 800, 'rgba(255,240,225,1)', 0.95); radial(860, 1150, 720, 'rgba(255,235,220,1)', 0.95); radial(930, 440, 480, 'rgba(255,170,230,1)', 0.6); radial(300, 640, 640, 'rgba(210,205,255,1)', 0.7); radial(540, 1720, 900, 'rgba(220,210,255,1)', 0.5); }); }
 
 // ------------------------------------------------------------------ вставки: деревянная доска с дольками

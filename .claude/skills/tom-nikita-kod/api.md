@@ -110,6 +110,15 @@
 - `nikHand(P, a)`
 - `hypnoSpiral(cx, cy, r, a, k, col)`
 
+## hf/engine2/side.js
+- `ik2(a, b, l1, l2, dir)`
+- `limb2(a, j, b, w0, w1, w2, col, seed, shade)`
+- `keyed(K, u)`
+- `runTravel(s = 1, walk = false)`
+- `footAt(ph, walk)`
+- `nikitaSide(o)`
+- `tomSide(o)`
+
 # Декорации и вставки серий (копировать и менять, а не писать с нуля)
 
 ## hf/episodes/ep02/set.js — Эп. 2 «Телефоны нас слушают?» — декорация (гостиная ночью) и вставки-коллажи.
@@ -842,7 +851,9 @@
 - `juiceTank(x, y, s, t)`
 - `dumbbellP(x, y, s, col)`
 - `speedAt(t)`
-- `beltOff(t)`
+- `strideF(v)` — циклов бега в секунду при скорости v
+- `runPh(t)`
+- `beltOff(t)` — лента едет ровно со скоростью опорной стопы — ноги не скользят
 - `treadBack(t)`
 - `treadConsole(t, press = 0)`
 - `plyoBox()`

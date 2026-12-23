@@ -46,13 +46,15 @@ function tom(o) {
   if (o.body !== false) { const j = jig(11); push(j[0], j[1], 1, j[2]); tomBody(o); pop(); }
   const j = jig(12), bob = o.bob ?? 0; push(j[0], j[1] + bob, 1, j[2] + (o.tilt || 0)); tomHead(o); pop();
   if (o.body !== false && (o.paw ?? 0) > 0.02) tomPaw(o);
+  if (o.body !== false && (o.paw2 ?? 0) > 0.02) { push(0, 0, 1, 0, -1); tomPaw({ paw: o.paw2, pawX: o.paw2X ?? 175, pawY: o.paw2Y ?? 150 }); pop(); }   // вторая лапа (жонглирует, держит двумя)
   pop();
 }
 function tomBody(o) {
   const t = o.t ?? 0, sw = Math.sin(step(t) * 1.6) * 10 + Math.max(-1.5, Math.min(1.5, o.tailK ?? 0)) * 30;   // хвост не тянется (анатомия, 12.2026)
   // хвост позади-сбоку, полосатый
+  push(0, 0, 1, 0, o.tailFlip ? -1 : 1);                             // tailFlip — хвост с другой стороны (чтобы не закрывал предмет, к которому тянется лапа)
   const tl = tube([[150, 330], [235, 300], [262, 200], [240 + sw * 0.4, 120], [205 + sw, 92]], 52, 38);
-  piece(tl.pts, TC.fur, { raw: true, seed: 41, shade: () => { for (let i = 1; i < 5; i++) { const a = tl.axis[Math.floor(tl.axis.length * i / 5)]; stroke([[a[0] - 30, a[1] - 6], [a[0] + 30, a[1] + 6]], TC.stripe, 10); } const e = tl.axis[tl.axis.length - 1]; ellP(e[0], e[1], 26, 22, TC.light, { seed: 48, line: false }); } });
+  piece(tl.pts, TC.fur, { raw: true, seed: 41, shade: () => { for (let i = 1; i < 5; i++) { const a = tl.axis[Math.floor(tl.axis.length * i / 5)]; stroke([[a[0] - 30, a[1] - 6], [a[0] + 30, a[1] + 6]], TC.stripe, 10); } const e = tl.axis[tl.axis.length - 1]; ellP(e[0], e[1], 26, 22, TC.light, { seed: 48, line: false }); } }); pop();
   // туловище-груша
   const body = [[0, 40], [125, 72], [192, 170], [200, 285], [150, 365], [0, 385], [-150, 365], [-200, 285], [-192, 170], [-125, 72]];
   blobP(body, TC.fur, { seed: 42, shade: () => {
@@ -62,15 +64,15 @@ function tomBody(o) {
     [[-185, 190, -130, 200], [-195, 250, -135, 258], [-185, 310, -130, 312], [185, 190, 130, 200], [195, 250, 135, 258], [185, 310, 130, 312]].forEach(v => stroke([[v[0], v[1]], [v[2], v[3]]], TC.stripe, 11));
   } });
   // лапы: левая прямо, правая сверху крест-накрест
-  ellP(-48, 372, 50, 27, TC.light, { seed: 44 }); [-1, 0, 1].forEach(k => stroke([[-48 + k * 16, 362], [-48 + k * 16, 384]], TC.line, 2.4));
+  if ((o.paw2 ?? 0) < 0.02) { ellP(-48, 372, 50, 27, TC.light, { seed: 44 }); [-1, 0, 1].forEach(k => stroke([[-48 + k * 16, 362], [-48 + k * 16, 384]], TC.line, 2.4)); }
   if ((o.paw ?? 0) < 0.02) { ellP(30, 362, 52, 26, TC.light, { seed: 45, rot: -0.35 }); [-1, 0, 1].forEach(k => stroke([[30 + k * 16 + 3, 350 + k * 5], [30 + k * 16 - 2, 372 + k * 5]], TC.line, 2.4)); }
 }
 function tomPaw(o) {                                                // поднятая правая лапа подушечками к зрителю («щас объясню»)
   let tx = o.pawX ?? 175, ty = o.pawY ?? 150;
   { const dx = tx - 120, dy = ty - 200, L = Math.hypot(dx, dy), MAX = o.pawBack ? 250 : 170; if (L > MAX) { tx = 120 + dx * MAX / L; ty = 200 + dy * MAX / L; } }   // анатомия: лапа не длиннее кошачьей (12.2026)
   const k = sm(o.paw), hx = lerp(30, tx, k), hy = lerp(362, ty, k);
-  const lg = tube([[120, 200], [lerp(100, 160, k), lerp(300, 260, k)], [hx, hy + 30]], 66, 56); piece(lg.pts, TC.fur, { raw: true, seed: 46, lw: 2.6 });
-  for (let q = 1; q < 3; q++) { const a = lg.axis[Math.floor(lg.axis.length * q / 3)]; stroke([[a[0] - 24, a[1]], [a[0] + 24, a[1] + 4]], TC.stripe, 8); }
+  const pm = [lerp(100, 160, k), lerp(300, 260, k)], pe = [hx, hy + 30];
+  limb2([120, 200], pm, pe, 66, 61, 56, TC.fur, 46, () => { [[[120, 200], pm, 0.7], [pm, pe, 0.45]].forEach(([a, b, u]) => { const x = lerp(a[0], b[0], u), y = lerp(a[1], b[1], u); stroke([[x - 24, y], [x + 24, y + 4]], TC.stripe, 8); }); });   // два сегмента — без «узла» на сгибе
   if (o.pawBack) {                                                  // тыльной стороной (фейспалм): шерсть с полосками, без подушечек
     push(hx, hy, o.pawS ?? 1, -0.25); ellP(0, 0, 50, 54, TC.fur, { seed: 47, lw: 2.6, shade: () => { [-18, 0, 18].forEach(dx => stroke([[dx, -40], [dx + 4, 30]], TC.stripe, 7)); } });
     [-24, -8, 8, 24].forEach(dx => stroke([[dx, 44], [dx, 54]], TC.line, 2.4)); pop(); return; }
@@ -81,6 +83,7 @@ function tomPaw(o) {                                                // подн�
 }
 function tomHead(o) {
   const t = o.t ?? 0, mood = o.mood || '', ears = o.ears ?? (mood === 'pain' || mood === 'strain' ? 0.6 : 0), fur = o.fur ?? (mood === 'shock' ? 1 : 0);
+  const tn = (o.turn ?? 0) * 30;                                    // поворот морды в три четверти: черты смещаются, силуэт тот же
   // уши: треугольники, кончики загнуты вперёд (тёмный загиб), внутри розовое
   [-1, 1].forEach(sd => {
     push(sd * 108, -95, 1, sd * (0.15 + ears * 0.9)); const j = jig(20 + sd, 0.8); push(j[0], j[1], 1, j[2]);
@@ -95,11 +98,12 @@ function tomHead(o) {
   const furK = 1 + fur * 0.12, head = R.map(([x, y], i) => [x * furK + (fur && i % 2 ? Math.sign(x) * 14 * fur : 0), y * furK]);
   blobP(head, TC.fur, { seed: 30, n: fur ? 2 : 8, shade: () => {
     // «М» на лбу
-    const br = o.brow ?? 0;
-    [[-34, -70, -30, -122], [-11, -78, -8, -132], [11, -78, 8, -132], [34, -70, 30, -122]].forEach((v, i) => stroke([[v[0], v[1] + (i < 2 ? br * 10 : br * 10) * (i % 3 === 0 ? 1 : 0.5)], [v[2], v[3]]], TC.stripe, 11));
+    const br = o.brow ?? 0; push(tn, 0);
+    [[-34, -70, -30, -122], [-11, -78, -8, -132], [11, -78, 8, -132], [34, -70, 30, -122]].forEach((v, i) => stroke([[v[0], v[1] + (i < 2 ? br * 10 : br * 10) * (i % 3 === 0 ? 1 : 0.5)], [v[2], v[3]]], TC.stripe, 11)); pop();
     [-1, 1].forEach(sd => { stroke([[sd * 178, 10], [sd * 130, 22]], TC.stripe, 10); stroke([[sd * 182, 52], [sd * 135, 58]], TC.stripe, 10); });
   } });
   [-1, 1].forEach(sd => { piece([[sd * 186, 30], [sd * 222, 46], [sd * 190, 56], [sd * 214, 74], [sd * 176, 74]], TC.fur, { seed: 27 + sd, step: 8 }); });
+  push(tn, tn ? Math.abs(tn) * 0.1 : 0);
   // глаза: огромные зелёные овалы, вертикальный зрачок, тяжёлое веко
   const lk = o.lk || [0, 0], bl = Math.max(blinkAt(t, 5), o.blink ?? 0);
   let lid = mood === 'bliss' || bl ? 1 : (o.lid ?? 0.45); if (mood === 'shock') lid = 0; if (mood === 'strain') lid = Math.max(lid, 0.62);
@@ -144,6 +148,7 @@ function tomHead(o) {
     ellP(0, 0, 60, 60, '#1c1a18', { seed: 66, lw: 3, a: k }); ellP(0, 0, 48, 48, TC.eye, { raw: true, lw: 2, tex: false }); ctx.fillStyle = '#0a0806'; ctx.beginPath(); ctx.ellipse(4, 2, 9, 40, 0, 0, 6.3); ctx.fill(); ellP(0, 0, 48, 48, 'rgba(190,220,235,0.3)', { raw: true, line: false, tex: false });   // увеличенный глаз в лупе
     piece([[-44, -30], [-30, -98], [30, -98], [44, -30]], '#2a2622', { seed: 67, lw: 2.6 }); ellP(0, -98, 30, 10, '#3a3632', { seed: 68, lw: 2 });
     stroke([[-24, -18], [-8, -34]], '#ffffff', 6, { a: 0.8 }); pop(); }
+  pop();
 }
 
 // =========================================================================================== НИКИТА
@@ -254,8 +259,10 @@ function hand(pose, sd, o) {
 }
 function nikHead(o) {
   const t = o.t ?? 0, mood = o.mood || '', lk = o.lk || [0, 0];
+  const tn = o.turn ?? 0, fx = tn * 27;                              // поворот головы в три четверти (лицо «Южного парка» на теле боком): черты смещаются к направлению взгляда
   // уши
-  [-1, 1].forEach(sd => { ellP(sd * 96, 6, 16, 24, NC.skin, { seed: 100 + sd }); stroke([[sd * 96, -6], [sd * 102, 6], [sd * 96, 16]], NC.skinD, 3); });
+  if (Math.abs(tn) > 0.3) piece(spline([[-60 * tn, -90], [-112 * tn, -40], [-108 * tn, 30], [-84 * tn, 52], [-50 * tn, 10]], true, 6), NC.hair, { seed: 126, step: 10 });   // волосы на затылке
+  else [-1, 1].forEach(sd => { ellP(sd * 96, 6, 16, 24, NC.skin, { seed: 100 + sd }); stroke([[sd * 96, -6], [sd * 102, 6], [sd * 96, 16]], NC.skinD, 3); });
   // голова: широкий овал с подбородком (взрослые пропорции)
   const jw = (o.jaw ?? 0) * ((o.m && o.m.talking) ? 0.4 : 1) * 26;                                    // отвисшая челюсть вытягивает подбородок (шок, ужас) — эмоция читается силуэтом
   const head = [[0, -102], [72, -94], [98, -42], [98, 22], [82, 76 + jw * 0.4], [44, 110 + jw * 0.85], [0, 120 + jw], [-44, 110 + jw * 0.85], [-82, 76 + jw * 0.4], [-98, 22], [-98, -42], [-72, -94]];
@@ -265,12 +272,14 @@ function nikHead(o) {
     const bl0 = 0.12 + 0.55 * (o.blush ?? 0); ellP(-60, 40, 20, 11, '#f08a7a', { line: false, a: bl0, tex: false }); ellP(60, 40, 20, 11, '#f08a7a', { line: false, a: bl0, tex: false });
     if (o.pale) ellP(0, 0, 100, 112, '#9ccf9a', { line: false, a: 0.35 * o.pale, tex: false });
   } });
+  if (Math.abs(tn) > 0.3) { ellP(-66 * tn, 14, 17, 25, NC.skin, { seed: 103, lw: 2.4 }); stroke([[-70 * tn, 2], [-60 * tn, 12], [-68 * tn, 24]], NC.skinD, 3); }   // ближнее ухо — на щеке
+  push(fx, 0);
   // глаза-овалы (как в «ЮП»), мешки, веки
   const bl = Math.max(blinkAt(t, 3), o.blink ?? 0); let lid = bl ? 1 : (o.lid ?? 0.12);
   if (mood === 'sleepy') lid = Math.max(lid, 0.5); if (mood === 'shock' || mood === 'dread') lid = bl ? 1 : 0; if (mood === 'eww' || mood === 'sick') lid = Math.max(lid, 0.45);
   const big = Math.min(1.03, o.eyeS ?? 1);                          // 12.2026 (владелец): глаза при удивлении не раздуваем — «кринж»; удивление несут брови, рот и зрачки
   [-1, 1].forEach(sd => {
-    const ex = sd * 28, ey = -10, rx = 28 * big, ry = 34 * big;
+    const ex = sd * 28 * (1 - 0.06 * Math.abs(tn)), ey = -10, rx = 28 * big * (sd * tn > 0.3 ? 0.88 : 1), ry = 34 * big;
     if (lid > 0.95) { stroke([[ex - 24, ey + 4], [ex, ey + 10], [ex + 24, ey + 4]], NC.line, 5); return; }
     piece(ellPts(ex, ey, rx, ry, 0, 32), '#fbfaf6', { seed: 110 + sd, lw: 2.8, tex: false, shade: () => {
       const pr2 = (mood === 'shock' || mood === 'dread' ? 5 : 7.5) * (o.pupS ?? 1), lidY = ey - ry + lid * ry * 2;
@@ -296,10 +305,12 @@ function nikHead(o) {
   else if (mood === 'dread' && m.open < 0.06) mouth(0, 64, 46, { open: 0.0 }, { smile: -0.9 });
   else mouth(0, 62, 58, m, { smile: o.smile ?? (mood === 'dumb' ? 0.8 : 0), smirk: o.smirkN ?? 0 });
   if (o.milkMoustache) piece(spline([[-36, 52], [0, 44], [36, 52], [30, 62], [0, 56], [-30, 62]], true, 5), '#fbfcf8', { raw: true, lw: 2 });
+  pop();
   // шевелюра: лохматая бумажная «шапка» с чёлкой
   const hair = [[-120, -10], [-126, -64], [-104, -110], [-62, -138], [-14, -150], [34, -146], [82, -128], [116, -92], [128, -44], [120, -6], [104, -38], [88, -60], [70, -52], [54, -72], [30, -60], [10, -78], [-12, -62], [-34, -80], [-54, -60], [-74, -74], [-92, -50], [-104, -58]].map(([x, y]) => [x * 0.87, y]);
   [[[90, -96], [122, -100], [104, -74]], [[-88, -92], [-118, -94], [-100, -68]], [[-20, -146], [-6, -160], [10, -146]]].forEach((tp, q) => piece(tp, NC.hair, { seed: 124 + q, step: 8 }));
   piece(hair, NC.hair, { seed: 120, step: 12, edge: 1.2, shade: () => { piece([[-70, -120], [-10, -140], [40, -134], [10, -112], [-40, -104]], NC.hairL, { seed: 122, line: false, a: 0.8 }); [[-80, -110, -40, -80], [-20, -130, 10, -96], [40, -128, 60, -90], [90, -100, 100, -70]].forEach(v => stroke([[v[0], v[1]], [v[2], v[3]]], NC.hairL, 5)); } });
+  push(fx, 0);
   // брови — поверх чёлки (под ней их не было видно, и лицо «не играло»); главный носитель эмоции у взрослого лица
   const br = o.brow ?? 0, ba = o.browA ?? 0, lid0 = Math.min(lid, 0.6);
   // 12.2026 (владелец): чёрные толстые брови «не идут» → цвет волос, тонкие, ход умеренный — «как раньше, но чуть эмоциональнее»
@@ -307,6 +318,7 @@ function nikHead(o) {
     const y0 = -54 - lift, arch = 4 - Math.max(inner, 0) * 0.3;
     piece(spline([[sd * 14, y0 + inner], [sd * 36, y0 - arch - 2], [sd * 58, y0 + 2], [sd * 57, y0 + 7], [sd * 36, y0 - arch + 4], [sd * 14, y0 + 6 + inner]], true, 4), NC.hair, { raw: true, lw: 1.6 }); });
   if (o.wrinkle ?? (br > 0.75 ? (br - 0.75) * 4 : 0)) { const wk = Math.min(1, o.wrinkle ?? (br - 0.75) * 4); [-1, 1].forEach(sd => stroke([[sd * 30, -88 - br * 6], [sd * 44, -91 - br * 6], [sd * 56, -87 - br * 6]], '#b98974', 2.4, { a: 0.8 * wk })); }
+  pop();
   if ((o.foil ?? 0) > 0) foilHat(o.foilLift ?? 0, t);
   if (o.tears) [-1, 1].forEach(sd => { const ph = (step(t) * 1.2) % 1; stroke([[sd * 34, 24], [sd * 38, 24 + 70 * o.tears]], '#7cc8f2', 7, { a: 0.85 }); piece(spline([[sd * 38, 30 + ph * 60], [sd * 46, 44 + ph * 60], [sd * 38, 54 + ph * 60], [sd * 30, 44 + ph * 60]], true, 5), '#9fd8ff', { raw: true, lw: 1.6 }); });
   if (o.vein) { push(62, -84, o.vein); stroke([[-14, -14], [-4, -4]], '#c8241c', 5); stroke([[14, -14], [4, -4]], '#c8241c', 5); stroke([[-14, 14], [-4, 4]], '#c8241c', 5); stroke([[14, 14], [4, 4]], '#c8241c', 5); pop(); }

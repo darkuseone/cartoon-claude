@@ -5,10 +5,10 @@
  "stings": ["glass-0.1", "voz-0.1", "Lt04-0.05"],
  "sfx": [["cc0:fridge", 0.0, 0.05, {"to": "loop"}], ["cc0:neon", 0.0, 0.03, {"to": "loop"}], ["cc0:steps", 0.0, 0.3, {"dur": 3.9}], ["cc0:elevator", 0.0, 0.05, {"to": "loop"}], ["slam", "grow", 0.3], ["slam", "color-0.1", 0.35],
    ["cc0:switch", "Lt01+2.16", 0.4], ["cc0:steps", "Ln02", 0.25, {"dur": 4.2}], ["cc0:switch", "Lt02+0.9", 0.45], ["cc0:pour", "cola-0.4", 0.25, {"dur": 1.0}], ["cc0:coins", "six-0.1", 0.25, {"dur": 0.8}], ["cc0:pour", "oj-0.4", 0.25, {"dur": 0.9}], ["cc0:coins", "five-0.1", 0.25, {"dur": 0.7}], ["slam", "five", 0.3],
-   ["cc0:steps", "Ln03", 0.25, {"dur": 2.6}], ["cc0:switch", "Ln03+2.5", 0.4], ["pop", "three", 0.3], ["pop", "three+0.12", 0.3], ["pop", "three+0.24", 0.3], ["cc0:chew", "chew-0.2", 0.35, {"dur": 0.9}], ["gulp", "drank", 0.4], ["slam", "ten-0.1", 0.3],
+   ["cc0:steps", "Ln03", 0.25, {"dur": 2.6}], ["cc0:switch", "Ln03+2.5", 0.4], ["pop", "Lt03+0.00", 0.22], ["pop", "Lt03+0.29", 0.22], ["pop", "Lt03+0.58", 0.22], ["pop", "Lt03+0.87", 0.22], ["pop", "Lt03+1.16", 0.22], ["pop", "Lt03+1.45", 0.22], ["pop", "Lt03+1.74", 0.22], ["pop", "Lt03+2.03", 0.22], ["pop", "Lt03+2.32", 0.22], ["pop", "Lt03+2.61", 0.22], ["gulp", "drank", 0.4], ["slam", "ten-0.1", 0.3],
    ["pop", "insok-0.3", 0.3], ["pop", "soda-0.4", 0.3], ["slam", "free", 0.3], ["cc0:jump", "Ln04+0.7", 0.3], ["cc0:fall", "Ln04+1.1", 0.35, {"dur": 0.6}], ["cc0:switch", "Lt04-0.3", 0.4],
-   ["pop", "year-0.35", 0.3], ["cc0:hiss", "noair-0.1", 0.2, {"dur": 0.8}], ["cc0:pour", "back", 0.2, {"dur": 0.9}], ["slam", "label+0.85", 0.35], ["cc0:lick", "Ln05+0.1", 0.3, {"dur": 1.0}], ["cc0:steps", "Ln05", 0.25, {"dur": 1.6}],
-   ["cc0:pour", "voda-0.2", 0.2, {"dur": 0.6}], ["pop", "whole-0.2", 0.3], ["pop", "small-0.2", 0.3], ["pop", "bucket-0.1", 0.35], ["slam", "mat", 0.7], ["slam", "issok", 0.35],
+   ["pop", "year-0.35", 0.3], ["cc0:hiss", "noair-0.1", 0.2, {"dur": 0.8}], ["cc0:pour", "back", 0.2, {"dur": 0.9}], ["slam", "label+0.85", 0.35], ["cc0:yawn", "Ln05+0.05", 0.35, {"dur": 1.2}], ["cc0:steps", "Ln05", 0.25, {"dur": 1.6}],
+   ["cc0:pour", "voda-0.2", 0.2, {"dur": 0.6}], ["pop", "whole-0.2", 0.3], ["pop", "small-0.2", 0.3], ["pop", "bucket-0.1", 0.35], ["slam", "mat", 0.55], ["slam", "issok", 0.35],
    ["pop", "sub", 0.3], ["cc0:switch", "run+0.1", 0.5], ["cc0:steps", "run+0.2", 0.45, {"dur": 1.6}],
    ["cc0:whoosh", "Lt01-0.08", 0.3], ["cc0:whoosh", "Ln02-0.08", 0.3], ["cc0:whoosh", "Lt02-0.08", 0.3], ["cc0:whoosh", "Ln03-0.08", 0.3], ["cc0:whoosh", "Lt03-0.08", 0.3], ["cc0:whoosh", "Ln04-0.08", 0.3], ["cc0:whoosh", "label-0.15", 0.3], ["cc0:whoosh", "Ln05-0.08", 0.3], ["cc0:whoosh", "Ln06-0.08", 0.3], ["cc0:whoosh", "issok-0.13", 0.3], ["cc0:whoosh", "Lt07-0.1", 0.3]],
- "bleep": [["mat-0.03", "mat+0.5"]], "levels": {"music": 0.18, "fx": 0.6}}
+ "bleep": [["mat-0.03", "mat+0.5"]], "levels": {"music": 0.18, "fx": 0.52}}

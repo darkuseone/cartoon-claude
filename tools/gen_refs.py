@@ -25,7 +25,7 @@ def funcs(p):
 
 api = ['# API движка engine2 и декораций (сгенерировано tools/gen_refs.py — не править руками)', '',
        'Сигнатуры и комментарии. Перед вызовом незнакомой функции — `grep -n "function имя" <файл>` и прочитать 5–10 строк.', '']
-for f in ['engine.js', 'props.js', 'common.js', 'chars.js']:
+for f in ['engine.js', 'props.js', 'common.js', 'chars.js', 'side.js']:
     api += [f'## hf/engine2/{f}', *funcs(R / 'hf/engine2' / f), '']
 api += ['# Декорации и вставки серий (копировать и менять, а не писать с нуля)', '']
 for n, vo, hf in EPS:
