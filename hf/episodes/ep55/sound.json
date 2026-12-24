@@ -1,0 +1,378 @@
+{
+ "voice": "../episodes/ep55_palcy/out/voice.wav",
+ "key": "C",
+ "music": [
+  {
+   "type": "groove",
+   "from": 0.0,
+   "to": "old-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "old"
+  },
+  {
+   "type": "pluck",
+   "from": "Lt01",
+   "to": "Ln02-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln02",
+   "to": "Lt02-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt02",
+   "to": "Ln03-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln03",
+   "to": "Lt03-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt03",
+   "to": "Ln04-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln04",
+   "to": "Lt04-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt04",
+   "to": "zero-0.4"
+  },
+  {
+   "type": "stop",
+   "at": "zero-0.35"
+  },
+  {
+   "type": "groove",
+   "from": "Ln05",
+   "to": "Lt05-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt05",
+   "to": "Ln06-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln06",
+   "to": "slip-0.05",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "slip"
+  },
+  {
+   "type": "trombone",
+   "at": "mat2"
+  },
+  {
+   "type": "endsting",
+   "at": "sub-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "sub+0.4",
+   "to": "loop",
+   "g": 0.06
+  }
+ ],
+ "stings": [
+  "Lt02-0.05",
+  "Lt03-0.05",
+  "other-0.10",
+  "patt-0.35",
+  "Lt07-0.08"
+ ],
+ "sfx": [
+  [
+   "cc0:splash",
+   0.15,
+   0.25,
+   {
+    "dur": 1.2
+   }
+  ],
+  [
+   "cc0:waves",
+   1.0,
+   0.12,
+   {
+    "dur": 3.0
+   }
+  ],
+  [
+   "pop",
+   "fing-0.4",
+   0.3
+  ],
+  [
+   "cc0:lick",
+   "Lt01+0.3",
+   0.3,
+   {
+    "dur": 1.2
+   }
+  ],
+  [
+   "cc0:splash",
+   "Ln02",
+   0.15,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "cc0:neon",
+   "nerves",
+   0.15,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "pop",
+   "squeeze-0.1",
+   0.35
+  ],
+  [
+   "pop",
+   "pad-0.1",
+   0.3
+  ],
+  [
+   "cc0:paper",
+   "skin",
+   0.3
+  ],
+  [
+   "slam",
+   "hurt",
+   0.35
+  ],
+  [
+   "pop",
+   "smooth-0.2",
+   0.35
+  ],
+  [
+   "cc0:engine",
+   "tread",
+   0.15,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "clink",
+   "exp+0.3",
+   0.35
+  ],
+  [
+   "clink",
+   "exp+0.75",
+   0.35
+  ],
+  [
+   "clink",
+   "exp+1.2",
+   0.35
+  ],
+  [
+   "clink",
+   "exp+1.65",
+   0.35
+  ],
+  [
+   "slam",
+   "faster-0.3",
+   0.45
+  ],
+  [
+   "cc0:chime",
+   "hero",
+   0.25,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "cc0:whoosh",
+   "duck",
+   0.25
+  ],
+  [
+   "cc0:splash",
+   "duckl",
+   0.35,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "pop",
+   "other",
+   0.3
+  ],
+  [
+   "slam",
+   "forty-0.1",
+   0.35
+  ],
+  [
+   "slam",
+   "zero-0.35",
+   0.45
+  ],
+  [
+   "cc0:hiss",
+   "iron",
+   0.2,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "pop",
+   "each-0.1",
+   0.35
+  ],
+  [
+   "pop",
+   "same-0.1",
+   0.35
+  ],
+  [
+   "cc0:steps",
+   "run",
+   0.45,
+   {
+    "dur": 1.4
+   }
+  ],
+  [
+   "cc0:whoosh",
+   "slip",
+   0.4
+  ],
+  [
+   "cc0:splash",
+   "boom",
+   0.5,
+   {
+    "dur": 1.2
+   }
+  ],
+  [
+   "thud",
+   "boom",
+   0.6
+  ],
+  [
+   "clink",
+   "sign",
+   0.5
+  ],
+  [
+   "slam",
+   "mat",
+   0.4
+  ],
+  [
+   "pop",
+   "sub",
+   0.3
+  ],
+  [
+   "cc0:splash",
+   "sub+0.1",
+   0.2,
+   {
+    "dur": 1.0
+   }
+  ],
+  [
+   "cc0:whoosh",
+   "fing-0.45",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt01-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln03-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "izum-0.15",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln06-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "run-0.17",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt06-0.30",
+   0.3
+  ]
+ ],
+ "bleep": [
+  [
+   "mat-0.03",
+   "mat+0.5"
+  ]
+ ],
+ "levels": {
+  "music": 0.2,
+  "fx": 0.42
+ }
+}

@@ -1,0 +1,329 @@
+{
+ "voice": "../episodes/ep54_luna/out/voice.wav",
+ "key": "A",
+ "music": [
+  {
+   "type": "night",
+   "from": 0.0,
+   "to": "Lt01-0.1"
+  },
+  {
+   "type": "pluck",
+   "from": "Lt01",
+   "to": "Ln02-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln02",
+   "to": "water-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "water"
+  },
+  {
+   "type": "pluck",
+   "from": "Lt02",
+   "to": "Ln03-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln03",
+   "to": "Lt03-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt03",
+   "to": "zero-0.1"
+  },
+  {
+   "type": "stop",
+   "at": "zero"
+  },
+  {
+   "type": "groove",
+   "from": "Ln04",
+   "to": "Lt04-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "night",
+   "from": "Lt04",
+   "to": "Ln05-0.1"
+  },
+  {
+   "type": "pluck",
+   "from": "Ln05",
+   "to": "Ln06-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln06",
+   "to": "now-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "now",
+   "to": "crsh-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "crsh"
+  },
+  {
+   "type": "trombone",
+   "at": "astro"
+  },
+  {
+   "type": "endsting",
+   "at": "sub-0.1"
+  },
+  {
+   "type": "night",
+   "from": "sub+0.4",
+   "to": "loop"
+  }
+ ],
+ "stings": [
+  "Lt02-0.05",
+  "Lt03-0.05",
+  "few-0.15",
+  "Lt05-0.05"
+ ],
+ "sfx": [
+  [
+   "slam",
+   "moon",
+   0.3
+  ],
+  [
+   "cc0:smash",
+   "phone",
+   0.2,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "cc0:chew",
+   "cake",
+   0.3,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "cc0:lick",
+   "Lt01+0.3",
+   0.25,
+   {
+    "dur": 1.0
+   }
+  ],
+  [
+   "scratch",
+   "Ln02+0.6",
+   0.2
+  ],
+  [
+   "scratch",
+   "Ln02+1.6",
+   0.2
+  ],
+  [
+   "cc0:waves",
+   "Lt02",
+   0.25,
+   {
+    "dur": 3.0
+   }
+  ],
+  [
+   "pop",
+   "younot-0.1",
+   0.35
+  ],
+  [
+   "cc0:splash",
+   "notin-0.2",
+   0.2,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "slam",
+   "eight-0.1",
+   0.4
+  ],
+  [
+   "slam",
+   "seven-0.1",
+   0.4
+  ],
+  [
+   "slam",
+   "zero-0.1",
+   0.45
+  ],
+  [
+   "cc0:whoosh",
+   "glob",
+   0.25
+  ],
+  [
+   "thud",
+   "globl",
+   0.6
+  ],
+  [
+   "cc0:yawn",
+   "sleepw",
+   0.25,
+   {
+    "dur": 1.0
+   }
+  ],
+  [
+   "pop",
+   "later-0.35",
+   0.35
+  ],
+  [
+   "slam",
+   "half-0.7",
+   0.4
+  ],
+  [
+   "cc0:paper",
+   "curt-0.3",
+   0.35
+  ],
+  [
+   "pop",
+   "earlier-0.3",
+   0.35
+  ],
+  [
+   "cc0:bell",
+   "nocall-0.1",
+   0.3,
+   {
+    "dur": 1.0
+   }
+  ],
+  [
+   "cc0:switch",
+   "pull-0.1",
+   0.6
+  ],
+  [
+   "cc0:engine",
+   "pull",
+   0.3,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "slam",
+   "crsh",
+   0.6
+  ],
+  [
+   "cc0:smash",
+   "crsh+0.02",
+   0.45,
+   {
+    "dur": 1.0
+   }
+  ],
+  [
+   "slam",
+   "mat",
+   0.4
+  ],
+  [
+   "slam",
+   "astro",
+   0.4
+  ],
+  [
+   "pop",
+   "sub",
+   0.3
+  ],
+  [
+   "cc0:engine",
+   "cake2-0.5",
+   0.15,
+   {
+    "dur": 1.2
+   }
+  ],
+  [
+   "cc0:whoosh",
+   "boss-0.50",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt01-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln03-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln06-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "now-0.15",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt06-0.30",
+   0.3
+  ]
+ ],
+ "bleep": [
+  [
+   "mat-0.03",
+   "mat+0.4"
+  ]
+ ],
+ "levels": {
+  "music": 0.19,
+  "fx": 0.36
+ }
+}

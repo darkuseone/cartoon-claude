@@ -1118,3 +1118,102 @@
 - `biteIns(t, c)` — 65 неспровоцированных укусов за 2025 на весь мир
 - `plastIns(t, c)` — заклей порез, не купайся
 
+## hf/episodes/ep53/set.js — Эп. 53 «Кот не слышит своё имя?» — декорация: осенний двор, золотой вечер.
+- `leafP(x, y, r, rot, col)`
+- `rainLeaves(t, n, seed, r0, r1, v)`
+- `sky53(t)`
+- `wall53(t)`
+- `mid53(t)`
+- `canP(x, y, rot)`
+- `garage53(t)`
+- `fg53(t)`
+- `light53(t)`
+- `zoyaP(x, y, s, t, o = {})`
+- `herb(seed, t, c = '#ffb84a', c2 = '#ffa52e')`
+- `catF(x, y, s, col, o = {})`
+- `japanIns(t, c)` — 78 котов, своё имя среди других слов — ухо повернулось
+- `tenIns(t, c)` — меньше 10 % подошли
+- `blinkIns(t, c)` — Сассекс 2020: медленно моргни
+
+## hf/episodes/ep54/set.js — Эп. 54 «Полнолуние сводит с ума?» — декорация: обсерватория на холме, полнолуние.
+- `starS(x, y, r, col = '#ffffff', a = 1)`
+- `moonP(x, y, r, o = {})`
+- `sky54(t)`
+- `wall54(t)`
+- `teleP(rot)`
+- `mid54(t)`
+- `globP(x, y, rot)`
+- `desk54(t)`
+- `fg54(t)`
+- `light54(t)`
+- `mixAmb(S)`
+- `felt(seed, t, c = '#3a3ab0', c2 = '#4a4cc8')`
+- `waveL(x0, x1, y, a, n, t)`
+- `tideIns(t, c)` — океан большой — ты нет; прилива в ванне нет
+- `nurseP(x, y, s, yes)`
+- `montIns(t, c)` — верят 8 из 10; 771 пациент; связь 0
+- `sleepIns(t, c)` — за 3–5 дней до полнолуния ложатся позже
+- `tipsIns(t, c)` — шторы, раньше, не звони
+
+## hf/episodes/ep55/set.js — Эп. 55 «Почему пальцы сморщились в воде?» — декорация: крытый аквапарк, солнечный день.
+- `duckP(x, y, s, rot = 0)`
+- `palmP(x, y, s, t, seed)`
+- `sky55(t)`
+- `wall55(t)`
+- `mid55(t)`
+- `rimP(t)`
+- `signP(t)`
+- `post55(t)`
+- `fg55(t)`
+- `light55(t)`
+- `fingerP(x, y, s, w, o = {})`
+- `tile(seed, t, c = '#38c0c8', c2 = '#2aa8b2')`
+- `nerveIns(t, c)` — нерв → сосуды сжались → подушечка худеет → складки; повреждён нерв — гладкий
+- `tireIns(t, c)` — протектор; мокрые шарики быстрее
+- `repIns(t, c)` — повторили на 40 людях: разницы ноль
+- `patIns(t, c)` — узор повторяется
+
+## hf/episodes/ep56/set.js — Эп. 56 «Ожог — мазать маслом?» — декорация: ночная новогодняя ярмарка, снег.
+- `snow56(t, n, seed, r0, r1, v)`
+- `garl(P, t, n, seed)`
+- `sky56(t)`
+- `stallP(x, y, c, s, t, seed)`
+- `wall56(t)`
+- `mid56(t)`
+- `bucketP(x, y, s, rot = 0, full = 1)`
+- `tapW(t)`
+- `flameP(x, y, s, t)`
+- `lidP(x, y, rot = 0)`
+- `counter56(t)`
+- `fg56(t)`
+- `light56(t)`
+- `palmHand(x, y, s, col, o = {})`
+- `cloth(seed, t, c = '#ff6a5a', c2 = '#ffffff')`
+- `nhsIns(t, c)` — NHS: ни масла, ни крема, ни льда
+- `tapIns(t, c)` — кран, прохладная вода, 20 минут
+- `ausIns(t, c)` — Австралия: ~2500 детей, 20 минут под водой — пересадка кожи реже
+- `filmIns(t, c)` — плёнка; больше ладони или лицо — к врачу
+
+## hf/episodes/ep57/set.js — Эп. 57 «Кактус спасает от монитора?» — декорация: офис на высоком этаже, солнечный день.
+- `cactusP(x, y, s, k, rot = 0)`
+- `sky57(t)`
+- `wall57(t)`
+- `shelfP(t)`
+- `cordP(t)`
+- `cactFall(t)`
+- `mid57(t)`
+- `monP(x, t)`
+- `mugP(x, y, rot = 0)`
+- `desk57(t)`
+- `fg57(t)`
+- `light57(t)`
+- `cork(seed, t, c = '#e0a868', c2 = '#cc9250')`
+- `monF(x, y, s, t, fn)`
+- `wavesF(x, y, t, n, r0, dr, a0, a1, col, al = 1)`
+- `turkIns(t, c)` — Турция 2019: кактусы перед и за монитором — поле то же
+- `bigIns(t, c)` — были и огромные
+- `fieldIns(t, c)` — рентгена нет; поле слабеет с шагом
+- `eyeF(x, y, s, b, red)`
+- `eyeIns(t, c)` — моргаем реже → вытянутая рука → каждые 20 минут в окно
+- `monP57(x, y)`
+

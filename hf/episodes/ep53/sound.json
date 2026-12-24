@@ -1,0 +1,341 @@
+{
+ "voice": "../episodes/ep53_imya/out/voice.wav",
+ "key": "G",
+ "music": [
+  {
+   "type": "groove",
+   "from": 0.0,
+   "to": "nocat-0.6",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "nocat"
+  },
+  {
+   "type": "pluck",
+   "from": "Lt01",
+   "to": "Ln02-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln02",
+   "to": "japan-0.2",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "japan-0.2",
+   "to": "Ln03-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln03",
+   "to": "Lt03-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt03",
+   "to": "nottoday-0.1"
+  },
+  {
+   "type": "stop",
+   "at": "nottoday"
+  },
+  {
+   "type": "groove",
+   "from": "Ln04",
+   "to": "Lt05-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt05",
+   "to": "Ln06-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln06",
+   "to": "oy-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "oy",
+   "to": "Lt06-0.6",
+   "g": 0.06
+  },
+  {
+   "type": "trombone",
+   "at": "marry"
+  },
+  {
+   "type": "endsting",
+   "at": "sub-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "sub+0.4",
+   "to": "loop",
+   "g": 0.06
+  }
+ ],
+ "stings": [
+  "japan-0.20",
+  "Lt03-0.05",
+  "blinkw-0.70"
+ ],
+ "sfx": [
+  [
+   "cc0:pigeon",
+   0.2,
+   0.2,
+   {
+    "dur": 1.6
+   }
+  ],
+  [
+   "slam",
+   "tomw",
+   0.25
+  ],
+  [
+   "pop",
+   "allw",
+   0.35
+  ],
+  [
+   "pop",
+   "allw+0.2",
+   0.3
+  ],
+  [
+   "pop",
+   "allw+0.4",
+   0.3
+  ],
+  [
+   "cc0:lick",
+   "Lt01+0.4",
+   0.3,
+   {
+    "dur": 1.2
+   }
+  ],
+  [
+   "cc0:paper",
+   "heard",
+   0.2
+  ],
+  [
+   "cc0:switch",
+   "seventy-0.6",
+   0.25
+  ],
+  [
+   "slam",
+   "seventy-0.1",
+   0.4
+  ],
+  [
+   "cc0:bell",
+   "own",
+   0.25,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "pop",
+   "stranger-0.1",
+   0.35
+  ],
+  [
+   "pop",
+   "allran",
+   0.25
+  ],
+  [
+   "slam",
+   "ten-0.45",
+   0.4
+  ],
+  [
+   "cc0:yawn",
+   "rest",
+   0.2,
+   {
+    "dur": 1.0
+   }
+  ],
+  [
+   "slam",
+   "nottoday-0.1",
+   0.45
+  ],
+  [
+   "cc0:whoosh",
+   "canf",
+   0.25
+  ],
+  [
+   "clink",
+   "canl",
+   0.6
+  ],
+  [
+   "cc0:binlid",
+   "canl",
+   0.3,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "pop",
+   "ear",
+   0.25
+  ],
+  [
+   "cc0:chime",
+   "blinkw",
+   0.25,
+   {
+    "dur": 1.0
+   }
+  ],
+  [
+   "pop",
+   "come-0.1",
+   0.35
+  ],
+  [
+   "cc0:chime",
+   "slow",
+   0.2,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "cc0:steps",
+   "oy",
+   0.4,
+   {
+    "dur": 1.6
+   }
+  ],
+  [
+   "slam",
+   "zoya",
+   0.35
+  ],
+  [
+   "slam",
+   "mat",
+   0.4
+  ],
+  [
+   "slam",
+   "marry",
+   0.5
+  ],
+  [
+   "cc0:bell",
+   "marry+0.1",
+   0.3,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "pop",
+   "sub",
+   0.3
+  ],
+  [
+   "cc0:steps",
+   "sub+0.2",
+   0.2,
+   {
+    "dur": 1.6
+   }
+  ],
+  [
+   "cc0:whoosh",
+   "allw-0.20",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "nocat-0.65",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt01-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln03-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln06-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "oy-0.15",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt06-0.30",
+   0.3
+  ]
+ ],
+ "bleep": [
+  [
+   "mat-0.03",
+   "mat+0.42"
+  ]
+ ],
+ "levels": {
+  "music": 0.24,
+  "fx": 0.56
+ }
+}

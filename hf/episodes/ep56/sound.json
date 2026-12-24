@@ -1,0 +1,379 @@
+{
+ "voice": "../episodes/ep56_ozhog/out/voice.wav",
+ "key": "D",
+ "music": [
+  {
+   "type": "groove",
+   "from": 0.0,
+   "to": "butterw-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "butterw+0.3"
+  },
+  {
+   "type": "pluck",
+   "from": "Lt01",
+   "to": "Ln02-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln02",
+   "to": "Lt02-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt02",
+   "to": "ice-0.1"
+  },
+  {
+   "type": "stop",
+   "at": "ice+0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln03",
+   "to": "Lt03-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt03",
+   "to": "Ln04-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln04",
+   "to": "Lt04-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt04",
+   "to": "Ln05-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln05",
+   "to": "Lt05-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt05",
+   "to": "Ln06-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln06",
+   "to": "oh-0.15",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "oh",
+   "to": "boom-0.05",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "boom"
+  },
+  {
+   "type": "trombone",
+   "at": "lidt+0.1"
+  },
+  {
+   "type": "endsting",
+   "at": "sub-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "sub+0.4",
+   "to": "loop",
+   "g": 0.06
+  }
+ ],
+ "stings": [
+  "brit-0.15",
+  "Lt03-0.05",
+  "Lt04-0.05",
+  "Lt05-0.05"
+ ],
+ "sfx": [
+  [
+   "cc0:sizzle",
+   0.1,
+   0.35,
+   {
+    "dur": 1.6
+   }
+  ],
+  [
+   "slam",
+   "pan",
+   0.25
+  ],
+  [
+   "cc0:lick",
+   "smear",
+   0.2,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "cc0:paper",
+   "salt-0.2",
+   0.25,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "clink",
+   "salt",
+   0.3
+  ],
+  [
+   "cc0:chew",
+   "can-0.5",
+   0.25,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "pop",
+   "brit",
+   0.35
+  ],
+  [
+   "slam",
+   "butter",
+   0.35
+  ],
+  [
+   "slam",
+   "cream",
+   0.35
+  ],
+  [
+   "slam",
+   "ice",
+   0.35
+  ],
+  [
+   "cc0:faucet",
+   "tap",
+   0.4,
+   {
+    "dur": 2.4
+   }
+  ],
+  [
+   "pop",
+   "twenty-0.1",
+   0.35
+  ],
+  [
+   "cc0:clock",
+   "twenty+0.1",
+   0.3,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "cc0:faucet",
+   "Ln04",
+   0.3,
+   {
+    "dur": 2.4
+   }
+  ],
+  [
+   "slam",
+   "two-0.1",
+   0.4
+  ],
+  [
+   "pop",
+   "twmin-0.1",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "rarer-0.3",
+   0.2
+  ],
+  [
+   "slam",
+   "fourty-0.1",
+   0.4
+  ],
+  [
+   "cc0:faucet",
+   "Ln05",
+   0.25,
+   {
+    "dur": 1.5
+   }
+  ],
+  [
+   "cc0:paper",
+   "film-0.5",
+   0.4
+  ],
+  [
+   "pop",
+   "face-0.15",
+   0.35
+  ],
+  [
+   "slam",
+   "doc-0.1",
+   0.4
+  ],
+  [
+   "cc0:whoosh",
+   "oh",
+   0.35
+  ],
+  [
+   "cc0:sizzle",
+   "oh+0.1",
+   0.4,
+   {
+    "dur": 2.0
+   }
+  ],
+  [
+   "cc0:splash",
+   "boom-0.25",
+   0.45,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "cc0:thunder",
+   "boom",
+   0.6,
+   {
+    "dur": 1.6
+   }
+  ],
+  [
+   "slam",
+   "boom",
+   0.6
+  ],
+  [
+   "slam",
+   "mat-0.1",
+   0.4
+  ],
+  [
+   "cc0:binlid",
+   "lidt",
+   0.55,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "cc0:hiss",
+   "lidt+0.05",
+   0.25,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "pop",
+   "sub",
+   0.3
+  ],
+  [
+   "cc0:sizzle",
+   "pan2",
+   0.25,
+   {
+    "dur": 1.2
+   }
+  ],
+  [
+   "cc0:whoosh",
+   "smear-0.55",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt01-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln03-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln06-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "oh-0.17",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt06-0.30",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "lid0-0.15",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt07-0.13",
+   0.3
+  ]
+ ],
+ "bleep": [
+  [
+   "mat-0.03",
+   "mat+0.45"
+  ]
+ ],
+ "levels": {
+  "music": 0.2,
+  "fx": 0.42
+ }
+}
