@@ -11,7 +11,7 @@ const EP = { title: ['КАКТУС', 'ОТ МОНИТОРА?'], cens: { '…Ох
 const GRADE = { sat: 1.23, con: 1.05, bri: 1.0 };
 const tie = tt => { const T = ST.TOMP, x = T.x - 2, y = T.y + 128 * T.s; push(x, y, 0.62); piece([[-20, -14], [20, -14], [13, 16], [-13, 16]], '#e8343c', { raw: true, lw: 5 }); piece([[-13, 16], [13, 16], [28, 128], [0, 158], [-28, 128]], '#e8343c', { raw: true, lw: 5 }); [40, 76, 112].forEach(q => stroke([[-18, q + 8], [18, q - 8]], '#ffd23a', 9)); pop(); };
 Object.assign(ST, { TOMP: { x: 900, y: TUM - 258, s: 0.62, flip: true, turn: 0.3 }, TOP: TUM - 14, NIKX: 288, NY: 1217, sky: sky57, wall: wall57, fg: fg57, light: light57, mid: mid57, between: desk57,
-  front: t => { if (t > CUE.push1 - 0.1 && t < LN.t06.start - 0.25) monP(MONX(t), t); cactFall(t); if (t < CUE.sat - 0.55 || (t > CUE.sat - 0.05 && t < LN.t01.start - 0.03) || t > LN.t07.start - 0.08) cactusP(BUTT(t), 1512, 0.7, 3, -1.45); },
+  front: t => { if (t > CUE.push1 - 0.1 && t < LN.t06.start - 0.25) monP(MONX(t), t); cactFall(t); if (t < LN.t01.start - 0.03 || t > LN.t07.start - 0.08) cactusP(222, 1512 - HOP(t), 0.7, 3, -1.45); },
   pose(t) {
     if (t >= LN.n02.start - 0.1 && t < LN.t02.start) { const a = Math.sin(t * 6); return { side: 1, x: 960 + 12 * a, flip: true, swipe: 0.6 + 0.35 * Math.sin(t * 9), swX: 244, swY: -40, headY: -210, tilt: 0.14, ...ET.hunt, lk: [0.8, 0.7] }; }
     if (t >= LN.n03.start - 0.1 && t < LN.t03.start) { const k = pr(t, LN.n03.start - 0.1, LN.t03.start), x = lerp(850, 990, k); return { side: 1, x, walk: 1, ph: (x - 850) / tomTravel(), ...ET.stare, lk: [0.7, 0] }; }
@@ -20,7 +20,7 @@ Object.assign(ST, { TOMP: { x: 900, y: TUM - 258, s: 0.62, flip: true, turn: 0.3
     if (t >= CUE.push1 - 0.1 && t < LN.t06.start - 0.25) return { side: 1, x: 965 + 45 * pr(t, CUE.push1, FALL), flip: true, ...(t > FALL ? ET.alarm : ET.stare), lk: [0.8, t > FALL ? -0.3 : 0] }; return {}; },
   life(t) { if (t >= LN.t01.start - 0.05 && t < LN.t01.end + 0.1) return { paw: 1, pawX: 178, pawY: 80, extra: tie }; if (t >= LN.t05.start - 0.05 && t < CUE.less - 0.2) return { paw: 1, pawX: 178, pawY: 60, extra: tie };
     if (t >= LN.t07.start - 0.1) return { paw: 1, pawX: 178, pawY: 60, extra: tt => { tie(tt); const [x, y] = stPaw(178, 60), o = 7 + 6 * Math.abs(Math.sin(tt * 7)); push(x - 6, y - 8, 1, -0.4); [-1, 1].forEach(d => { stroke([[0, 20], [d * o, -40], [d * 2, -96]], '#1c1512', 13); stroke([[0, 20], [d * o, -40], [d * 2, -96]], '#c8d4e8', 7); }); pop(); } }; return { extra: tie }; } });
-const BUTT = t => (t > LN.t07.start - 0.08 ? 288 : 288 + SITX(t)) - 66, SITX = t => 0;
+const HOP = t => t < CUE.sat - 0.05 ? 0 : 70 * Math.max(0, Math.sin(clamp((t - CUE.sat + 0.05) / 0.5) * 3.14));
 const headset = () => { stroke(spline([[-104, -20], [-84, -96], [0, -122], [84, -96], [104, -20]], false, 7), '#1c1512', 19); stroke(spline([[-104, -20], [-84, -96], [0, -122], [84, -96], [104, -20]], false, 7), '#5a6ae0', 11); [-1, 1].forEach(d => ellP(d * 106, -2, 19, 30, '#5a6ae0', { seed: 57500, lw: 4 })); stroke(spline([[-106, 22], [-92, 62], [-46, 70]], false, 6), '#1c1512', 8); ellP(-42, 70, 12, 10, '#1c1512', { seed: 57501, line: false }); };
 const scene = (t, a, b, o = {}) => stScene(t, a ? { hat: headset, ...a } : a, b, o);
 const CAC = (k, s = 0.72) => (x, y) => cactusP(x, y + 20, s, k);
@@ -39,7 +39,7 @@ const SHOTS = [[0, 'cold'], [CUE.twelve + 0.55, 'shelfW', 'whip'], [CUE.one - 0.
 const SH = {
   cold(t) { WIDE({ Z: 0.05 * sm(pr(t, 0.3, 1.5)) }); scene(t, { ...ET.stare, lk: [0.7, 0] }, { side: 1, turn: 0.7, hold: [112, 168], inHand: CAC(1, 0.7), ...EMO(EN.horror, { lk: [0.2, 0] }) }); },
   shelfW(t) { cam25(500, 1090, 1.2, { dof: 4, Z: 0.05 * pr(t, CUE.cact, CUE.one) }); scene(t, {}, { ...EMO(EN.proud, { lk: [0.2, -0.8] }), arms: { l: [-120, -20, 'point'], r: [134, 90, 'fist'] }, r: CAC(1) }, { fg: false }); },
-  sitW(t) { cam25(400, 1330, 1.55, { dof: 5, shake: shakeAt(t) }); const k = t < CUE.sat - 0.05 ? 0 : 1, j = k * Math.max(0, Math.sin(clamp((t - CUE.sat + 0.05) / 0.5) * 3.14)); scene(t, {}, { side: 1, turn: 0.7, dy: -70 * j, ...EMO(k ? EN.horror : EN.proud, { lk: [0.2, 0] }), hold: k ? [60, 40] : [112, 168], inHand: k ? undefined : CAC(1, 0.7) }, { fg: false }); },
+  sitW(t) { cam25(400, 1330, 1.55, { dof: 5, shake: shakeAt(t) }); const k = t < CUE.sat - 0.05 ? 0 : 1, j = HOP(t) / 70; scene(t, {}, { side: 1, turn: 0.7, dy: -70 * j, ...EMO(k ? EN.horror : EN.proud, { lk: [0.2, 0] }), hold: k ? [60, 40] : [112, 168], inHand: k ? undefined : CAC(1, 0.7) }, { fg: false }); },
   workT(t) { TOM(1.9, { Z: 0.05 * pr(t, LN.t01.start, LN.t01.end) }); scene(t, { ...ET.smug, lk: [0.7, 0.2] }, null, { fg: false }); },
   absW(t) { TWO({}); scene(t, {}, { ...EMO(EN.outrage, { lk: [0.7, 0] }), arms: { l: [-134, 90, 'fist'], r: [134, 90 + 6 * Math.sin(t * 8), 'fist'] }, l: CAC(4), r: CAC(1) }); },
   turkI: stIns(turkIns),
