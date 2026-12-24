@@ -13,7 +13,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 RHUBARB = ROOT / "tools/bin/rhubarb/rhubarb"
 SR = 44100
-LOUD = {"tom": -22.0, "nikita": -21.0}   # LUFS реплики; Никита на 1 дБ громче — на динамике телефона его голос тонул (эп. 7–9: −3…−4 дБ к Тому, хук до −8)
+LOUD = {"tom": -22.0, "nikita": -21.0, "disp": -22.5}   # LUFS реплики; Никита на 1 дБ громче — на динамике телефона его голос тонул (эп. 7–9: −3…−4 дБ к Тому, хук до −8)
 
 
 def level(a, target):

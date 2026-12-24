@@ -3,7 +3,7 @@
    тень от каждой детали), анимация «стоп-моушен» — позы держатся, детали чуть «переложены рукой» на двойках.
    Своё: коллаж — факты на газетных вырезках и скотче, мат и удары — буквами «письма с угрозами», наука — школьный плакат на пробке.
    Всё считается от времени t; случайность — только с зерном (FRAME = номер рисунка). */
-const W = 1080, H = 1920, DFPS = 12;
+const W = 1080, H = 1920, CX = W / 2, CY = H / 2, DFPS = 12;   // размер кадра: mkpage.py подставляет "size" из episode.json (горизонталь 1920×1080)
 const cv = document.getElementById('c'), out = cv.getContext('2d');
 const ink = document.createElement('canvas'); ink.width = W; ink.height = H;
 let ctx = ink.getContext('2d');
@@ -31,7 +31,7 @@ function push(x, y, s = 1, r = 0, fx = 1, sy = 1) { ctx.save(); SS.push(S); ctx.
 function pop() { ctx.restore(); S = SS.pop(); }
 function cam(cx, cy, z, rot = 0, shake = 0) {
   const r = rng(hsh(FRAME, 99)); const wx = shake ? (r() - 0.5) * shake : 0, wy = shake ? (r() - 0.5) * shake : 0;
-  ctx.save(); SS.push(S); ctx.translate(540 + wx, 960 + wy); if (rot) ctx.rotate(rot); ctx.scale(z, z); ctx.translate(-cx, -cy); S *= z;
+  ctx.save(); SS.push(S); ctx.translate(CX + wx, CY + wy); if (rot) ctx.rotate(rot); ctx.scale(z, z); ctx.translate(-cx, -cy); S *= z;
 }
 /* «переложено рукой»: крошечный сдвиг/поворот детали, меняется на двойках */
 function jig(key, amt = 1) { const r = rng(hsh(FRAME, key, 7)); return [(r() - 0.5) * 1.6 * amt, (r() - 0.5) * 1.6 * amt, (r() - 0.5) * 0.006 * amt]; }

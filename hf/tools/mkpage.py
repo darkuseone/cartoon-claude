@@ -19,6 +19,9 @@ def main(ep, tl=None):
     for p in meta['scripts']: shutil.copy(d / p, f)
     html = (E / 'page.html').read_text().replace('__DUR__', str(DUR))
     html = html.replace('__SCRIPTS__', ''.join(f'<script src="{p}"></script>' for p in meta['scripts']))
+    if meta.get('size'):                                                             # горизонтальный (или любой другой) кадр: "size": [1920, 1080]
+        w, h = meta['size']; e = f / 'engine.js'; e.write_text(e.read_text().replace('const W = 1080, H = 1920', f'const W = {w}, H = {h}'))
+        html = html.replace('width:1080px;height:1920px', f'width:{w}px;height:{h}px').replace('data-width="1080" data-height="1920"', f'data-width="{w}" data-height="{h}"').replace('width="1080" height="1920"', f'width="{w}" height="{h}"')
     (f / 'index.html').write_text(html)
     print(f, 'DUR', DUR)
 
