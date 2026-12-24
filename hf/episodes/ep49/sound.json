@@ -1,0 +1,393 @@
+{
+ "voice": "../episodes/ep49_molniya/out/voice.wav",
+ "key": "A",
+ "music": [
+  {
+   "type": "groove",
+   "from": 0.0,
+   "to": "alsoy-0.3",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "alsoy-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln02",
+   "to": "pierce-0.5",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "pierce-0.5",
+   "to": "Ln03-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "groove",
+   "from": "Ln03",
+   "to": "bolt-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "bolt-0.05",
+   "to": "shred-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "groove",
+   "from": "Ln04",
+   "to": "Lt04-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt04",
+   "to": "sothat-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "sothat",
+   "to": "iron2-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "iron2-0.1",
+   "to": "Ln06-0.1"
+  },
+  {
+   "type": "tension",
+   "from": "puton-0.05",
+   "to": "hit-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "trombone",
+   "at": "rod+0.1"
+  },
+  {
+   "type": "endsting",
+   "at": "sub-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "sub+0.4",
+   "to": "loop",
+   "g": 0.06
+  }
+ ],
+ "stings": [
+  "pierce-0.50",
+  "bolt-0.05",
+  "Lt04-0.05",
+  "iron2-0.10"
+ ],
+ "sfx": [
+  [
+   "cc0:thunder",
+   0.0,
+   0.4,
+   {
+    "dur": 3.5
+   }
+  ],
+  [
+   "cc0:rain",
+   0.0,
+   0.1,
+   {
+    "to": "loop"
+   }
+  ],
+  [
+   "gulp",
+   2.2,
+   0.2
+  ],
+  [
+   "cc0:thunder",
+   "Ln02+1.2",
+   0.2,
+   {
+    "dur": 2.5
+   }
+  ],
+  [
+   "thud",
+   "rubb",
+   0.25
+  ],
+  [
+   "thud",
+   "rubb+0.45",
+   0.2
+  ],
+  [
+   "cc0:switch",
+   "genius+0.1",
+   0.2
+  ],
+  [
+   "cc0:thunder",
+   "pierce-0.1",
+   0.45,
+   {
+    "dur": 2.4
+   }
+  ],
+  [
+   "pop",
+   "several-0.1",
+   0.35
+  ],
+  [
+   "pop",
+   "rub-0.1",
+   0.35
+  ],
+  [
+   "slam",
+   "notice",
+   0.35
+  ],
+  [
+   "clink",
+   "Lt03",
+   0.3
+  ],
+  [
+   "clink",
+   "Lt03+0.35",
+   0.25
+  ],
+  [
+   "cc0:thunder",
+   "runs-0.15",
+   0.35,
+   {
+    "dur": 2.0
+   }
+  ],
+  [
+   "cc0:neon",
+   "runs",
+   0.25,
+   {
+    "dur": 2.2
+   }
+  ],
+  [
+   "pop",
+   "ground",
+   0.3
+  ],
+  [
+   "cc0:smash",
+   "shred-0.1",
+   0.4
+  ],
+  [
+   "slam",
+   "shred-0.1",
+   0.5
+  ],
+  [
+   "slam",
+   "popper",
+   0.35
+  ],
+  [
+   "pop",
+   "airr-0.2",
+   0.35
+  ],
+  [
+   "pop",
+   "sunsurf-0.3",
+   0.35
+  ],
+  [
+   "slam",
+   "fivex-0.1",
+   0.45
+  ],
+  [
+   "cc0:boxsnap",
+   "ny-0.1",
+   0.5
+  ],
+  [
+   "cc0:chime",
+   "ny",
+   0.25,
+   {
+    "dur": 1.0
+   }
+  ],
+  [
+   "cc0:drawer",
+   "glass-0.1",
+   0.3
+  ],
+  [
+   "pop",
+   "iron2-0.15",
+   0.35
+  ],
+  [
+   "slam",
+   "notouch",
+   0.3
+  ],
+  [
+   "pop",
+   "wait-0.15",
+   0.35
+  ],
+  [
+   "cc0:clock",
+   "wait",
+   0.3,
+   {
+    "dur": 1.4
+   }
+  ],
+  [
+   "pop",
+   "last-0.1",
+   0.35
+  ],
+  [
+   "cc0:bell",
+   "got",
+   0.2,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "cc0:binlid",
+   "buck",
+   0.45
+  ],
+  [
+   "cc0:thunder",
+   "hit-0.05",
+   0.7,
+   {
+    "dur": 3.0
+   }
+  ],
+  [
+   "slam",
+   "hit",
+   0.65
+  ],
+  [
+   "cc0:sizzle",
+   "hit+0.5",
+   0.25,
+   {
+    "dur": 1.6
+   }
+  ],
+  [
+   "slam",
+   "mat",
+   0.45
+  ],
+  [
+   "pop",
+   "sub",
+   0.3
+  ],
+  [
+   "cc0:switch",
+   "screw",
+   0.25
+  ],
+  [
+   "cc0:whoosh",
+   "Lt01-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "alsoy-0.40",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln03-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt03-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "sothat-0.13",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln06-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "puton-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "mat-0.20",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "rod-0.10",
+   0.3
+  ]
+ ],
+ "bleep": [
+  [
+   "mat-0.03",
+   "mat+0.75"
+  ]
+ ],
+ "levels": {
+  "music": 0.175,
+  "fx": 0.38
+ }
+}

@@ -1,0 +1,388 @@
+{
+ "voice": "../episodes/ep50_pauki/out/voice.wav",
+ "key": "E",
+ "music": [
+  {
+   "type": "night",
+   "from": 0.0,
+   "to": "Lt01-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Lt01",
+   "to": "rip-0.2",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "rip-0.05"
+  },
+  {
+   "type": "groove",
+   "from": "rip+0.5",
+   "to": "curator-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "curator",
+   "to": "zero-0.1"
+  },
+  {
+   "type": "night",
+   "from": "Ln03",
+   "to": "Lt03-0.1"
+  },
+  {
+   "type": "tension",
+   "from": "Lt03",
+   "to": "quake",
+   "g": 0.06
+  },
+  {
+   "type": "groove",
+   "from": "Ln04",
+   "to": "Lt04-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt04",
+   "to": "letters-0.1"
+  },
+  {
+   "type": "tension",
+   "from": "letters",
+   "to": "bigt",
+   "g": 0.06
+  },
+  {
+   "type": "groove",
+   "from": "Ln05",
+   "to": "see-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "see",
+   "to": "Ln06-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln06",
+   "to": "aaa-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "aaa-0.1",
+   "to": "eat-0.05",
+   "g": 0.06
+  },
+  {
+   "type": "trombone",
+   "at": "itwas+0.1"
+  },
+  {
+   "type": "endsting",
+   "at": "sub-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "sub+0.4",
+   "to": "loop",
+   "g": 0.06
+  }
+ ],
+ "stings": [
+  "spider-0.15",
+  "curator-0.05",
+  "Lt03-0.05",
+  "Lt04-0.05",
+  "see-0.10"
+ ],
+ "sfx": [
+  [
+   "cc0:crickets",
+   0.0,
+   0.12,
+   {
+    "to": "loop"
+   }
+  ],
+  [
+   "cc0:whoosh",
+   1.0,
+   0.2
+  ],
+  [
+   "cc0:whoosh",
+   2.6,
+   0.2
+  ],
+  [
+   "pop",
+   "ark-0.1",
+   0.35
+  ],
+  [
+   "chirp",
+   "horror",
+   0.25
+  ],
+  [
+   "tear",
+   "rip",
+   0.6
+  ],
+  [
+   "cc0:whoosh",
+   "eightb",
+   0.2
+  ],
+  [
+   "cc0:lick",
+   "Lt02",
+   0.2,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "cc0:paper",
+   "curator",
+   0.3
+  ],
+  [
+   "pop",
+   "onecase-0.15",
+   0.35
+  ],
+  [
+   "cc0:binlid",
+   "zero-0.1",
+   0.4
+  ],
+  [
+   "cc0:steps",
+   "Ln03",
+   0.2,
+   {
+    "dur": 1.6
+   }
+  ],
+  [
+   "cc0:maskbreath",
+   "breath",
+   0.3,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "pop",
+   "snore-0.1",
+   0.35
+  ],
+  [
+   "pop",
+   "heart-0.1",
+   0.3
+  ],
+  [
+   "thud",
+   "heart",
+   0.35
+  ],
+  [
+   "thud",
+   "heart+0.3",
+   0.3
+  ],
+  [
+   "cc0:thunder",
+   "quake-0.15",
+   0.4,
+   {
+    "dur": 1.7
+   }
+  ],
+  [
+   "slam",
+   "quake-0.1",
+   0.4
+  ],
+  [
+   "pop",
+   "jour-0.15",
+   0.35
+  ],
+  [
+   "slam",
+   "notex-0.05",
+   0.4
+  ],
+  [
+   "cc0:typewriter",
+   "letters-0.2",
+   0.3,
+   {
+    "dur": 1.1
+   }
+  ],
+  [
+   "cc0:whoosh",
+   "sum",
+   0.3
+  ],
+  [
+   "slam",
+   "bigt-0.1",
+   0.45
+  ],
+  [
+   "pop",
+   "lie",
+   0.3
+  ],
+  [
+   "pop",
+   "trap",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "seek-0.2",
+   0.3
+  ],
+  [
+   "pop",
+   "seek",
+   0.35
+  ],
+  [
+   "cc0:bell",
+   "got",
+   0.2,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "cc0:yawn",
+   "aaa-0.1",
+   0.25,
+   {
+    "dur": 1.0
+   }
+  ],
+  [
+   "gulp",
+   "eat+0.02",
+   0.6
+  ],
+  [
+   "slam",
+   "eat",
+   0.4
+  ],
+  [
+   "cc0:chew",
+   "eat+0.4",
+   0.3,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "slam",
+   "mat",
+   0.45
+  ],
+  [
+   "pop",
+   "sub",
+   0.3
+  ],
+  [
+   "cc0:paper",
+   "tapeb+0.1",
+   0.4
+  ],
+  [
+   "cc0:whoosh",
+   "place+0.05",
+   0.2
+  ],
+  [
+   "cc0:whoosh",
+   "Lt01-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln02-0.17",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "eightb-0.35",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln03-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln06-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "noclose-0.25",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "mat-0.20",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "itwas-0.10",
+   0.3
+  ]
+ ],
+ "bleep": [
+  [
+   "mat-0.03",
+   "mat+0.6"
+  ]
+ ],
+ "levels": {
+  "music": 0.165,
+  "fx": 0.46
+ }
+}

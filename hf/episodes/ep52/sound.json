@@ -1,0 +1,402 @@
+{
+ "voice": "../episodes/ep52_akula/out/voice.wav",
+ "key": "G",
+ "music": [
+  {
+   "type": "tension",
+   "from": 0.0,
+   "to": "Lt01-0.4",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "Lt01-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Lt01+0.4",
+   "to": "Lt02-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt02",
+   "to": "Ln03-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln03",
+   "to": "asfish-0.6",
+   "g": 0.06
+  },
+  {
+   "type": "trombone",
+   "at": "nocin+0.05"
+  },
+  {
+   "type": "groove",
+   "from": "Ln04",
+   "to": "stereo-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "stereo",
+   "to": "Ln05-0.1"
+  },
+  {
+   "type": "tension",
+   "from": "Ln05",
+   "to": "Lt05-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "groove",
+   "from": "Lt05",
+   "to": "cut-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "cut-0.1",
+   "to": "Ln06-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln06",
+   "to": "inpool-0.3",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "inpool-0.2",
+   "to": "dive",
+   "g": 0.06
+  },
+  {
+   "type": "trombone",
+   "at": "fishy"
+  },
+  {
+   "type": "endsting",
+   "at": "sub-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "sub+0.4",
+   "to": "loop",
+   "g": 0.06
+  }
+ ],
+ "stings": [
+  "Lt02-0.05",
+  "asfish-0.60",
+  "stereo-0.05",
+  "notyou+0.72",
+  "cut-0.12"
+ ],
+ "sfx": [
+  [
+   "bubbles",
+   0.3,
+   0.25
+  ],
+  [
+   "bubbles",
+   2.4,
+   0.25
+  ],
+  [
+   "cc0:splash",
+   1.4,
+   0.14,
+   {
+    "dur": 0.9
+   }
+  ],
+  [
+   "cc0:paper",
+   "tick",
+   0.25
+  ],
+  [
+   "cc0:splash",
+   "dropn",
+   0.14,
+   {
+    "dur": 0.9
+   }
+  ],
+  [
+   "pop",
+   "five-0.2",
+   0.35
+  ],
+  [
+   "pop",
+   "five",
+   0.3
+  ],
+  [
+   "pop",
+   "five+0.15",
+   0.3
+  ],
+  [
+   "pop",
+   "dropw-0.5",
+   0.35
+  ],
+  [
+   "slam",
+   "bill-0.1",
+   0.4
+  ],
+  [
+   "cc0:splash",
+   "pool",
+   0.25,
+   {
+    "dur": 1.0
+   }
+  ],
+  [
+   "slam",
+   "poolq",
+   0.3
+  ],
+  [
+   "cc0:splash",
+   "Lt03",
+   0.2,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "chirp",
+   "sense",
+   0.15
+  ],
+  [
+   "pop",
+   "asfish-0.5",
+   0.35
+  ],
+  [
+   "pop",
+   "asfish-0.1",
+   0.35
+  ],
+  [
+   "slam",
+   "nocin-0.1",
+   0.45
+  ],
+  [
+   "cc0:steps",
+   "Ln04",
+   0.2,
+   {
+    "dur": 1.4
+   }
+  ],
+  [
+   "sniff",
+   "Lt04",
+   0.5
+  ],
+  [
+   "sniff",
+   "stereo+0.3",
+   0.35
+  ],
+  [
+   "cc0:chime",
+   "first",
+   0.25,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "cc0:whoosh",
+   "turnw-0.1",
+   0.35
+  ],
+  [
+   "pop",
+   "halfs-0.6",
+   0.35
+  ],
+  [
+   "bubbles",
+   "me",
+   0.25
+  ],
+  [
+   "cc0:whoosh",
+   "world-0.3",
+   0.2
+  ],
+  [
+   "slam",
+   "sixty-0.1",
+   0.45
+  ],
+  [
+   "pop",
+   "unprov-0.1",
+   0.3
+  ],
+  [
+   "tear",
+   "glue-0.15",
+   0.35
+  ],
+  [
+   "pop",
+   "until-0.15",
+   0.35
+  ],
+  [
+   "slam",
+   "noswim-0.1",
+   0.35
+  ],
+  [
+   "cc0:bell",
+   "got",
+   0.2,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "pop",
+   "inpool-0.2",
+   0.4
+  ],
+  [
+   "cc0:splash",
+   "dive+0.12",
+   0.6,
+   {
+    "dur": 2.4
+   }
+  ],
+  [
+   "bubbles",
+   "dive+0.4",
+   0.5
+  ],
+  [
+   "slam",
+   "dive+0.18",
+   0.4
+  ],
+  [
+   "slam",
+   "mat",
+   0.45
+  ],
+  [
+   "bubbles",
+   "fishy",
+   0.45
+  ],
+  [
+   "pop",
+   "sub",
+   0.3
+  ],
+  [
+   "cc0:lick",
+   "sub+0.3",
+   0.15,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "pop",
+   "plaster+0.1",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt01-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln03-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt03-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln06-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "inpool-0.30",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "dive-0.05",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "mat-0.55",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "fishy-0.13",
+   0.3
+  ]
+ ],
+ "bleep": [
+  [
+   "mat-0.03",
+   "mat+0.33"
+  ]
+ ],
+ "levels": {
+  "music": 0.175,
+  "fx": 0.38
+ }
+}

@@ -1004,3 +1004,117 @@
 - `payIns(t, c)` — заплатили производители бумажных полотенец
 - `cdcIns(t, c)` — годится и то и другое; мыть с мылом, вытирать насухо
 
+## hf/episodes/ep48/set.js — Эп. 48 «Зачем кот ложится на ноутбук?» — декорация: кофейня-коворкинг вечером в снегопад.
+- `lapP(x, y, s, o = {})` — ноутбук: экран к зрителю, клавиатура-основание; o.scr — рисует экран (−190..190 × −120..120), o.bust — раздавлен
+- `chatP(n, t, big = 1)`
+- `wandP(x, y, tx, ty, t)`
+- `radiatorP(x, y, t)`
+- `stoolP(x, y)`
+- `cupP(x, y, s, t)`
+- `street48(t)`
+- `wall48(t)`
+- `mid48(t)`
+- `table48(t, o = {})`
+- `fg48(t)`
+- `light48(t)`
+- `clothBg(seed, t, c1 = '#2a8a88', c2 = '#38a09c')`
+- `chatIns(t, c)` — 47 твёрдых знаков начальнику
+- `stareIns(t, c)` — три часа в экран, а не на кота
+- `catTop(x, y, s, a, t)`
+- `pickIns(t, c)` — еда, игрушка, запах или человек → половина выбрала человека
+- `pctIns(t, c)` — 65 % времени — с человеком
+- `decoyIns(t, c)` — обманка: старый ноутбук рядом
+- `bossIns(t, c)` — ответ начальника
+
+## hf/episodes/ep49/set.js — Эп. 49 «Молния: спасут ли шины?» — декорация: пшеничное поле в грозу.
+- `boltP(x0, y0, x1, y1, seed, w = 14, a = 1)`
+- `cloudP(x, y, s, col, seed)`
+- `tyreFront(y, seed, k = 1)`
+- `tyresBack(P)`
+- `tyresOn(P, t, jit = 0)`
+- `wheelP(x, y, r, seed, flat = 0)`
+- `bucketP(x, y, s, rot = 0, o = {})`
+- `teaP(x, y, t)`
+- `rainP(t, n, x0, x1, y0, y1, seed, L = 60, a = 0.45, w = 3.5)`
+- `flashK(t)`
+- `sky49(t)`
+- `field49(t)`
+- `birchP(t, b)`
+- `mid49(t, o = {})`
+- `carBack(t)`
+- `carFront(t, g = 0)`
+- `fg49(t)`
+- `light49(t)`
+- `stormBg(seed, t, c1 = '#3a3a9e', c2 = '#4646b0')`
+- `gapIns(t, c)` — километры воздуха против сантиметра резины
+- `miniCar(x, y, s, o = {})`
+- `cageIns(t, c)` — ток бежит по кузову и рвёт колёса
+- `sunIns(t, c)` — ×5 горячее поверхности Солнца
+- `ruleIns(t, c)` — железо внутри не трогать, ждать полчаса, кабриолет не считается
+
+## hf/episodes/ep50/set.js — Эп. 50 «8 пауков в год — во сне?» — декорация: чердак дачи ночью.
+- `mothP(x, y, s, t, o = {})`
+- `arkP(x, y, s, t, o = {})` — паук Аркадий: o.fear 0..1 — дрожит, o.bag — чемоданчик, o.thread — нить вверх
+- `webP(x, y, R, a0, a1, seed)`
+- `pillowP(x, y, s, rot = 0)`
+- `capP(t)`
+- `tapeP(x, y, k = 0, rot = 0)`
+- `night50(t)`
+- `attic50(t)`
+- `mid50(t)`
+- `trunk50(t, o = {})`
+- `lamp50(t)`
+- `fg50(t)`
+- `light50(t)`
+- `quilt(seed, t, C = ['#4a5ad0', '#5a6ae0', '#3a4ab8', '#6a7af0'])`
+- `zeroIns(t, c)` — куратор ждёт доказательств: ноль
+- `quakeIns(t, c)` — дыхание, храп, сердце — для паука землетрясение
+- `trollIns(t, c)` — анаграмма: буквы имени переезжают
+- `checkIns(t, c)` — красивая цифра → откуда она
+
+## hf/episodes/ep51/set.js — Эп. 51 «Язык примёрз к железу?» — декорация: зимняя детская площадка, мороз −10°, розовое утро.
+- `kettleP(x, y, s, rot = 0, t = 0, o = {})`
+- `cupT(x, y, t)`
+- `scarfP(y0, C, tail = 1, t = 0)`
+- `knitHat(t)`
+- `tongueP(ax, ay, bx, by, jit = 0)`
+- `flakeP(x, y, r, a = 1)`
+- `sky51(t)`
+- `yard51(t)`
+- `snowP(t, n, seed, r0, r1, v, a = 0.95)`
+- `mid51(t)`
+- `poleP(x, y0, y1, seed)`
+- `swing51(t, sx)`
+- `pileP()`
+- `fg51(t)`
+- `light51(t)`
+- `knit(seed, t, c1 = '#c8344a', c2 = '#d84a5e')`
+- `pigTongue(x, y, s, bite, t)`
+- `labIns(t, c)` — 84 свиных языка, больше половины опытов — кусок на железе
+- `frostIns(t, c)` — термометр: опаснее всего −5…−15
+- `heatIns(t, c)` — железо забирает тепло мгновенно, слюна замерзает
+- `helpIns(t, c)` — дыши, тёплая вода, не дёргай
+
+## hf/episodes/ep52/set.js — Эп. 52 «Акула чует кровь за километр?» — декорация: океанариум.
+- `sharkP(x, y, s, t, o = {})` — акула смотрит вправо; flip — влево; o.fear — испуг; o.bored
+- `fishP(x, y, s, col, t, seed, flip)`
+- `turtleP(x, y, s, t)`
+- `jellyP(x, y, s, col, t, i)`
+- `ticketP(x, y, rot)`
+- `dropB(x, y, s)`
+- `goldP(x, y, t)`
+- `snorkP()`
+- `ringP(P, t)`
+- `water52(t)`
+- `wall52(t)`
+- `mid52(t)`
+- `touch52(t, o = {})` — контактный бассейн с рыбками: бортик — опора Тома
+- `fg52(t)`
+- `light52(t)`
+- `seaBg(seed, t, C = ['#1a7ac0', '#2a92d8', '#1466a8', '#3aa8e8'])`
+- `limitIns(t, c)` — 5 видов → 1 капля на миллиард → бассейн во дворе
+- `movieIns(t, c)` — у обычной рыбы нет своего кино
+- `stereoIns(t, c)` — запах доходит до одной ноздри раньше → туда поворот
+- `biteIns(t, c)` — 65 неспровоцированных укусов за 2025 на весь мир
+- `plastIns(t, c)` — заклей порез, не купайся
+

@@ -1,0 +1,398 @@
+{
+ "voice": "../episodes/ep48_noutbuk/out/voice.wav",
+ "key": "D",
+ "music": [
+  {
+   "type": "groove",
+   "from": 0.0,
+   "to": "Lt01-0.4",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "Lt01-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln02",
+   "to": "lying-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "night",
+   "from": "lying-0.05",
+   "to": "Ln03-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln03",
+   "to": "food-0.8",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "food-0.75",
+   "to": "half-0.1"
+  },
+  {
+   "type": "tension",
+   "from": "half-0.1",
+   "to": "toman",
+   "g": 0.06
+  },
+  {
+   "type": "groove",
+   "from": "Ln04",
+   "to": "pct-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "pct-0.1",
+   "to": "Ln05-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln05",
+   "to": "Ln06-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Ln06-0.05",
+   "to": "now-0.1"
+  },
+  {
+   "type": "tension",
+   "from": "now-0.1",
+   "to": "crash-0.05",
+   "g": 0.06
+  },
+  {
+   "type": "trombone",
+   "at": "nb+0.1"
+  },
+  {
+   "type": "endsting",
+   "at": "sub-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "sub+0.4",
+   "to": "loop",
+   "g": 0.06
+  }
+ ],
+ "stings": [
+  "fortyi-0.12",
+  "lying-0.05",
+  "food-0.75",
+  "pct-0.12",
+  "open-0.10",
+  "Ln06-0.05"
+ ],
+ "sfx": [
+  [
+   "cc0:typewriter",
+   0.0,
+   0.3,
+   {
+    "dur": 2.4
+   }
+  ],
+  [
+   "cc0:typewriter",
+   "fortyi-0.1",
+   0.35,
+   {
+    "from": 2.0,
+    "dur": 1.1
+   }
+  ],
+  [
+   "slam",
+   "signs-0.1",
+   0.4
+  ],
+  [
+   "purr",
+   1.0,
+   0.25
+  ],
+  [
+   "cc0:bell",
+   "report",
+   0.15,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "pop",
+   "warm",
+   0.3
+  ],
+  [
+   "cc0:clock",
+   "three",
+   0.3,
+   {
+    "dur": 1.6
+   }
+  ],
+  [
+   "pop",
+   "three-0.15",
+   0.3
+  ],
+  [
+   "pop",
+   "notme-0.3",
+   0.35
+  ],
+  [
+   "pop",
+   "Ln03",
+   0.25
+  ],
+  [
+   "pop",
+   "food-0.12",
+   0.35
+  ],
+  [
+   "pop",
+   "toy-0.12",
+   0.35
+  ],
+  [
+   "pop",
+   "smell-0.12",
+   0.35
+  ],
+  [
+   "pop",
+   "man-0.12",
+   0.35
+  ],
+  [
+   "cc0:chew",
+   "food",
+   0.15,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "slam",
+   "toman-0.1",
+   0.4
+  ],
+  [
+   "cc0:steps",
+   "Ln04",
+   0.2,
+   {
+    "dur": 1.6
+   }
+  ],
+  [
+   "slam",
+   "past",
+   0.3
+  ],
+  [
+   "cc0:lick",
+   "Lt04",
+   0.2,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "slam",
+   "pct",
+   0.35
+  ],
+  [
+   "pop",
+   "work",
+   0.25
+  ],
+  [
+   "cc0:whoosh",
+   "play+0.1",
+   0.25
+  ],
+  [
+   "meow",
+   "play+0.5",
+   0.25
+  ],
+  [
+   "pop",
+   "oldl-0.15",
+   0.35
+  ],
+  [
+   "thud",
+   "zoo+0.2",
+   0.3
+  ],
+  [
+   "purr",
+   "zoo+0.3",
+   0.3
+  ],
+  [
+   "slam",
+   "zoo+0.1",
+   0.25
+  ],
+  [
+   "cc0:chime",
+   "boss-0.1",
+   0.3,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "cc0:register",
+   "prem-0.1",
+   0.4,
+   {
+    "dur": 1.2
+   }
+  ],
+  [
+   "cc0:bell",
+   "got",
+   0.2,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "cc0:steps",
+   "now-0.1",
+   0.3,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "cc0:jump",
+   "now+0.5",
+   0.35
+  ],
+  [
+   "cc0:smash",
+   "crash",
+   0.6
+  ],
+  [
+   "slam",
+   "crash",
+   0.55
+  ],
+  [
+   "cc0:hiss",
+   "crash+0.4",
+   0.2
+  ],
+  [
+   "slam",
+   "mat",
+   0.45
+  ],
+  [
+   "pop",
+   "sub",
+   0.3
+  ],
+  [
+   "purr",
+   "bonus",
+   0.3
+  ],
+  [
+   "cc0:typewriter",
+   "fish",
+   0.3,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "cc0:whoosh",
+   "Lt01-0.08",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt02-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln03-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "got-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "now-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "mat-0.20",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "nb-0.07",
+   0.3
+  ]
+ ],
+ "bleep": [
+  [
+   "mat-0.03",
+   "mat+0.55"
+  ]
+ ],
+ "levels": {
+  "music": 0.175,
+  "fx": 0.38
+ }
+}
