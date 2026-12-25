@@ -1,0 +1,1571 @@
+{
+ "voice": "../episodes/long02_bankomat/out/voice.wav",
+ "key": "A",
+ "music": [
+  {
+   "type": "tension",
+   "from": 0.3,
+   "to": "prn-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "night",
+   "from": "prn",
+   "to": "Lt01-0.25"
+  },
+  {
+   "type": "stop",
+   "at": "Lt01-0.15"
+  },
+  {
+   "type": "groove",
+   "from": "Ln04",
+   "to": "Lt03-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "night",
+   "from": "Lt03",
+   "to": "intro-0.05"
+  },
+  {
+   "type": "groove",
+   "from": "intro+0.1",
+   "to": "Lt04-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt04",
+   "to": "Ln07-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln07",
+   "to": "Lt06-0.15",
+   "g": 0.06
+  },
+  {
+   "type": "night",
+   "from": "Lt06",
+   "to": "Ln08-0.1"
+  },
+  {
+   "type": "tension",
+   "from": "Ln08",
+   "to": "Lt07-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "Lt07"
+  },
+  {
+   "type": "pluck",
+   "from": "Lt08+0.7",
+   "to": "Ln11-0.1"
+  },
+  {
+   "type": "tension",
+   "from": "Ln11",
+   "to": "Lt11-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "Lt11"
+  },
+  {
+   "type": "groove",
+   "from": "Ln12",
+   "to": "radio-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "radio"
+  },
+  {
+   "type": "pluck",
+   "from": "Lt13",
+   "to": "Ln14-0.1"
+  },
+  {
+   "type": "night",
+   "from": "Ln14",
+   "to": "Lt14-0.1"
+  },
+  {
+   "type": "trombone",
+   "at": "Lt14+1.5"
+  },
+  {
+   "type": "groove",
+   "from": "Ln15",
+   "to": "Lt17-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt17",
+   "to": "Ln17-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln17",
+   "to": "Lt18-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "Lt18"
+  },
+  {
+   "type": "groove",
+   "from": "Ln18-0.4",
+   "to": "Lt19-0.15",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "Lt19",
+   "to": "Ln19-0.25",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "Ln19-0.2"
+  },
+  {
+   "type": "pluck",
+   "from": "Lt20",
+   "to": "Ln20-0.1"
+  },
+  {
+   "type": "night",
+   "from": "Lt21",
+   "to": "salat-0.1"
+  },
+  {
+   "type": "stop",
+   "at": "salat"
+  },
+  {
+   "type": "groove",
+   "from": "Lt23",
+   "to": "Ln22-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "pluck",
+   "from": "Lt24",
+   "to": "Ln23-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln23",
+   "to": "Ln24-0.2",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "Ln24",
+   "to": "boom-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "boom"
+  },
+  {
+   "type": "trombone",
+   "at": "Lt27+0.2"
+  },
+  {
+   "type": "pluck",
+   "from": "Lt27+1.1",
+   "to": "Ln26-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln26",
+   "to": "Ln27-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "night",
+   "from": "Ln27",
+   "to": "Lt30-0.1"
+  },
+  {
+   "type": "pluck",
+   "from": "Lt30",
+   "to": "Ln29-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln29",
+   "to": "Lt31-0.2",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "Lt31-0.1"
+  },
+  {
+   "type": "night",
+   "from": "Ln30",
+   "to": "Lt32+1.2"
+  },
+  {
+   "type": "groove",
+   "from": "Lt32+1.3",
+   "to": "zahl-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "zahl"
+  },
+  {
+   "type": "tension",
+   "from": "Lt33",
+   "to": "Lt34-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "groove",
+   "from": "Lt34",
+   "to": "vybil-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "vybil"
+  },
+  {
+   "type": "pluck",
+   "from": "Ln32",
+   "to": "Ln33-0.7"
+  },
+  {
+   "type": "groove",
+   "from": "Ln33-0.2",
+   "to": "Lt36-0.2",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "Lt36-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln34+0.2",
+   "to": "ukrast-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "ukrast",
+   "to": "Lt37-0.6",
+   "g": 0.06
+  },
+  {
+   "type": "night",
+   "from": "Lt37-0.5",
+   "to": "suka-0.1"
+  },
+  {
+   "type": "stop",
+   "at": "suka"
+  },
+  {
+   "type": "groove",
+   "from": "Ln35",
+   "to": "Lt38-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "Lt38",
+   "to": "eat-0.4",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "eat-0.35"
+  },
+  {
+   "type": "night",
+   "from": "Ln37",
+   "to": "Lt41-0.1"
+  },
+  {
+   "type": "pluck",
+   "from": "Lt41",
+   "to": "Ln38-0.1"
+  },
+  {
+   "type": "groove",
+   "from": "Ln38",
+   "to": "out-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "tension",
+   "from": "out",
+   "to": "suck-0.1",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "suck"
+  },
+  {
+   "type": "tension",
+   "from": "Ln40",
+   "to": "ring-0.05",
+   "g": 0.06
+  },
+  {
+   "type": "night",
+   "from": "ring",
+   "to": "Ln41-0.1"
+  },
+  {
+   "type": "trombone",
+   "at": "Ln41+2.4"
+  },
+  {
+   "type": "groove",
+   "from": "Lt45-0.2",
+   "to": "Ld03-0.4",
+   "g": 0.06
+  },
+  {
+   "type": "stop",
+   "at": "Ld03-0.35"
+  },
+  {
+   "type": "endsting",
+   "at": "Ld03+1.5"
+  }
+ ],
+ "stings": [
+  "Ln04-0.10",
+  "intro",
+  "Ln06-0.10",
+  55.07,
+  65.76,
+  70.82,
+  75.53,
+  "Lt12-0.05",
+  "suesh-0.05",
+  "Ln13-0.05",
+  "rol-0.05",
+  "Lt22-0.10",
+  164.03,
+  "Lt25-0.05",
+  215.74,
+  232.47,
+  263.25
+ ],
+ "sfx": [
+  [
+   "cc0:neon",
+   0,
+   0.3,
+   {
+    "dur": 1.2
+   }
+  ],
+  [
+   "buzzer",
+   0.3,
+   0.35
+  ],
+  [
+   "thud",
+   "Ln01-0.05",
+   0.5
+  ],
+  [
+   "thud",
+   "Ln01+0.3",
+   0.5
+  ],
+  [
+   "thud",
+   "Ln01+0.75",
+   0.5
+  ],
+  [
+   "thud",
+   "Ln01+1.5",
+   0.45
+  ],
+  [
+   "cc0:typewriter",
+   "prn",
+   0.45,
+   {
+    "dur": 1.3
+   }
+  ],
+  [
+   "tear",
+   "Ln02-0.1",
+   0.5
+  ],
+  [
+   "paper",
+   "Ln02+0.3",
+   0.3
+  ],
+  [
+   "blip",
+   "Lt01-0.1",
+   0.3
+  ],
+  [
+   "paper",
+   "Lt02+0.1",
+   0.35
+  ],
+  [
+   "paper",
+   "Lt02+1.2",
+   0.3
+  ],
+  [
+   "paper",
+   "Lt02+2.4",
+   0.3
+  ],
+  [
+   "clink",
+   "Lt03+5.3",
+   0.35
+  ],
+  [
+   "cc0:typewriter",
+   "intro+0.05",
+   0.5,
+   {
+    "dur": 1.1
+   }
+  ],
+  [
+   "tear",
+   "intro+1.15",
+   0.45
+  ],
+  [
+   "slam",
+   "intro+1.45",
+   0.7
+  ],
+  [
+   "meow",
+   "intro+1.6",
+   0.35
+  ],
+  [
+   "blip",
+   "tri",
+   0.35
+  ],
+  [
+   "buzzer",
+   "tri+0.35",
+   0.25
+  ],
+  [
+   "buzzer",
+   "tri+0.7",
+   0.25
+  ],
+  [
+   "pop",
+   "tri-0.1",
+   0.35
+  ],
+  [
+   "pop",
+   "zabyl-0.1",
+   0.35
+  ],
+  [
+   "cc0:hiss",
+   "shch",
+   0.2,
+   {
+    "dur": 0.5
+   }
+  ],
+  [
+   "pop",
+   "velel-0.1",
+   0.35
+  ],
+  [
+   "slam",
+   "velel+0.3",
+   0.4
+  ],
+  [
+   "blip",
+   "Ln08+1.05",
+   0.35
+  ],
+  [
+   "blip",
+   "Ln08+1.25",
+   0.35
+  ],
+  [
+   "blip",
+   "Ln08+1.45",
+   0.35
+  ],
+  [
+   "blip",
+   "Ln08+1.65",
+   0.35
+  ],
+  [
+   "cc0:crickets",
+   "Lt07+1.0",
+   0.5,
+   {
+    "dur": 2.4
+   }
+  ],
+  [
+   "buzzer",
+   "Ln09-0.4",
+   0.35
+  ],
+  [
+   "pop",
+   "nepost",
+   0.35
+  ],
+  [
+   "slam",
+   "nepost+0.25",
+   0.6
+  ],
+  [
+   "pop",
+   "shest",
+   0.35
+  ],
+  [
+   "pop",
+   "dzhon",
+   0.3
+  ],
+  [
+   "cc0:fall",
+   "zapom",
+   0.3,
+   {
+    "dur": 0.5
+   }
+  ],
+  [
+   "slam",
+   "zapom+0.2",
+   0.55
+  ],
+  [
+   "pop",
+   "Lt10+1.4",
+   0.3
+  ],
+  [
+   "pop",
+   "Lt10+1.65",
+   0.3
+  ],
+  [
+   "pop",
+   "Lt10+1.9",
+   0.3
+  ],
+  [
+   "pop",
+   "Lt10+2.1",
+   0.3
+  ],
+  [
+   "pop",
+   "Lt10+2.35",
+   0.3
+  ],
+  [
+   "blip",
+   "Ln11+0.95",
+   0.4
+  ],
+  [
+   "blip",
+   "Ln11+1.85",
+   0.4
+  ],
+  [
+   "blip",
+   "Ln11+2.25",
+   0.4
+  ],
+  [
+   "blip",
+   "Ln11+2.65",
+   0.4
+  ],
+  [
+   "scratch",
+   "Lt11+0.5",
+   0.35
+  ],
+  [
+   "cc0:bus",
+   "london-0.6",
+   0.35,
+   {
+    "dur": 2.4
+   }
+  ],
+  [
+   "cc0:chime",
+   "london",
+   0.3,
+   {
+    "dur": 1.4
+   }
+  ],
+  [
+   "paper",
+   "suesh",
+   0.35
+  ],
+  [
+   "slam",
+   "radio",
+   0.7
+  ],
+  [
+   "hum",
+   "radio",
+   "Lt13"
+  ],
+  [
+   "ticks",
+   "metke",
+   "uznav"
+  ],
+  [
+   "bell",
+   "uznav",
+   0.35
+  ],
+  [
+   "cc0:paper",
+   "podsch",
+   0.3
+  ],
+  [
+   "ticks",
+   "podsch",
+   "sto36"
+  ],
+  [
+   "slam",
+   "sto36",
+   0.4
+  ],
+  [
+   "thud",
+   "Ln15+0.05",
+   0.45
+  ],
+  [
+   "thud",
+   "Ln15+0.3",
+   0.45
+  ],
+  [
+   "cc0:coins",
+   "Lt15+2.2",
+   0.3,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "cc0:chew",
+   "Lt16+0.4",
+   0.3,
+   {
+    "dur": 1.8
+   }
+  ],
+  [
+   "click",
+   "Lt17+0.75",
+   0.8
+  ],
+  [
+   "hum",
+   "Lt17+0.9",
+   "Ln17"
+  ],
+  [
+   "pop",
+   "pris",
+   0.35
+  ],
+  [
+   "whoosh",
+   "odnu-0.3",
+   0.35
+  ],
+  [
+   "blip",
+   "datch+0.7",
+   0.4
+  ],
+  [
+   "buzzer",
+   "sliplis",
+   0.3
+  ],
+  [
+   "whoosh",
+   "letyat",
+   0.4
+  ],
+  [
+   "thud",
+   "letyat+0.7",
+   0.5
+  ],
+  [
+   "cc0:fridge",
+   "Ln18-0.5",
+   0.3,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "cc0:coins",
+   "Ln18-0.3",
+   0.35,
+   {
+    "dur": 0.7
+   }
+  ],
+  [
+   "cc0:flash",
+   "Ln18+2.0",
+   0.45,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "cc0:flash",
+   "Lt19+0.6",
+   0.4,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "cc0:flash",
+   "Lt19+1.9",
+   0.4,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "blip",
+   "Lt19",
+   0.4
+  ],
+  [
+   "blip",
+   "Lt19+1.14",
+   0.4
+  ],
+  [
+   "blip",
+   "Lt19+2.27",
+   0.4
+  ],
+  [
+   "whoosh",
+   "Lt19+3.35",
+   0.6
+  ],
+  [
+   "slam",
+   "Lt19+3.6",
+   0.5
+  ],
+  [
+   "thud",
+   "Ln19+0.1",
+   0.5
+  ],
+  [
+   "thud",
+   "Ln19+0.5",
+   0.5
+  ],
+  [
+   "whoosh",
+   "vtyan",
+   0.35
+  ],
+  [
+   "thud",
+   "otdel+0.2",
+   0.4
+  ],
+  [
+   "scratch",
+   "otdel+0.6",
+   0.25
+  ],
+  [
+   "pop",
+   "vernut",
+   0.4
+  ],
+  [
+   "purr",
+   "Lt21",
+   0.35
+  ],
+  [
+   "cc0:drawer",
+   "otkr-0.1",
+   0.45,
+   {
+    "dur": 0.8
+   }
+  ],
+  [
+   "paper",
+   "otkr+0.2",
+   0.4
+  ],
+  [
+   "slam",
+   "salat",
+   0.4
+  ],
+  [
+   "slam",
+   "Lt23",
+   0.5
+  ],
+  [
+   "scratch",
+   "dyrku",
+   0.35
+  ],
+  [
+   "cc0:chew",
+   "gryz",
+   0.35,
+   {
+    "dur": 2.2
+   }
+  ],
+  [
+   "tear",
+   "porval",
+   0.4
+  ],
+  [
+   "tear",
+   "porval+0.4",
+   0.4
+  ],
+  [
+   "slam",
+   "porval+0.95",
+   0.45
+  ],
+  [
+   "blip",
+   "dolshe-1.2",
+   0.3
+  ],
+  [
+   "slam",
+   "dolshe",
+   0.5
+  ],
+  [
+   "bubbles",
+   "Lt25",
+   0.35
+  ],
+  [
+   "gulp",
+   "zhid",
+   0.5
+  ],
+  [
+   "slam",
+   "zhid+0.05",
+   0.4
+  ],
+  [
+   "clink",
+   "Ln24+0.1",
+   0.5
+  ],
+  [
+   "slam",
+   "Ln24+1.4",
+   0.4
+  ],
+  [
+   "whoosh",
+   "Lt26+2.0",
+   0.4
+  ],
+  [
+   "pop",
+   "Lt26+2.3",
+   0.4
+  ],
+  [
+   "scratch",
+   "Ln25",
+   0.35
+  ],
+  [
+   "clink",
+   "Ln25+1.0",
+   0.45
+  ],
+  [
+   "slam",
+   "boom",
+   0.9
+  ],
+  [
+   "cc0:splash",
+   "boom+0.02",
+   0.6,
+   {
+    "dur": 1.4
+   }
+  ],
+  [
+   "cc0:smash",
+   "boom",
+   0.3,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "slam",
+   "navs",
+   0.5
+  ],
+  [
+   "drips",
+   "Lt27",
+   [
+    "Lt27+1",
+    0.4
+   ]
+  ],
+  [
+   "slam",
+   "lepyat+0.4",
+   0.5
+  ],
+  [
+   "pop",
+   "nakl",
+   0.3
+  ],
+  [
+   "scratch",
+   "kopir",
+   0.3
+  ],
+  [
+   "pop",
+   "kameru",
+   0.4
+  ],
+  [
+   "blip",
+   "snim",
+   0.3
+  ],
+  [
+   "blip",
+   "snim+0.17",
+   0.3
+  ],
+  [
+   "blip",
+   "snim+0.34",
+   0.3
+  ],
+  [
+   "clink",
+   "podergay+0.2",
+   0.4
+  ],
+  [
+   "clink",
+   "podergay+0.5",
+   0.4
+  ],
+  [
+   "thud",
+   "otval+0.6",
+   0.6
+  ],
+  [
+   "pop",
+   "prikroy",
+   0.35
+  ],
+  [
+   "ticks",
+   "uchen",
+   "sorok5"
+  ],
+  [
+   "bell",
+   "sorok5+0.6",
+   0.35
+  ],
+  [
+   "cc0:lick",
+   "Ln29",
+   0.5,
+   {
+    "dur": 2.6
+   }
+  ],
+  [
+   "cc0:steps",
+   "Lt31+0.7",
+   0.35,
+   {
+    "dur": 1.4
+   }
+  ],
+  [
+   "tear",
+   "Ln30+0.2",
+   0.25
+  ],
+  [
+   "clink",
+   "Lt32+3.4",
+   0.3
+  ],
+  [
+   "door",
+   "zahl-0.1",
+   0.6
+  ],
+  [
+   "slam",
+   "zahl",
+   0.8
+  ],
+  [
+   "pop",
+   "telef",
+   0.35
+  ],
+  [
+   "paper",
+   "pomog",
+   0.4
+  ],
+  [
+   "paper",
+   "zastr",
+   0.4
+  ],
+  [
+   "paper",
+   "pozv",
+   0.4
+  ],
+  [
+   "pop",
+   "prikol",
+   0.4
+  ],
+  [
+   "slam",
+   "vybil",
+   0.9
+  ],
+  [
+   "cc0:smash",
+   "vybil+0.05",
+   0.5,
+   {
+    "dur": 0.9
+   }
+  ],
+  [
+   "thud",
+   "vybil+0.8",
+   0.6
+  ],
+  [
+   "bell",
+   "Ln33-0.65",
+   0.4
+  ],
+  [
+   "bell",
+   "Ln33-0.45",
+   0.4
+  ],
+  [
+   "click",
+   "Ln33-0.1",
+   0.5
+  ],
+  [
+   "cc0:chime",
+   "Ln34+0.2",
+   0.25,
+   {
+    "dur": 1.6
+   }
+  ],
+  [
+   "slam",
+   "suka",
+   0.35
+  ],
+  [
+   "pop",
+   "eat-0.35",
+   0.5
+  ],
+  [
+   "clink",
+   "eat-0.2",
+   0.4
+  ],
+  [
+   "chomp",
+   "eat+0.7",
+   0.6
+  ],
+  [
+   "chomp",
+   "eat+0.95",
+   0.5
+  ],
+  [
+   "pop",
+   "nikogda-0.05",
+   0.35
+  ],
+  [
+   "slam",
+   "nikogda+0.5",
+   0.4
+  ],
+  [
+   "click",
+   "trubku",
+   0.6
+  ],
+  [
+   "pop",
+   "sam-0.3",
+   0.35
+  ],
+  [
+   "tear",
+   "out",
+   0.4
+  ],
+  [
+   "bubbles",
+   "out+0.1",
+   0.35
+  ],
+  [
+   "pop",
+   "out+0.9",
+   0.5
+  ],
+  [
+   "cc0:flash",
+   "Ln39+2.2",
+   0.45,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "cc0:flash",
+   "Lt43+0.9",
+   0.45,
+   {
+    "dur": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   "suck",
+   0.7
+  ],
+  [
+   "gulp",
+   "suck+0.3",
+   0.6
+  ],
+  [
+   "slam",
+   "suck+0.36",
+   0.6
+  ],
+  [
+   "blip",
+   "Ln40-0.1",
+   0.4
+  ],
+  [
+   "bell",
+   "ring+0.1",
+   0.55
+  ],
+  [
+   "bell",
+   "ring+0.25",
+   0.55
+  ],
+  [
+   "bell",
+   "ring+0.4",
+   0.55
+  ],
+  [
+   "bell",
+   "ring+1.5",
+   0.55
+  ],
+  [
+   "bell",
+   "ring+1.65",
+   0.55
+  ],
+  [
+   "bell",
+   "ring+1.8",
+   0.55
+  ],
+  [
+   "bell",
+   "Ln41+1.6",
+   0.4
+  ],
+  [
+   "bell",
+   "Ln41+1.75",
+   0.4
+  ],
+  [
+   "thud",
+   "Lt44+0.1",
+   0.5
+  ],
+  [
+   "pop",
+   "Lt45+0.95",
+   0.35
+  ],
+  [
+   "pop",
+   "Lt45+3.4",
+   0.4
+  ],
+  [
+   "click",
+   "Lt45+4.0",
+   0.5
+  ],
+  [
+   "buzzer",
+   "Ld03-0.35",
+   0.35
+  ],
+  [
+   "cc0:typewriter",
+   "Ld03-0.3",
+   0.4,
+   {
+    "dur": 1.3
+   }
+  ],
+  [
+   "tear",
+   "Ld03+1.2",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "prn-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt01-0.25",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt04-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt05-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt06-0.15",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln08-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   58.55,
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln10-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln11-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   81.94,
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt13-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   96.7,
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln14-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   123.42,
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "sliplis-0.15",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln17-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln18-0.50",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt20-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   146.34,
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln20-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln21-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt23-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln22-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt24-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln23-0.15",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln24-0.20",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   190.57,
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln26-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   204.06,
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln28-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt30-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln29-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt31-0.30",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln31-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt34-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln32-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln33-0.75",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   266.03,
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   291.19,
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln38-0.10",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "out-0.15",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ln40-0.20",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "ring-0.05",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Lt44-0.25",
+   0.3
+  ],
+  [
+   "cc0:whoosh",
+   "Ld03-0.40",
+   0.3
+  ]
+ ],
+ "bleep": [
+  [
+   "suka-0.03",
+   "suka+0.5"
+  ]
+ ],
+ "levels": {
+  "music": 0.142,
+  "fx": 0.32
+ }
+}

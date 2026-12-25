@@ -240,7 +240,10 @@ function nikArms(o) {
       } else gl = [hx + sd * 6, hy - 46, 0];
     }
     const bend = 205 - Math.hypot(hx - sh[0], hy - sh[1]); const el = [lerp(sh[0], hx, 0.5) + sd * (14 + bend * 0.45), lerp(sh[1], hy, 0.5) + 10 + bend * 0.2];
-    const tb = tube([sh, el, [hx, hy]], 50, 42); piece(tb.pts, NC.hood, { raw: true, seed: 80 + sd, lw: 2.6 });
+    const dH = Math.hypot(hx - sh[0], hy - sh[1]), near = !gl && dH < 150 && typeof ik2 === 'function'; let tb;   // кисть близко к плечу: сгиб двумя «костями» постоянной длины, локоть вниз-наружу (12.2026: раньше выходил острый треугольник-«крыло»)
+    if (near) { const C = [1, -1].map(q => ik2(sh, [hx, hy], 104, 102, q).j).sort((p, q) => (q[1] + q[0] * sd * 0.7) - (p[1] + p[0] * sd * 0.7))[0], w = sm((dH - 60) / 80), E = [lerp(sh[0] + sd * 46, C[0], w), lerp(sh[1] + 92, C[1], w)];
+      limb2(sh, E, [hx, hy], 50, 48, 42, NC.hood, 80 + sd); tb = { axis: [E, E, [hx, hy], [hx, hy]] }; tb.axis[tb.axis.length - 3] = E;
+    } else { tb = tube([sh, el, [hx, hy]], 50, 42); piece(tb.pts, NC.hood, { raw: true, seed: 80 + sd, lw: 2.6 }); }
     ellP(sh[0] - sd * 4, sh[1] + 4, 30, 30, NC.hood, { seed: 88 + sd, line: false });                       // плечо: рукав врастает в худи без шва
     if (gl) glassAt(gl[0], gl[1], gl[2], o.glass ?? 0.7, { licked: o.licked });
     const c0 = tb.axis[tb.axis.length - 3], ang = Math.atan2(hy - c0[1], hx - c0[0]);
