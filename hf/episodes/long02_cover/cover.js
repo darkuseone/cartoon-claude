@@ -1,10 +1,9 @@
-/* Обложка длинного ролика №2 (1280×720 из кадра 1920×1080): Том лезет из щели для денег, Никита в ужасе. */
-frame = frame25; const CUE = {}, SHAKES = [], EP = { noSub: () => true }, GRADE = { sat: 1.3, con: 1.08, bri: 1.04 };
-Object.assign(ST, { NIKX: 640, NIKS: 1, NY: 400, TOMP: { x: 0, y: 0, s: 1 }, TOP: 0 });
-const SHOTS = [[0, 'cover']];
-SCR = t => ['ПОМОГИТЕ', 'Я ВНУТРИ']; FLATO = t => ({ ...ET.stare, lk: [-0.7, -0.1] });
-const SH = { cover(t) { cam25(CX, CY, 1, { hand: 0, dof: 0 });
-  plane(1, 1.0, () => { rectP(-100, -100, 2120, 1280, '#5a2aa0', { seed: 8100, line: false }); for (let i = 0; i < 18; i++) { const a = i * 0.349; piece([[1290, 560], [1290 + 1900 * Math.cos(a), 560 + 1900 * Math.sin(a)], [1290 + 1900 * Math.cos(a + 0.17), 560 + 1900 * Math.sin(a + 0.17)]], '#7a3ac8', { raw: true, line: false, tex: false }); } glowAdd(1290, 560, 900, 'rgba(255,210,120,0.6)', 0.8);
-    push(1290 - 960 * 1.36, 560 - 560 * 1.36, 1.36); atmFront(t); flatTom(t, 1); [[575, 800, -0.5], [1320, 470, 0.5], [1310, 850, 0.8]].forEach(([x, y, r]) => bill(x, y, 1.1, r)); pop();
-    layer(() => nikita({ x: 400, y: 560, s: 1.5, t, legs: 'none', ...EN.horror, lk: [0.8, 0.2], arms: { l: [-150, 30, 'open'], r: [170, 40, 'open'] }, m: { open: 1, round: 0.4 } }), STSH); });
-  push(405, 142, 1, -0.045); rectP(-385, -112, 770, 224, '#ffe21a', { seed: 8201, lw: 9 }); TX('ОН ЖИВОЙ!', 0, 8, 176, '#d8141c', 710); pop(); } };
+/* Обложка №2 «Банкомат»: Том лезет из щели для денег, Никита орёт. */
+SCR = t => ['SOS']; FLATO = t => ({ ...ET.stare, lk: [-0.7, -0.1] });
+const SH = { cover(t) { cam25(CX, CY, 1, { hand: 0, dof: 0 }); plane(1, 1.0, () => {
+  hot(1380, 620, '#e0141c', '#ff4a1a'); glowAdd(1380, 620, 900, 'rgba(255,220,80,0.7)', 0.9);
+  push(1392 - 960 * 1.5, 600 - 560 * 1.5, 1.5); atmFront(t); flatTom(t, 1); pop();
+  rectP(1070, 52, 452, 326, '#1a0a10', { seed: 8210, lw: 10 }); TX('SOS', 1320, 226, 200, '#ff3a2a', 400);
+  bill(860, 980, 1.7, -0.4); bill(1790, 420, 1.6, 0.5);
+  layer(() => nikita({ x: 430, y: 640, s: 1.72, t, legs: 'none', ...EN.horror, lk: [0.8, 0.1], arms: { l: [-158, -40, 'open'], r: [158, -30, 'open'] }, m: { open: 1, round: 0.35 } }), STSH); });
+  BIG('ОН ЖИВОЙ!', 560, 160, 260, '#ffffff', 1040, -0.05, 54); } };

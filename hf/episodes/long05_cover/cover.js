@@ -1,12 +1,9 @@
-/* Обложка длинного ролика №5: Никита торчит из унитаза в маске, рыбка в миске у Тома. */
-frame = frame25; const CUE = {}, SHAKES = [], EP = { noSub: () => true }, GRADE = { sat: 1.3, con: 1.08, bri: 1.04 };
-Object.assign(ST, { NIKX: 640, NIKS: 1, NY: 400, TOMP: { x: 0, y: 0, s: 1 }, TOP: 0 });
-const SHOTS = [[0, 'cover']];
-const SH = { cover(t) { cam25(CX, CY, 1, { hand: 0, dof: 0 });
-  plane(1, 1.0, () => { rectP(-100, -100, 2120, 1280, '#12a8b8', { seed: 8500, line: false }); for (let i = 0; i < 18; i++) { const a = i * 0.349; piece([[1230, 560], [1230 + 1900 * Math.cos(a), 560 + 1900 * Math.sin(a)], [1230 + 1900 * Math.cos(a + 0.17), 560 + 1900 * Math.sin(a + 0.17)]], '#2cc0ce', { raw: true, line: false, tex: false }); } glowAdd(1230, 480, 900, 'rgba(230,255,255,0.6)', 0.8);
-    layer(() => { rectP(1010, 250, 480, 420, '#f4f8ff', { seed: 8502, lw: 9 }); rectP(980, 220, 540, 60, '#d8e2f0', { seed: 8503, lw: 8 }); ellP(1250, 690, 400, 96, '#dce8f4', { seed: 8504, lw: 9 }); ellP(1250, 690, 330, 70, '#38aef0', { lw: 7 }); }, STSH);
-    layer(() => { ctx.save(); ctx.beginPath(); ctx.rect(0, -100, 1920, 800); ctx.clip(); nikita({ x: 1250, y: 520, s: 1.42, t, legs: 'none', ...EN.panic, lk: [-0.6, 0.3], arms: { l: [-190, 70, 'open'], r: [190, 60, 'open'] }, m: { open: 1, round: 0.4 }, hat: mask }); ctx.restore(); }, STSH);
-    layer(() => { piece(spline([[850, 690], [920, 740], [1100, 772], [1250, 780], [1400, 772], [1580, 740], [1650, 690], [1610, 850], [1500, 980], [1470, 1140], [1030, 1140], [1000, 980], [890, 850]], true, 6), '#ffffff', { raw: true, lw: 9, seed: 8505 }); for (let i = 0; i < 9; i++) ellP(900 + i * 88, 700 + 60 * Math.sin(i * 0.4) - (i % 3) * 40, 15, 20, '#8ae0ff', { lw: 4 }); }, STSH);
-    layer(() => tom({ x: 350, y: 790, s: 1.12, t, ...ET.smug, lk: [0.9, -0.1] }), STSH); layer(() => bowlT(640, 1040, 1.7, 0.6, 1), STSH); });
-  push(1700, 300, 1, 0.07); card(0, 0, 330, 340, 0, 8510, '#fffdf4'); fishP(12, -40, 1.7, 0.4); TX('ГЕННАДИЙ', 0, 116, 56, '#d8141c', 300); pop();
-  push(560, 150, 1, -0.04); rectP(-520, -112, 1040, 224, '#ffe21a', { seed: 8501, lw: 9 }); TX('КУДА СМЫЛО?', 0, 8, 158, '#d8141c', 960); pop(); } };
+/* Обложка №5 «Унитаз»: Никиту крутит в воронке унитаза, у Тома в миске рыбка. */
+const SH = { cover(t) { cam25(CX, CY, 1, { hand: 0, dof: 0 }); plane(1, 1.0, () => {
+  hot(1220, 560, '#ffb400', '#ffd42a');
+  layer(() => { rectP(880, 260, 700, 460, '#ffffff', { seed: 8502, lw: 12 }); rectP(840, 226, 780, 84, '#d8e2f0', { seed: 8503, lw: 11 }); ellP(1230, 780, 690, 210, '#ffffff', { seed: 8504, lw: 13 }); ellP(1230, 780, 590, 160, '#0a8af0', { lw: 11 }); }, STSH);
+  for (let k = 0; k < 4; k++) { const P = []; for (let i = 0; i <= 40; i++) { const u = i / 40, a = k * 1.571 + u * 3.6, r = 1 - 0.75 * u; P.push([1230 + 560 * r * Math.cos(a), 780 + 146 * r * Math.sin(a)]); } stroke(P, '#bff0ff', 15); }
+  layer(() => { ctx.save(); ctx.beginPath(); ctx.rect(0, -100, 1920, 890); ctx.clip(); nikita({ x: 1230, y: 560, s: 1.62, t, legs: 'none', ...EN.panic, lk: [-0.6, 0.3], arms: { l: [-190, 20, 'open'], r: [190, 10, 'open'] }, m: { open: 1, round: 0.35 }, hat: mask }); ctx.restore(); }, STSH); piece(spline([[850, 792], [1040, 756], [1230, 772], [1420, 756], [1610, 792], [1380, 836], [1230, 846], [1080, 836]], true, 6), '#bff0ff', { raw: true, lw: 7 }); piece(spline([[890, 806], [1080, 790], [1230, 798], [1380, 790], [1570, 806], [1350, 850], [1230, 860], [1110, 850]], true, 6), '#0a8af0', { raw: true, line: false });
+  layer(() => { const P = []; for (let i = 0; i <= 24; i++) { const a = Math.PI - Math.PI * i / 24; P.push([1230 + 590 * Math.cos(a), 780 + 160 * Math.sin(a)]); } piece([[540, 780], ...P, [1920, 780], [1880, 940], [1720, 1160], [740, 1160], [580, 940]], '#ffffff', { raw: true, lw: 13, seed: 8505 }); stroke([[1840, 780], [1906, 780]], '#ffffff', 26); stroke([[554, 780], [620, 780]], '#ffffff', 26); [[960, 850], [1110, 885], [1360, 880], [1530, 840]].forEach(([x, y], i) => ellP(x, y - 30 - 26 * (i % 2), 24, 30, '#6ad4ff', { lw: 6 })); }, STSH);
+  layer(() => tom({ x: 370, y: 740, s: 1.34, t, ...ET.smug, lk: [0.9, 0] }), STSH); });
+  BIG('СМЫЛО!', 480, 165, 300, '#ffffff', 880, -0.05, 54); } };

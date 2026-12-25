@@ -1,1 +1,1 @@
-{"engine":"engine2","size":[1920,1080],"duration":2,"scripts":["../long02/set.js","cover.js"]}
+{"engine":"engine2","size":[1920,1080],"duration":2,"scripts":["../long02/set.js","../long01_cover/base.js","cover.js"]}
