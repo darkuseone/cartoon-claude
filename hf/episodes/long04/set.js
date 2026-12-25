@@ -1,7 +1,7 @@
 /* «Автомат с игрушками»: зал торгового центра, стеклянный автомат «ХВАТАЙКА» с Никитой внутри, слева очередь (мальчик, бабка), справа Том на разменном аппарате.
    Стёкла и рамы автомата видны в каждом кадре: границы места читаются сразу. Клешня живёт по списку GAMES (сцены задают время каждой игры). */
 const X0 = 560, X1 = 1360, GY = 600, FLR = 935, TOPR = 560;
-let GAMES = [], CNT = t => 10, KIDX = t => 0, INSIDE = t => true, BABS = t => ({ x: 200, o: {} }), KID = t => ({}), MORN = t => 0, HOZ = t => 0;
+let GAMES = [], CNT = t => 10, KIDX = t => 0, INSIDE = t => true, LOOK = t => false, BABS = t => ({ x: 200, o: {} }), KID = t => ({}), MORN = t => 0, HOZ = t => 0;
 /* ---- игрушки (x, y — низ-центр) */
 const eyesP = (y, d, r = 9) => [-1, 1].forEach(q => { ellP(q * d, y, r, r * 1.1, '#ffffff', { lw: 2.6 }); dot(q * d + 1, y + 1, r * 0.45, '#1c1512'); });
 const duckP = (x, y, s = 1, o = {}) => { push(x, y, s, o.r || 0, o.flip ? -1 : 1); blobP([[-60, -10], [-70, -44], [-40, -62], [20, -58], [58, -40], [50, -6], [0, 4]], '#ffd23a', { seed: 20, lw: 4 }); piece(spline([[-30, -36], [10, -44], [24, -20], [-10, -12]], true, 5), '#f0b41a', { raw: true, lw: 3 }); ellP(30, -92, 42, 40, '#ffd23a', { seed: 21, lw: 4 }); piece([[62, -98], [104, -90], [64, -76]], '#ff7a2a', { raw: true, lw: 3.4 }); const e = o.eye ?? 1; [[18, 0], [46, 0]].forEach(([a]) => { ellP(a, -102, 13 * e, 15 * e, '#ffffff', { lw: 3 }); dot(a + 2 + (o.lk || 0) * 5, -100, 6 * e, '#1c1512'); dot(a + 4, -105, 2.4 * e, '#ffffff'); }); if (o.bow !== false) { [-1, 1].forEach(q => piece([[10, -58], [10 + q * 34, -76], [10 + q * 34, -42]], '#e8344a', { raw: true, lw: 3 })); ellP(10, -58, 9, 9, '#ff6a7a', { lw: 3 }); } pop(); };
@@ -30,11 +30,11 @@ function game(t) { const R = { x: 690, y: 150, o: 0.55, nx: 0, ny: 0, r: 0, on: 
     else { const f = pr(u, 1.62, 1.8); R.ny = u < 1.62 ? -96 * up : -96 * (1 - f * f) - 16 * Math.abs(Math.sin(pr(u, 1.8, 2.15) * 3.14)); R.r = u < 1.8 ? 0.09 * Math.sin(u * 9) * up : 0; R.y -= 96 * up; if (u > 1.6) { R.o = lerp(0.06, 0.9, pr(u, 1.6, 1.68)); R.x = lerp(R.x, 690, eio(pr(u, 1.9, 2.6))); R.y = lerp(R.y, 150, pr(u, 1.9, 2.6)); } } } return R; }
 /* ---- автомат сзади: стенка, задние игрушки */
 function machB(t) { rectP(X0 - 44, -60, X1 - X0 + 88, FLR + 60, '#7a2ab0', { seed: 90, lw: 7 }); rectP(X0, 20, X1 - X0, GY, '#ff8ad0', { seed: 91, lw: 5, step: 120, shade: () => { for (let i = 0; i < 11; i++) { const a = -2.9 + i * 0.27; piece([[960, 640], [960 + 1000 * Math.cos(a), 640 + 1000 * Math.sin(a)], [960 + 1000 * Math.cos(a + 0.13), 640 + 1000 * Math.sin(a + 0.13)]], '#ffa8de', { raw: true, line: false, tex: false }); } } }); for (let i = 0; i < 16; i++) { ellP(X0 + 30 + i * 50, 44, 11, 11, (i + Math.floor(t * 4)) % 3 ? '#fff0a0' : '#ffb03a', { lw: 3 }); }
-  [[780, 500, 0], [890, 470, 1], [1090, 476, 2], [1190, 500, 4], [1300, 486, 5]].forEach(([x, y, i]) => toyAt(i, x, y + 40, 0.92, 0.12 * Math.sin(i * 2.3))); }
+  [[780, 500, 0], [890, 470, 1], [1240, 440, 2], [1190, 500, 4], [1300, 486, 5]].forEach(([x, y, i]) => toyAt(i, x, y + 40, 0.92, 0.12 * Math.sin(i * 2.3))); }
 /* спереди: куча, лоток, клешня, стёкла, корпус */
-const HEAP = [[770, 600, 6, 1, -0.2], [850, 612, 7, 1.05, 0.15], [945, 616, 9, 1, -0.1], [1035, 612, 10, 1.04, 0.2], [1120, 600, 8, 1, -0.15], [1300, 604, 11, 1.02, 0.12]];
-function heapF(t) { HEAP.forEach(([x, y, i, s, r]) => toyAt(i, x, y, s * 0.9, r)); if (DUCKIN(t)) duckP(1214, 592, 0.98, { eye: 1.15, lk: -0.6 }); }
-let DUCKIN = t => true;
+const HEAP = [[770, 600, 6, 1, -0.2], [850, 612, 7, 1.05, 0.15], [945, 616, 9, 1, -0.1], [1035, 612, 10, 1.04, 0.2], [1120, 600, 8, 1, -0.15], [1322, 604, 11, 0.98, 0.12]];
+function heapF(t) { HEAP.forEach(([x, y, i, s, r]) => toyAt(i, x, y, s * 0.9, r)); duckP(DUCKX(t), 592, 0.98, { eye: 1.15, lk: -0.6 }); }
+let DUCKX = t => 1196;
 function machF(t) { const g = game(t), n = CNT(t); clawP(g.x, g.y, g.o, 1); heapF(t);
   // лоток
   rectP(592, 372, 136, 250, 'rgba(190,240,255,0.45)', { seed: 100, lw: 5 }); rectP(584, 362, 152, 22, '#ffd23a', { seed: 101, lw: 4.4 });
@@ -46,16 +46,21 @@ function machF(t) { const g = game(t), n = CNT(t); clawP(g.x, g.y, g.o, 1); heap
   rectP(X0 - 50, GY, X1 - X0 + 100, FLR - GY, '#e8308a', { seed: 108, lw: 7, shade: () => { rectP(X0 - 60, GY + 250, 1000, 100, '#b81a68', { line: false }); } }); rectP(X0 - 64, GY - 12, X1 - X0 + 128, 34, '#ffd23a', { seed: 109, lw: 5 });
   // джойстик
   const j = g.on ? 0.3 * Math.sin(t * 9) : 0; push(614, 612, 1, j); stroke([[0, 0], [0, -52]], '#1c1512', 14); ellP(0, -60, 22, 22, '#e8242c', { lw: 4.4 }); pop(); rectP(580, 600, 70, 20, '#1c1512', { lw: 3 }); ellP(700, 604, 24, 13, g.on ? '#7aff6a' : '#4ab8f0', { lw: 4 });
-  TX('ХВАТАЙКА', 940, 704, 118, '#ffe04a', 560); TX('1 ИГРА — $1', 940, 796, 50, '#ffffff', 500);
+  TX('ХВАТАЙКА', 958, 728, 100, '#ffe04a', 440); TX('1 ИГРА — $1', 958, 810, 48, '#ffffff', 420);
   // выдача
   rectP(570, 720, 150, 150, '#1c1512', { seed: 112, lw: 6 }); rectP(582, 732, 126, 126, '#3a2a5a', { lw: 3 }); TX('ВЫДАЧА', 645, 696, 30, '#ffffff', 150);
+  if (LOOK(t)) { ctx.save(); ctx.beginPath(); ctx.rect(582, 732, 126, 126); ctx.clip(); push(648 + 3 * Math.sin(t * 14), 806, 0.6, -0.12); nikHead({ t, ...EMO(EN.dread, { lk: [Math.sin(t * 5) > 0 ? 0.9 : -0.9, 0] }), m: { open: 0 } }); pop(); ctx.restore(); }
   // счётчик и табличка владельца
   rectP(1200, 650, 144, 96, '#12241a', { seed: 114, lw: 6 }); TX(String(n), 1236, 700, 58, n >= 24 ? '#ff5a4a' : '#7aff6a', 66); TX('/25', 1306, 704, 38, '#5ac070'); TX('ИГРА №', 1272, 634, 0.01 + 26, '#ffffff'); rectP(1186, 790, 170, 92, '#fff6dc', { seed: 116, lw: 5 }); pawP(1220, 838, 0.62); TX('ИП', 1300, 820, 34, '#1c1512'); TX('ХВОСТ', 1300, 856, 32, '#1c1512', 96); }
 const pawP = (x, y, s, c = '#e8344a') => { push(x, y, s); ellP(0, 12, 26, 22, c, { lw: 3.4 }); [[-28, -10], [-10, -28], [12, -28], [29, -9]].forEach(([a, b]) => ellP(a, b, 10, 12, c, { lw: 3 })); pop(); };
 /* разменник — насест Тома */
-function razm(t) { rectP(1450, TOPR, 330, FLR - TOPR, '#1fa08a', { seed: 120, lw: 7 }); rectP(1436, TOPR - 8, 358, 32, '#ffffff', { seed: 121, lw: 5 }); TX('РАЗМЕН', 1615, 640, 70, '#ffe04a', 290); rectP(1500, 690, 230, 60, '#0e4a40', { lw: 5 }); stroke([[1530, 720], [1700, 720]], '#000000', 12); ellP(1615, 830, 62, 40, '#0e4a40', { lw: 5 }); [[1590, 838], [1622, 846], [1646, 834]].forEach(([x, y]) => ellP(x, y, 17, 12, '#ffd23a', { lw: 3.4 })); }
+function razm(t) { rectP(1450, TOPR, 330, FLR - TOPR, '#1fa08a', { seed: 120, lw: 7 }); rectP(1436, TOPR - 8, 358, 32, '#ffffff', { seed: 121, lw: 5 }); TX('РАЗМЕН', 1615, 890, 62, '#ffe04a', 270); rectP(1500, 690, 230, 60, '#0e4a40', { lw: 5 }); stroke([[1530, 720], [1700, 720]], '#000000', 12); ellP(1615, 800, 62, 36, '#0e4a40', { lw: 5 }); if (HOZ(t)) { rectP(1470, 766, 290, 80, '#ffd23a', { seed: 122, lw: 6 }); TX('ДИРЕКТОР', 1615, 808, 50, '#1c1512', 270); } if (!HOZ(t)) [[1590, 806], [1622, 814], [1646, 802]].forEach(([x, y]) => ellP(x, y, 17, 12, '#ffd23a', { lw: 3.4 })); }
+/* улики на разменнике: стопка монет растёт с каждой игрой, миска креветок */
+const stackT = t => { const n = Math.min(15, CNT(t) - 9); for (let i = 0; i < n; i++) ellP(1484 + 2 * Math.sin(i * 2.1), 546 - i * 9, 27, 10, i % 2 ? '#ffd23a' : '#ffe27a', { lw: 3 }); };
+const shrimpP = (x, y, s = 1, r = 0) => { push(x, y, s, r); stroke(spline([[-22, 10], [-20, -14], [4, -22], [22, -6], [16, 14]], false, 7), '#1c1512', 25); stroke(spline([[-22, 10], [-20, -14], [4, -22], [22, -6], [16, 14]], false, 7), '#ff8a6a', 17); [-14, 0, 12].forEach((a, i) => stroke([[a, -24 + i * 3], [a + 3, -10 + i * 2]], '#ffd0b8', 4)); piece([[-30, 8], [-14, 10], [-12, 30], [-36, 28]], '#ff5a4a', { raw: true, lw: 3 }); pop(); };
+const miskaT = t => { [[1722, 524, 0.3], [1752, 520, 1.4], [1738, 510, 2.2]].forEach(([x, y, r]) => shrimpP(x, y, 0.8, r)); piece([[1692, 526], [1784, 526], [1770, 552], [1706, 552]], '#4a8af0', { lw: 4.4 }); };
 /* мальчик */
-function kid(x, y, s, t, o = {}) { rectP(x - 78, y - 34, 156, 36, '#8a5a3a', { seed: 124, lw: 4 }); man(x, y - 32, s, { t, seed: 9430, top: '#3ac06a', pants: '#3a5ad0', hat: capP('#e8344a'), hairC: '#d8984a', lk: [0.9, -0.4], mouth: 'flat', ...o }); }
-function queue(t) { const b = BABS(t), k = KID(t), g = game(t); if (b) layer(() => babka(b.x ?? 180, FLR + 14, b.s ?? 1.0, t, { flip: true, lk: [0.8, -0.2], ...b.o }), STSH); if (k) layer(() => kid(k.x ?? 440, FLR + 6, 0.78, t, { arms: g.on && k.play !== false ? { r: [196, 60 + 10 * Math.sin(t * 9)] } : { r: [120, 150] }, hold: g.on ? null : (x, y) => ellP(x, y - 24, 20, 20, '#ffd23a', { lw: 4 }), mouth: g.on ? 'o' : 'flat', ...k.o }), STSH); }
+function kid(x, y, s, t, o = {}) { rectP(x - 78, y - 34, 156, 36, '#8a5a3a', { seed: 124, lw: 4 }); man(x, y - 32, s, { t, seed: 9430, top: '#3ac06a', pants: '#3a5ad0', hat: capP('#2a6ad0'), hairC: '#d8984a', lk: [0.9, -0.4], mouth: 'flat', ...o }); }
+function queue(t) { const b = BABS(t), k = KID(t), g = game(t), B = () => { if (b) layer(() => babka(b.x ?? 180, FLR + 14, b.s ?? 1.0, t, { flip: true, lk: [0.8, -0.2], ...b.o }), STSH); }; if (!(b && b.top)) B(); if (k) layer(() => kid(k.x ?? 440, FLR + 6, 0.78, t, { arms: g.on && k.play !== false ? { r: [196, 60 + 10 * Math.sin(t * 9)] } : { r: [120, 150] }, hold: g.on ? null : (x, y) => ellP(x, y - 24, 20, 20, '#ffd23a', { lw: 4 }), mouth: g.on ? 'o' : 'flat', ...k.o }), STSH); if (b && b.top) B(); }
 /* очки стекла: ладони Никиты на стекле рисуются обычными кистями */
-Object.assign(ST, { TOMP: { x: 1615, y: TOPR - 385 * 0.62, s: 0.62, flip: true, turn: 0.3, tailFlip: true }, TOP: TOPR, NIKX: 990, NIKS: 0.76, NY: 342, dWall: 1.7, wall: mall, mid: t => { floorM(); razm(t); machB(t); }, between: t => { machF(t); queue(t); } });
+Object.assign(ST, { TOMP: { x: 1615, y: TOPR - 385 * 0.62, s: 0.62, flip: true, turn: 0.3, tailFlip: true }, TOP: TOPR, NIKX: 990, NIKS: 0.76, NY: 342, dWall: 1.7, wall: mall, mid: t => { floorM(); razm(t); stackT(t); machB(t); }, between: t => { machF(t); queue(t); } });
