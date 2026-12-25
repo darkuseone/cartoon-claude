@@ -1,5 +1,5 @@
 ВИДЕО: out/long01_lift_youtube.mp4 (1920×1080, 4:54)
-ОБЛОЖКА: out/long01_lift_thumb.jpg (1280×720)
+ОБЛОЖКА: out/long01_lift_thumb.jpg (1280×720), вторая для теста — out/long01_lift_thumb_B.jpg
 ТЕМА: Что будет, если оборвётся трос лифта?
 
 ==================== YOUTUBE (обычное видео, не Shorts) ====================

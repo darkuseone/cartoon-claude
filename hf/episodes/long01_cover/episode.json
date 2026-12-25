@@ -1,1 +1,1 @@
-{"engine":"engine2","size":[1920,1080],"duration":2,"scripts":["../long01/set.js","../long01/shaft.js","../long01/inserts.js","cover.js"]}
+{"engine":"engine2","size":[1920,1080],"duration":2,"scripts":["../long01/set.js","../long01/shaft.js","../long01/inserts.js","lib.js","cover.js"]}
