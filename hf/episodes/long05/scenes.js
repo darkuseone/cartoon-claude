@@ -76,7 +76,7 @@ const pohor = t => N0(EMO(EN.sad, { lk: [-0.7, 0.7] }), [-70, 176, 'fist'], [70,
 const SH = {
   cold(t) { use('van', t); kam(1000, 470, 1.14, { Z: 0.1 * sm(pr(t, 0, LN.n01.end)) }); scene(t, { ...ET.stare, lk: [0.8, 0.3] }, pohor(t)); },
   t1: tS('t01', 1.75, { ...ET.deadpan, lk: [0.8, 0.3] }), n2: nS('n02', 1.55, pohor), t2: tS('t02', 1.85, { ...ET.stare, lk: [0.8, 0] }), n3: nS('n03', 1.7, t => ({ ...pohor(t), ...EMO(EN.sad, { lk: [0.2, -0.8] }) })),
-  smy(t) { use('van', t); kam(690, 660, 2.0, { Z: 0.1 * pr(t, CUE.smyv, CUE.smyv + 1.4) }); scene(t, null, N0(EMO(EN.sad, LT), [-60, 190, 'fist'], [60, 190, 'fist'])); },
+  smy(t) { use('van', t); kam(770, 565, 1.5, { Z: 0.1 * pr(t, CUE.smyv, CUE.smyv + 1.4) }); scene(t, null, N0(EMO(EN.sad, LT), [-60, 190, 'fist'], [60, 190, 'fist'])); },
   n4: nS('n04', 1.7, n_(t => EMO(t > w('n04', 2) ? EN.dread : EN.sad, LK), [-60, 190, 'fist'], [60, 190, 'fist'])), n4b: nS('n04', 2.05, HEAD(EMO(EN.horror, LK))), t3: tS('t03', 1.9, { ...ET.stare, lk: [0.8, 0] }), n5: nS('n05', 1.8, HEAD(EMO(EN.panic, LK))), rou: I(routeI), bump: bumper,
   n6(t) { use('van', t); kam(800, 560, 1.5, { Z: P1(t, 'n06') }); const j = 6 * Math.sin(t * 22); scene(t, null, { side: 1, flip: true, dx: -10, ...EN.outrage, lean: 0.5, turn: 0.7, hold: [150 + j, 230], holdF: [130, 170] }); },
   t5: tS('t05', 1.7, { ...ET.deadpan, lk: [0.8, 0.2] }), gus: I(gusI), n7: nS('n07', 1.85, n_(EMO(EN.confused, LK), REST.l, [96, 90, 'fist'])), zap: I(zapahI), n8: nS('n08', 1.65, HEAD(EMO(EN.eureka, LK))), kam: I(kamingI), n9: nS('n09', 1.8, n_(EMO(EN.naive, LK), REST.l, [150, 150, 'open'])), nyu: I(nyuhI), t8: tS('t08', 1.85, { ...ET.disgust }),
